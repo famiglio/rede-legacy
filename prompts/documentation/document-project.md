@@ -1,5 +1,5 @@
 ---
-description: Write or update the docs of a project: an index, the architecture, installation, releasing, and the decisions.
+description: 'Write or update the docs of a project: an index, the architecture, installation, releasing, and the decisions.'
 skills:
   - write-docs
   - write-adr

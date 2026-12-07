@@ -401,6 +401,12 @@ function checkPrompt(file: string): void {
       `${file}: start with a frontmatter of "description", an optional "argument-hint", and "skills", as in docs/architecture.md.`,
     );
   }
+  // YAML rejects a plain value with ": " or " #", and Claude Code then drops the whole frontmatter.
+  if (/^(?:description|argument-hint): (?!').*(?:: | #)/m.test(frontmatter)) {
+    errors.push(
+      `${file}: quote the "description" or "argument-hint" in single quotes, because it contains ": " or " #".`,
+    );
+  }
   for (const skill of named) {
     if (!skills.includes(skill)) {
       errors.push(`${file}: the skill ${skill} does not exist.`);
