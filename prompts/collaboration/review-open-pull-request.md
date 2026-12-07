@@ -11,7 +11,7 @@ Review pull request `<number or link>`.
 
 With the `review-pull-request` skill:
 
-1. Read the description, the linked issues, and the whole diff. Check out the branch and run the checks if the diff changes behavior.
+1. Read the description, the linked issues, the whole diff, and the results of its CI checks. Do not run the code of the branch on this machine: a changed script can read the credentials here. If a check that CI does not run is needed, ask me, then run it only in an isolated environment without credentials, such as a container.
 2. Write each comment as a Conventional Comment, and mark what blocks the merge.
 3. Show me the comments before you post them.
 
