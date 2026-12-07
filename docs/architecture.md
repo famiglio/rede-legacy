@@ -48,7 +48,7 @@ Task skills start with a verb in the imperative, guides with a gerund, rules use
 
 ## Prompts
 
-A prompt is a ready request for an agent, in `prompts/<topic>/<task>.md`. A topic is a noun for a stage of the work, such as `setup` or `release`. The file starts with a frontmatter with `description` and `skills`, a block list of the skills that the prompt uses, then the request itself, with `<placeholders>` for the values the person gives. `prompts/README.md` lists every prompt by topic.
+A prompt is a ready request for an agent, in `prompts/<topic>/<task>.md`, and never in a folder below a topic: `lint:standards` rejects a deeper Markdown file. A topic is a noun for a stage of the work, such as `setup` or `release`. The file starts with a frontmatter with `description` and `skills`, a block list of the skills that the prompt uses, then the request itself, with `<placeholders>` for the values the person gives. `prompts/README.md` lists every prompt by topic.
 
 A person pastes a prompt or mentions its file, so prompts work in every agent. Claude Code also loads each prompt as a command, `/rede:<name>`, from the `commands` list in `.claude-plugin/plugin.json`, with an optional `argument-hint` in the frontmatter. A command and a skill share the `/rede:` namespace, so a prompt name is unique in `prompts/` and is not the name of a skill.
 

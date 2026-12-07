@@ -424,6 +424,12 @@ for (const name of skills) checkSkill(name);
 for (const name of rules) checkRule(name);
 for (const file of standards) checkStandard(file);
 for (const file of prompts) checkPrompt(file);
+// A prompt is only at prompts/<topic>/<task>.md, so a deeper file would skip every check.
+for (const file of globSync('prompts/*/*/**/*.md')) {
+  errors.push(
+    `${file.replaceAll('\\', '/')}: move the prompt to prompts/<topic>/<task>.md.`,
+  );
+}
 
 // Claude Code loads the prompts as commands from the list in its manifest.
 const commands = (
