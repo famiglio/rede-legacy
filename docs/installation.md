@@ -28,7 +28,7 @@ Remove it with `agy plugin uninstall rede`.
 
 ## GitHub Copilot
 
-Copilot reads `AGENTS.md`, `.github/copilot-instructions.md`, and `.github/instructions/` from the repository it works in. To use the rules in another project, copy them there.
+Copilot reads `AGENTS.md`, `.github/copilot-instructions.md`, and `.github/instructions/` from the repository it works in, and does not load the plugin. To use the rules in another project, install them there with the `set-up-github-copilot` skill, from an agent that loads the plugin, or copy them by hand: `rules/`, and the matching lines and files of `.github/`.
 
 ## Try a local copy
 
