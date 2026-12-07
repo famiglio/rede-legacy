@@ -1,0 +1,7 @@
+# Guides
+
+How to do common jobs with rede, for people. Each guide covers one topic of [`prompts/`](../../prompts/README.md): when to use each prompt, how to run it, what you get, and how to check the result.
+
+- [Getting started](./getting-started.md): install rede, and run a first prompt.
+
+## Topics
