@@ -31,7 +31,7 @@ Copy the rede standards that the user chooses into `docs/standards/` of the proj
 
    ```bash
    base="https://github.com/famiglio/rede/blob/rede--v<version>"
-   sed -i -e "s#](\.\./skills/#](${base}/skills/#g" -e "s#](\.\./rules/#](${base}/rules/#g" docs/standards/ < id > .md
+   sed -i -e "s#](\.\./skills/#](${base}/skills/#g" -e "s#](\.\./rules/#](${base}/rules/#g" "docs/standards/<id>.md"
    ```
 
    On macOS, write `sed -i ''`. A link to a standard that the project does not have, such as `./write-adr.md`, gets the same base: `${base}/standards/write-adr.md`.
@@ -39,7 +39,7 @@ Copy the rede standards that the user chooses into `docs/standards/` of the proj
 4. **Set up the labels** in `.config/standards/labels.txt`, one per line, sorted. Without the file, copy the one of the plugin. With it, keep every label of the project, and add the labels of the plugin that are missing:
 
    ```bash
-   sort -u .config/standards/labels.txt -o .config/standards/labels.txt < plugin > /.config/standards/labels.txt
+   sort -u .config/standards/labels.txt "<plugin>/.config/standards/labels.txt" -o .config/standards/labels.txt
    ```
 
    Never remove a label: the project's own standards may use it. Every label in the `labels` of an installed standard must be in the file.
