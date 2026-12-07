@@ -55,8 +55,8 @@ An npm release cannot be fully undone, so find the problems before it is public.
 ## Verification
 
 ```bash
-npm view < package > version
-npm view < package > dist-tags
+npm view "<package>" version
+npm view "<package>" dist-tags
 ```
 
 The version matches the tag, `latest` points to the stable version, and the package installs in an empty folder.

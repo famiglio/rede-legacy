@@ -92,7 +92,7 @@ A release on PyPI cannot be replaced: a version number, once uploaded, is used u
 ## Verification
 
 ```bash
-uvx --from my-package== -c 'import my_package; print(my_package.__name__)' < version > python
+uvx --from "my-package==<version>" python -c 'import my_package; print(my_package.__name__)'
 ```
 
 It installs the new version from PyPI and prints the package name. Before the release, `uv publish --dry-run` passes.

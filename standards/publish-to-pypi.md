@@ -64,7 +64,7 @@ uv publish --index testpypi --dry-run
 ## Verification
 
 ```bash
-uvx --from my-package== -c 'import my_package' < version > python
+uvx --from "my-package==<version>" python -c 'import my_package'
 ```
 
 The new version installs from PyPI and imports.
