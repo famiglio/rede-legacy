@@ -27,6 +27,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Standards](./create-standard.md): Write a standard that explains a convention to people. ([skill](../skills/create-standard/SKILL.md))
 - [Project docs](./write-docs.md): Document a project in docs/, and record how it applies the standards. ([skill](../skills/write-docs/SKILL.md))
 - [Installing the standards](./set-up-standards.md): Install the Famiglio standards that a project follows in its docs. ([skill](../skills/set-up-standards/SKILL.md))
+- [Setting up GitHub Copilot](./set-up-github-copilot.md): Install the Famiglio rules that GitHub Copilot follows in a project. ([skill](../skills/set-up-github-copilot/SKILL.md))
 - [Agent plugins](./audit-agent-plugin.md): Check that a plugin gives every agent the same skills and rules, under one name and version. ([skill](../skills/audit-agent-plugin/SKILL.md))
 - [AGENTS.md](./create-agents-md.md): Give every coding agent one short entry point to the project. ([skill](../skills/create-agents-md/SKILL.md))
 

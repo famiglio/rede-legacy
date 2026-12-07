@@ -54,7 +54,7 @@ Turn a new repository into one that matches a Famiglio starter, with each step d
    | Tests                | `test-with-vitest`, `test-with-playwright` for an app, or `test-with-pytest`                                                               |
    | Dependencies         | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                           |
    | Releases             | `version-with-changesets` or `version-with-commitizen`, with `publish-to-npm` or `publish-to-pypi` for a published package                 |
-   | Agents and docs      | `create-agents-md`, `set-up-standards`, `write-docs`, and `write-adr` to record the choice of the starter                                  |
+   | Agents and docs      | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter         |
    | GitHub               | `create-github-workflow`, `secure-github-actions`, `configure-coderabbit`                                                                  |
 
    Skip a step that does not apply, such as releases for an app that is not published, and say why in its issue.
