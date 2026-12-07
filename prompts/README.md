@@ -33,7 +33,7 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 
 ### Collaboration
 
-- [Plan a request](./collaboration/plan-request.md): Split a request into atomic GitHub issues on one branch and one draft pull request, before any file changes.
+- [Plan a request](./collaboration/plan-request.md): Split a request into atomic GitHub issues, approved before any file changes, then deliver them on one branch and one pull request.
 - [Ship a change](./collaboration/ship-change.md): Deliver a change as atomic commits with checked messages, self-review it, and open a pull request that a person can merge.
 - [Review an open pull request](./collaboration/review-open-pull-request.md): Review a pull request with Conventional Comments that say what blocks the merge, without changing its code.
 
