@@ -29,7 +29,7 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 ### Release
 
 - [Prepare a release](./release/prepare-release.md): Choose the version of the next release from the changes since the last tag, and write the changelog entry for users.
-- [Publish a package](./release/publish-package.md): Check the contents and metadata of a package, then publish it to npm, JSR, or PyPI from CI with provenance.
+- [Publish a package](./release/publish-package.md): Check the contents and metadata of a package, and prepare a CI workflow that publishes it to npm, JSR, or PyPI with provenance.
 
 ### Collaboration
 
