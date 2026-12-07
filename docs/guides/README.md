@@ -7,3 +7,4 @@ How to do common jobs with rede, for people. Each guide covers one topic of [`pr
 ## Topics
 
 - [Setup](./setup.md): start a Node.js, monorepo, or Python project, or adopt the standards in an existing one.
+- [Quality](./quality.md): fix failing checks, add tests, harden error handling, and build accessible pages.
