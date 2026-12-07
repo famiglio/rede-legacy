@@ -10,3 +10,4 @@ How to do common jobs with rede, for people. Each guide covers one topic of [`pr
 - [Quality](./quality.md): fix failing checks, add tests, harden error handling, and build accessible pages.
 - [Security](./security.md): audit a repository, respond to a leaked secret, and review dependency updates.
 - [Release](./release.md): prepare a release, and make a package ready to publish from CI.
+- [Collaboration](./collaboration.md): plan work in issues, ship a change, and review a pull request.
