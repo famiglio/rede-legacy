@@ -431,6 +431,21 @@ for (const file of globSync('prompts/*/*/**/*.md')) {
   );
 }
 
+// Prettier reads an unquoted <placeholder> in a shell block as redirections, and moves the words.
+for (const file of globSync('{skills,standards,rules,prompts,docs}/**/*.md')) {
+  const text = readFileSync(file, 'utf8');
+  for (const match of text.matchAll(
+    /^( *)```(?:bash|sh|shell)\n([\s\S]*?)^\1```$/gm,
+  )) {
+    const code = match[2] ?? '';
+    for (const [broken] of code.matchAll(/ < [a-z][a-z0-9-]* > ?\S*/g)) {
+      errors.push(
+        `${file.replaceAll('\\', '/')}: quote the placeholder in "${broken.trim()}", such as "docs/<id>.md", so Prettier keeps it.`,
+      );
+    }
+  }
+}
+
 // Claude Code loads the prompts as commands from the list in its manifest.
 const commands = (
   JSON.parse(readFileSync('.claude-plugin/plugin.json', 'utf8')) as {

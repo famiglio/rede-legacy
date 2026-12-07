@@ -57,7 +57,7 @@ Protect the default branch of a GitHub repository with a ruleset, so that every 
 
    ```bash
    gh api --method POST repos/{owner}/{repo}/rulesets --input ruleset.json
-   gh api --method PUT repos/{owner}/{repo}/rulesets/ ruleset.json < id > --input
+   gh api --method PUT "repos/{owner}/{repo}/rulesets/<id>" --input ruleset.json
    ```
 
    Use `POST` for a new ruleset, and `PUT` with the ID of step 1 to update one. A 403 that names an upgrade means that the plan does not support rulesets on private repositories: tell the user.
@@ -65,13 +65,13 @@ Protect the default branch of a GitHub repository with a ruleset, so that every 
 6. **Remove classic branch protection only after the user agrees,** when the ruleset replaces it:
 
    ```bash
-   gh api --method DELETE repos/{owner}/{repo}/branches/ < default-branch > /protection
+   gh api --method DELETE "repos/{owner}/{repo}/branches/<default-branch>/protection"
    ```
 
 ## Verification
 
 ```bash
-gh api repos/{owner}/{repo}/rules/branches/ '.[].type' < default-branch > --jq
+gh api "repos/{owner}/{repo}/rules/branches/<default-branch>" --jq '.[].type'
 ```
 
 It lists `deletion`, `non_fast_forward`, `pull_request`, and `required_status_checks`, and the next pull request shows the required checks.
