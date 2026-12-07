@@ -5,3 +5,5 @@ How to do common jobs with rede, for people. Each guide covers one topic of [`pr
 - [Getting started](./getting-started.md): install rede, and run a first prompt.
 
 ## Topics
+
+- [Setup](./setup.md): start a Node.js, monorepo, or Python project, or adopt the standards in an existing one.
