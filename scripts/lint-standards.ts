@@ -430,6 +430,22 @@ for (const file of globSync('prompts/*/*/**/*.md')) {
     `${file.replaceAll('\\', '/')}: move the prompt to prompts/<topic>/<task>.md.`,
   );
 }
+// Each topic of prompts/ has a guide for people in docs/guides/, which links each of its prompts.
+const guides = readFileSync('docs/guides/README.md', 'utf8');
+for (const file of prompts) {
+  const [, topic = '', name = ''] = file.split('/', 3);
+  const guide = `docs/guides/${topic}.md`;
+  if (!existsSync(guide)) {
+    errors.push(`${file}: write the guide ${guide}.`);
+  } else if (
+    !readFileSync(guide, 'utf8').includes(`](../../prompts/${topic}/${name})`)
+  ) {
+    errors.push(`${guide}: explain the prompt ${file}, with a link to it.`);
+  }
+  if (!guides.includes(`](./${topic}.md)`)) {
+    errors.push(`docs/guides/README.md: list the guide ${guide}.`);
+  }
+}
 
 // Prettier reads an unquoted <placeholder> in a shell block as redirections, and moves the words.
 for (const file of globSync('{skills,standards,rules,prompts,docs}/**/*.md')) {
