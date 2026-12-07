@@ -12,6 +12,8 @@ skills:
 
 Review the error handling of `<path or module>`, and fix it.
 
+If I left a value out, ask me for it before you change anything.
+
 Look for:
 
 - Empty `catch` blocks, and errors that lose their cause. Use the `handle-typescript-error` skill.

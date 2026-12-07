@@ -12,6 +12,8 @@ skills:
 
 Add tests for `<path or module>`.
 
+If I left a value out, ask me for it before you change anything.
+
 1. Read the code and list the behaviors that its callers depend on, with the edge cases and the errors. Show me the list before you write tests.
 2. Write the tests with the skill for the project: `test-with-vitest` for TypeScript, `test-with-pytest` for Python, or `test-with-playwright` for a user flow in the browser.
 3. Test the behavior, not the implementation. Do not change the code under test. If a test finds a bug, stop and tell me.

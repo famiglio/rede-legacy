@@ -19,6 +19,8 @@ Start a Node.js and TypeScript project in this repository.
 - Kind: `<library | CLI | app>`
 - Published to npm: `<yes | no>`
 
+If I left a value out, ask me for it before you change anything.
+
 Do these steps in order:
 
 1. Bring the repository to the baseline with the `bootstrap-repository` skill, and the project with the `bootstrap-node-project` skill.

@@ -17,6 +17,8 @@ Start a Python project in this repository.
 - What it does: `<one sentence>`
 - Python version: `<3.x>`
 
+If I left a value out, ask me for it before you change anything.
+
 Do these steps in order:
 
 1. Create the project with the `bootstrap-python-project` skill, and manage it with the `configure-uv` skill.

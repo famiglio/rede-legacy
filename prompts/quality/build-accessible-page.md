@@ -10,6 +10,8 @@ skills:
 
 Make `<page or component>` meet WCAG 2.2 AA.
 
+If I left a value out, ask me for it before you change anything.
+
 1. Review it with the `build-accessible-interface` skill: native elements, headings and landmarks, labels, focus, keyboard access, contrast, and reduced motion.
 2. Fix each problem in the markup first, and use ARIA only when no native element fits.
 3. Add a Playwright test with the `test-with-playwright` skill that uses the page with the keyboard only, and runs an automated accessibility check.

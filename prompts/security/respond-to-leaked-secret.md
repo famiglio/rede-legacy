@@ -10,6 +10,8 @@ skills:
 
 A secret leaked: `<what secret, for example the npm token>`, in `<where: commit, log, bundle>`.
 
+If I left a value out, ask me for it before you change anything.
+
 Follow the leak procedure of the `manage-secrets` skill:
 
 1. Tell me how to revoke and replace the secret now, at its provider. Revoking comes before cleaning: the secret is public from the moment it leaked.

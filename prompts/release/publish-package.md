@@ -13,6 +13,8 @@ skills:
 
 Make `<package>` ready to publish to `<npm | JSR | PyPI>`.
 
+If I left a value out, ask me for it before you change anything.
+
 1. Check the metadata and the contents of the package with the `publish-to-npm`, `publish-to-jsr`, or `publish-to-pypi` skill. Show me the list of files in the package.
 2. Add a workflow that publishes from CI with trusted publishing and provenance, with the `create-github-workflow` skill, and check it with the `secure-github-actions` skill.
 3. Do a dry run, and show me its output.

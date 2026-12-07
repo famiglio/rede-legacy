@@ -16,6 +16,8 @@ Set up this repository as a pnpm monorepo.
 - Packages: `<packages, and which are published>`
 - Existing code to move: `<paths, or none>`
 
+If I left a value out, ask me for it before you change anything.
+
 Do these steps in order:
 
 1. Lay out the workspace with the `bootstrap-monorepo-with-pnpm` skill. Move existing code with `git mv`, so its history stays.

@@ -11,6 +11,8 @@ skills:
 
 Prepare the next release of `<package>`.
 
+If I left a value out, ask me for it before you change anything.
+
 1. List the changes since the last tag, and choose the SemVer level with the `version-release` skill. Tell me why, and name every breaking change.
 2. Bump the version and write the changelog with the tool of the project: the `version-with-changesets` skill for Changesets, or the `version-with-commitizen` skill for commitizen.
 3. Write the changelog entry for users: what changed for them, and what they must do to upgrade.

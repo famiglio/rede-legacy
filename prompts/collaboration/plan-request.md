@@ -11,6 +11,8 @@ Plan this request, and do not edit files yet:
 
 `<the request>`
 
+If I left a value out, ask me for it before you change anything.
+
 With the `plan-work-in-issues` skill:
 
 1. Read the state: open issues, open pull requests, the branch, and uncommitted changes. If issues of an earlier plan are open, other than those labeled `blocked`, stop and tell me.
