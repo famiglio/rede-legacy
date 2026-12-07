@@ -9,3 +9,4 @@ How to do common jobs with rede, for people. Each guide covers one topic of [`pr
 - [Setup](./setup.md): start a Node.js, monorepo, or Python project, or adopt the standards in an existing one.
 - [Quality](./quality.md): fix failing checks, add tests, harden error handling, and build accessible pages.
 - [Security](./security.md): audit a repository, respond to a leaked secret, and review dependency updates.
+- [Release](./release.md): prepare a release, and make a package ready to publish from CI.
