@@ -1,6 +1,6 @@
 # 0006. Name Skills with an Imperative Verb
 
-- **Status:** accepted
+- **Status:** superseded by [0010](./0010-make-standards-the-source.md)
 - **Date:** 2026-12-05
 
 ## Context and Problem Statement

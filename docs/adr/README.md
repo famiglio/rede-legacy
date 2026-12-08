@@ -11,3 +11,4 @@ The Architecture Decision Records of rede, in the MADR format (see the `write-ad
 - [0007. Name the object of a skill in the singular](./0007-name-the-object-of-a-skill-in-the-singular.md)
 - [0008. Name guides with a gerund](./0008-name-guides-with-a-gerund.md)
 - [0009. Keep prompts in prompts/](./0009-keep-prompts-in-prompts.md)
+- [0010. Make standards the source](./0010-make-standards-the-source.md)
