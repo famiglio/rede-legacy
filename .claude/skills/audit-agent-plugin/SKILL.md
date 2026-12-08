@@ -10,7 +10,7 @@ metadata:
 
 # Audit Agent Plugin
 
-Check that a repository packages its skills and rules as one plugin that every agent installs under the same name and version, and fix what fails.
+Check that a repository packages its skills as one plugin that every agent installs under the same name and version, and fix what fails.
 
 ## Prerequisites
 
@@ -41,7 +41,7 @@ Check that a repository packages its skills and rules as one plugin that every a
 
 4. **Check the version.** `package.json`, if there is one, has the same `version`. The release tool writes all of them, such as commitizen with `version_files`, and CI checks that they match. A renamed plugin or skill is a breaking change (see the releases standard).
 
-5. **Validate the manifests, the skills, and the rules:**
+5. **Validate the manifests and the skills:**
 
    ```bash
    claude plugin validate .

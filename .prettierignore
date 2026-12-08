@@ -76,8 +76,6 @@
 **/AGENTS.md
 **/CLAUDE.md
 **/GEMINI.md
-**/.github/copilot-instructions.md
-**/.github/instructions/**
 **/skills-lock.json
 **/.git/**
 **/.svn/**

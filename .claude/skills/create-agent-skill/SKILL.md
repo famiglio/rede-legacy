@@ -32,7 +32,7 @@ Write a skill that an agent chooses at the right moment, and follows without gue
 
 5. **Write numbered steps.** Start each with a bold action, and give the exact commands. Add `## Prerequisites` before the steps and `## Verification` after them, with a command that proves the result.
 
-6. **Name other skills by their name,** such as "the `encrypt-env-file` skill". Never link to a rule: some agents, such as Claude Code, do not load rules.
+6. **Name other skills by their name,** such as "the `encrypt-env-file` skill". Cite the requirements of the standard by ID, such as GC-1.
 
 7. **Keep `SKILL.md` short:** under 500 lines and about 5000 tokens, the limits of the specification. Agents load all of it when they choose the skill. When the skill has several independent tasks, or a long procedure, follow [references](references/references.md).
 

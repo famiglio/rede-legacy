@@ -2,7 +2,7 @@
 
 > Counsel for humans and agents.
 
-Standards for people, and skills and rules for AI agents, packaged as an [Agent Plugin](https://agent-plugins.org/specification).
+Standards for people, and the skills that apply them for AI agents, packaged as an [Agent Plugin](https://agent-plugins.org/specification).
 
 ## Philosophy
 
@@ -10,9 +10,10 @@ Famiglio's projects take their names from witchcraft. In folklore, a witch's **f
 
 The name **Rede** has two sources. In Old English, _rǣd_ means "counsel". In witchcraft, the **Wiccan Rede** is the short code that witches follow: "An it harm none, do what ye will." This repository is the rede of the familiars:
 
-- **Rules** are the code itself: the limits that apply in every session, such as never committing a secret.
-- **Skills** are the spells: the steps of one task, which an agent loads only when it needs them.
-- **Standards** give the same counsel to people, so people and agents follow one source, in plain Markdown.
+- **Standards** are the rede itself: the counsel, written for people in plain Markdown, with numbered requirements such as GC-1 that say what to do and never to do.
+- **Skills** are the spells: the steps of one task, which an agent loads only when it needs them, carrying the requirements of their standard.
+
+People and agents follow one source: a skill never says what its standard does not.
 
 ## Get started
 
@@ -35,7 +36,7 @@ To start a new project, run `/rede:bootstrap-repository`.
 
 - [Standards](./standards/README.md): the conventions, for people.
 - [Docs](./docs/README.md): how rede is built, named, and released.
-- [CONTRIBUTING.md](./CONTRIBUTING.md): how to add or change a skill, a rule, or a standard.
+- [CONTRIBUTING.md](./CONTRIBUTING.md): how to add or change a standard or a skill.
 
 ## License
 

@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a skill, rule, or standard that is wrong or does not work
+about: Report a standard or skill that is wrong or does not work
 title: ''
 labels: bug
 assignees: ''
@@ -8,7 +8,7 @@ assignees: ''
 
 ## Description
 
-Which skill, rule, or standard is wrong, and what is wrong with it?
+Which standard or skill is wrong, and what is wrong with it?
 
 ## Steps to reproduce
 

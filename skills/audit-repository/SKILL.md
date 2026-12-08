@@ -60,7 +60,7 @@ Follow these requirements of the Repository baseline standard (`standards/reposi
 
 4. **Keep the root tidy.** Move tool configuration to `.config/` when the tool reads it from there, such as CSpell and Lefthook (follow [.config/](references/dot-config.md)). Leave files that a tool requires at the root.
 
-5. **Keep agent entry files short.** `AGENTS.md` and `CLAUDE.md` link to the rules instead of copying them.
+5. **Keep agent entry files short.** `AGENTS.md` links to the standards instead of copying them, and `CLAUDE.md` imports it (see the `adopt-famiglio` skill).
 
 6. **Look for tracked build output** with the script below. Before removing a file from Git, check that it is generated and not a source asset or a test fixture, and ask the user.
 

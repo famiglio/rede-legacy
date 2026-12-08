@@ -3,7 +3,7 @@
   "name": "rede",
   "displayName": "Famiglio's Rede",
   "version": "0.3.0",
-  "description": "Skills and rules for AI agents.",
+  "description": "Standards for people, and the skills that apply them for AI agents.",
   "logo": "assets/icon.png",
   "author": {
     "name": "Davide Di Criscito",
@@ -12,5 +12,5 @@
   "homepage": "https://github.com/famiglio/rede",
   "repository": "https://github.com/famiglio/rede",
   "license": "MIT",
-  "keywords": ["skills", "rules"]
+  "keywords": ["skills", "standards", "agents"]
 }

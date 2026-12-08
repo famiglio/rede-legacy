@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rede",
   "version": "0.3.0",
-  "description": "Skills and rules for AI agents.",
+  "description": "Standards for people, and the skills that apply them for AI agents.",
   "author": {
     "name": "Davide Di Criscito",
     "url": "https://github.com/dcdavidev"
@@ -10,5 +10,5 @@
   "homepage": "https://github.com/famiglio/rede",
   "repository": "https://github.com/famiglio/rede",
   "license": "MIT",
-  "keywords": ["skills", "rules"]
+  "keywords": ["skills", "standards", "agents"]
 }
