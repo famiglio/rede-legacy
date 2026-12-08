@@ -16,7 +16,7 @@ These conventions keep your code working with ES modules, and with tools that on
 
 ## Prerequisites
 
-- You have read your `tsconfig.json`, which decides which of these rules apply. See [TypeScript](./configure-typescript.md).
+- You have read your `tsconfig.json`, which decides which of these rules apply. See [TypeScript](./node-projects.md).
 
 ## Dependencies
 
@@ -95,6 +95,6 @@ pnpm exec tsc -p tsconfig.json --noEmit
 
 ## Related
 
-- [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.
+- [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects.
 - [Code comments with JSDoc](./write-jsdoc.md): Document the code you export, so people can read it in their editor.
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

@@ -37,7 +37,7 @@ A monorepo turns a change that touches several packages into one pull request. I
 ## Adopt it
 
 - Agents create the layout, add packages, and set up Turborepo with the `bootstrap-monorepo` skill.
-- Each package follows the [Node.js projects](./bootstrap-node-project.md) standard.
+- Each package follows the [Node.js projects](./node-projects.md) standard.
 - Version the published packages with the `prepare-release` skill (see the [releases](./releases.md) standard).
 
 ## Examples

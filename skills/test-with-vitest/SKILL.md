@@ -15,7 +15,7 @@ Show quickly whether a change breaks something, with tests that do not depend on
 ## Prerequisites
 
 - The package has a `vitest.config.ts`, or you create one.
-- The tests have their own `tests/tsconfig.json` (see the `configure-typescript` skill).
+- The tests have their own `tests/tsconfig.json` (see the node-projects standard).
 
 ## Procedure
 

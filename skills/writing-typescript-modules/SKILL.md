@@ -9,7 +9,7 @@ metadata:
 
 # Writing TypeScript Modules
 
-Write imports and types that compile with the project's strict settings and run in Node.js without a bundler. For the `tsconfig` files themselves, use the `configure-typescript` skill.
+Write imports and types that compile with the project's strict settings and run in Node.js without a bundler. For the `tsconfig` files themselves, use the spellbook TypeScript skill.
 
 ## Procedure
 

@@ -105,4 +105,4 @@ The command finds no empty `catch` blocks.
 
 - [API errors](./handle-api-error.md): Return every API error in the same format.
 - [Logging](./write-structured-logs.md): Write logs as JSON, so you can search and filter them.
-- [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.
+- [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects.

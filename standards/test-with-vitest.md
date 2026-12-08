@@ -98,4 +98,4 @@ The tests pass and leave no files behind.
 ## Related
 
 - [Playwright](./test-with-playwright.md): Test your application in a real browser, the way a person uses it.
-- [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.
+- [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects.

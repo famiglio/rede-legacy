@@ -19,7 +19,7 @@ Test the application in a real browser, the way a person uses it, without tests 
 
 ## Procedure
 
-1. **Keep the tests in their own folder,** such as `e2e/`, with its own `e2e/tsconfig.json` (see the `configure-typescript` skill).
+1. **Keep the tests in their own folder,** such as `e2e/`, with its own `e2e/tsconfig.json` (see the node-projects standard).
 
 2. **Configure** `playwright.config.ts`:
 

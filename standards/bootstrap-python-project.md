@@ -87,6 +87,6 @@ Every check passes.
 
 ## Related
 
-- [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks.
+- [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects.
 - [uv](./configure-uv.md): Install the same Python and the same packages on every computer and in CI.
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

@@ -109,4 +109,4 @@ The tests pass every time.
 
 ## Related
 
-- [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.
+- [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects.
