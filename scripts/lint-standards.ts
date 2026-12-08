@@ -4,6 +4,10 @@
  * create-agent-rule, and create-standard skills, and the prompts in
  * prompts/ against the form in docs/architecture.md.
  *
+ * A standard with a "prefix" follows the template of ADR 0010: its requirement
+ * IDs, its prefix, and its skills are checked against each other, and every
+ * ID that a skill or a standard cites must exist.
+ *
  * With `--base <ref>`, it also warns about standards that may be out of date,
  * because their skill or rule changed since that Git ref and they did not.
  */
@@ -29,6 +33,37 @@ const prompts = globSync('prompts/*/*.md').map((file) =>
 );
 const index = readFileSync('standards/README.md', 'utf8');
 const errors: string[] = [];
+
+/**
+A standard in the template of ADR 0010: its prefix, its requirement IDs, and its skills.
+*/
+interface Standard {
+  prefix: string;
+  ids: Set<string>;
+  skills: string[];
+}
+
+/**
+The standards in the new template, by id. A standard without a "prefix" is in
+the old template, and is checked as before until it is rewritten (#252
+removes the old template).
+*/
+const modern = new Map<string, Standard>();
+for (const file of standards) {
+  const frontmatter = readFrontmatter(file);
+  const prefix = readText(frontmatter, 'prefix');
+  if (!prefix) continue;
+  const ids = new Set(
+    readFileSync(file, 'utf8')
+      .matchAll(/^- \*\*([A-Z]{2,4}-\d+)\*\* /gm)
+      .map((match) => match[1] ?? ''),
+  );
+  modern.set(path.basename(file, '.md'), {
+    prefix,
+    ids,
+    skills: readList(frontmatter, 'skills'),
+  });
+}
 // The verbs that start the name of a task skill, in the imperative. Guides start with a gerund. Add a verb when a new skill needs it.
 const verbs = new Set([
   'audit',
@@ -98,6 +133,16 @@ function readText(frontmatter: string, key: string): string {
   return /^'.*'$/.test(value)
     ? value.slice(1, -1).replaceAll("''", "'")
     : value.replace(/^"(.*)"$/, '$1');
+}
+
+/**
+ * Reads `metadata.standard` in the frontmatter of a skill.
+ *
+ * @param frontmatter - The lines between the `---` markers.
+ * @returns The id of the standard, or an empty string.
+ */
+function readStandardOf(frontmatter: string): string {
+  return /^ {2}standard: (.+)$/m.exec(frontmatter)?.[1] ?? '';
 }
 
 /**
@@ -172,8 +217,21 @@ function checkSkill(name: string): void {
   if (readText(frontmatter, 'compatibility').length > 500) {
     errors.push(`${file}: "compatibility" is longer than 500 characters.`);
   }
-  if (!existsSync(`standards/${name}.md`)) {
-    errors.push(`${file}: add the standard standards/${name}.md.`);
+  const standard = readStandardOf(frontmatter);
+  if (standard) {
+    if (!existsSync(`standards/${standard}.md`)) {
+      errors.push(
+        `${file}: the standard standards/${standard}.md does not exist.`,
+      );
+    } else if (!modern.get(standard)?.skills.includes(name)) {
+      errors.push(
+        `${file}: list the skill in "skills" of standards/${standard}.md.`,
+      );
+    }
+  } else if (!existsSync(`standards/${name}.md`)) {
+    errors.push(
+      `${file}: name its standard in "metadata.standard", such as "standard: git-commits".`,
+    );
   }
 
   const title =
@@ -309,6 +367,10 @@ function checkRule(name: string): void {
  * @param file - A path such as `standards/write-adr.md`.
  */
 function checkStandard(file: string): void {
+  if (modern.has(path.basename(file, '.md'))) {
+    checkModernStandard(file);
+    return;
+  }
   const name = path.basename(file, '.md');
   const text = readFileSync(file, 'utf8');
   const frontmatter = readFrontmatter(file);
@@ -357,6 +419,140 @@ function checkStandard(file: string): void {
     errors.push(
       `${file}: the sections do not match skills/create-standard/assets/standard.template.md.`,
     );
+  }
+}
+
+/**
+ * Checks a standard against the template of ADR 0010, in
+ * skills/create-standard/assets/standard.template.md.
+ *
+ * @param file - A path such as `standards/git-commits.md`.
+ */
+function checkModernStandard(file: string): void {
+  const name = path.basename(file, '.md');
+  const text = readFileSync(file, 'utf8');
+  const frontmatter = readFrontmatter(file);
+  const standard = modern.get(name) ?? {
+    prefix: '',
+    ids: new Set(),
+    skills: [],
+  };
+  const template = 'skills/create-standard/assets/standard.template.md';
+
+  if (
+    !/^id: .+\ntitle: .+\nsummary: .+\nprefix: .+\nlabels: \[.*\]\nskills: \[.*\]\nstatus: (?:draft|adopted|deprecated)$/.test(
+      frontmatter,
+    )
+  ) {
+    errors.push(`${file}: the frontmatter does not match ${template}.`);
+  }
+  if (readText(frontmatter, 'id') !== name) {
+    errors.push(`${file}: "id" must match the file name.`);
+  }
+  if (
+    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name) ||
+    verbs.has(name.split('-', 1)[0] ?? '')
+  ) {
+    errors.push(
+      `${file}: name the standard after its topic, with nouns in kebab-case, such as git-commits.md.`,
+    );
+  }
+  if (!index.includes(`](./${name}.md)`)) {
+    errors.push(`${file}: list the standard in standards/README.md.`);
+  }
+  const title = readText(frontmatter, 'title');
+  if (!title || !text.includes(`\n# ${title}\n`)) {
+    errors.push(`${file}: "title" must match the "# " title.`);
+  }
+  const summary = readText(frontmatter, 'summary');
+  if (!summary || !text.includes(`\n> ${summary}\n`)) {
+    errors.push(`${file}: "summary" must match the text under the title.`);
+  }
+
+  const labelList = readList(frontmatter, 'labels');
+  if (labelList.length === 0) errors.push(`${file}: add at least one label.`);
+  for (const label of labelList) {
+    if (!labels.has(label)) {
+      errors.push(
+        `${file}: "${label}" is not in .config/standards/labels.txt.`,
+      );
+    }
+  }
+
+  if (!/^[A-Z]{2,4}$/.test(standard.prefix)) {
+    errors.push(`${file}: "prefix" must be two to four capital letters.`);
+  }
+  for (const [other, { prefix }] of modern) {
+    if (other < name && prefix === standard.prefix) {
+      errors.push(
+        `${file}: standards/${other}.md already uses the prefix ${prefix}.`,
+      );
+    }
+  }
+  const lines = text
+    .matchAll(/^- \*\*([A-Z]{2,4})-(\d+)\*\* (.*)$/gm)
+    .toArray();
+  if (lines.length === 0) errors.push(`${file}: add at least one requirement.`);
+  for (const [
+    index_,
+    [line = '', prefix = '', number = '', rest = ''],
+  ] of lines.entries()) {
+    if (prefix !== standard.prefix) {
+      errors.push(
+        `${file}: ${prefix}-${number} must start with the prefix ${standard.prefix}.`,
+      );
+    }
+    if (Number(number) !== index_ + 1) {
+      errors.push(
+        `${file}: number the requirements from 1, in order: found ${prefix}-${number}.`,
+      );
+    }
+    if (!/^\((?:must|should|must not|removed)\) \S/.test(rest)) {
+      errors.push(
+        `${file}: write "${line.slice(0, 40)}..." as "- **${standard.prefix}-N** (must | should | must not) <requirement>".`,
+      );
+    }
+  }
+
+  for (const skill of standard.skills) {
+    const skillFile = `skills/${skill}/SKILL.md`;
+    if (!existsSync(skillFile)) {
+      errors.push(`${file}: the skill ${skill} does not exist.`);
+    } else if (readStandardOf(readFrontmatter(skillFile)) !== name) {
+      errors.push(`${skillFile}: set "metadata.standard" to ${name}.`);
+    }
+  }
+
+  for (const [, link = ''] of text.matchAll(/\]\((\.{1,2}\/[^)#]+)/g)) {
+    if (
+      !/^(?:\.\/[a-z0-9-]+\.md|\.\.\/skills\/[a-z0-9-]+\/SKILL\.md|\.\.\/docs\/adr\/[a-z0-9-]+\.md)$/.test(
+        link,
+      )
+    ) {
+      errors.push(
+        `${file}: include the example instead of linking to ${link}.`,
+      );
+    } else if (!existsSync(path.join('standards', link))) {
+      errors.push(`${file}: ${link} does not exist.`);
+    }
+  }
+
+  const headings = withoutFencedCode(text)
+    .match(/^## .+$/gm)
+    ?.join('\n');
+  if (
+    headings !==
+    [
+      '## Decision',
+      '## Why',
+      '## Requirements',
+      '## Adopt it',
+      '## Examples',
+      '## Exceptions',
+      '## Related',
+    ].join('\n')
+  ) {
+    errors.push(`${file}: the sections do not match ${template}.`);
   }
 }
 
@@ -424,6 +620,23 @@ for (const name of skills) checkSkill(name);
 for (const name of rules) checkRule(name);
 for (const file of standards) checkStandard(file);
 for (const file of prompts) checkPrompt(file);
+
+// A requirement ID such as QC-3 that a skill or a standard cites must exist.
+const prefixes = new Map(
+  [...modern].map(([name, { prefix, ids }]) => [prefix, { name, ids }]),
+);
+for (const file of globSync('{skills,standards}/**/*.md')) {
+  for (const [id, prefix = ''] of readFileSync(file, 'utf8').matchAll(
+    /\b([A-Z]{2,4})-\d+\b/g,
+  )) {
+    const owner = prefixes.get(prefix);
+    if (owner && !owner.ids.has(id)) {
+      errors.push(
+        `${file.replaceAll('\\', '/')}: ${id} is not a requirement of standards/${owner.name}.md.`,
+      );
+    }
+  }
+}
 // A prompt is only at prompts/<topic>/<task>.md, so a deeper file would skip every check.
 for (const file of globSync('prompts/*/*/**/*.md')) {
   errors.push(
@@ -497,9 +710,10 @@ if (baseIndex !== -1) {
   }).split('\n');
   for (const file of standards) {
     const name = path.basename(file, '.md');
+    const own = modern.get(name)?.skills ?? [name];
     const updated = changed.filter(
       (item) =>
-        item.startsWith(`skills/${name}/`) ||
+        own.some((skill) => item.startsWith(`skills/${skill}/`)) ||
         [...ruleSkills].some(
           ([rule, named]) =>
             item === `rules/${rule}.md` && named.includes(name),
