@@ -66,6 +66,7 @@ for (const file of standards) {
 }
 // The verbs that start the name of a task skill, in the imperative. Guides start with a gerund. Add a verb when a new skill needs it.
 const verbs = new Set([
+  'add',
   'audit',
   'bootstrap',
   'build',

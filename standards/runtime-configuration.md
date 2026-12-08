@@ -65,4 +65,4 @@ Breaks the standard: `process.env.API_KEY ?? 'dev-key'` (RC-5), `process.env.FEA
 ## Related
 
 - [Input validation](./input-validation.md): Check untrusted data once, where it enters the system, with strict schemas and limits, so the rest of the code can trust it.
-- [Logging](./write-structured-logs.md): Write logs as JSON, so you can search and filter them.
+- [Logging](./logging.md): Write service logs as one JSON object per line, with static messages, consistent fields, and no secrets, so they can be searched and followed across services.

@@ -9,7 +9,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 ## Apply when relevant
 
 - [`architecture-decisions`](../rules/architecture-decisions.md): Record hard-to-reverse architecture decisions as numbered MADR files in docs/adr/, and never rewrite an accepted one.
-- [`logging`](../rules/logging.md): Write service logs as one-line JSON with a time, a level, a static message, the service, and a trace ID, and redact secrets and personal data.
 
 ## Apply to matching files
 

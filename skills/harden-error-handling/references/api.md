@@ -41,7 +41,7 @@ Clients handle every error with the same code when every error has the same shap
    | `429`        | Too many requests; add a `Retry-After` header        |
    | `500`, `503` | Something failed on the server                       |
 
-4. **Keep internals out.** For a `500`, return a generic `detail` and the trace ID. Log the error with its cause under the same ID (see the `write-structured-logs` skill).
+4. **Keep internals out.** For a `500`, return a generic `detail` and the trace ID. Log the error with its cause under the same ID (see the `add-structured-logs` skill).
 
 5. **Treat `type` URIs as part of the API.** Changing one is a breaking change.
 

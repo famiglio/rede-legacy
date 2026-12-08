@@ -38,7 +38,7 @@ A secret in Git, in a log, or in the browser is public. Keep secrets in the envi
 
 4. **Keep secrets out of the browser.** A variable named `NEXT_PUBLIC_*`, `VITE_*`, `PUBLIC_*`, or `REACT_APP_*` ends up in the bundle.
 
-5. **Keep secrets out of logs.** Redact headers, cookies, and passwords in the logger (see the `write-structured-logs` skill).
+5. **Keep secrets out of logs.** Redact headers, cookies, and passwords in the logger (see the `add-structured-logs` skill).
 
 6. **In CI, prefer OIDC** to stored keys, for clouds and for npm (see the `publish-package` skill).
 

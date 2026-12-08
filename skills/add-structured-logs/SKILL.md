@@ -1,16 +1,34 @@
 ---
-name: write-structured-logs
+name: add-structured-logs
 description: Set up and write structured JSON logs - one line per event, ISO time, level names, static messages with fields, service and trace IDs, error objects, and redaction of secrets - with pino in Node.js. Use when adding logging to a service, choosing log levels, or reviewing log calls.
 license: MIT
 compatibility: The example uses pino 10.
 metadata:
   author: famiglio
   category: code
+  standard: logging
 ---
 
-# Write Structured Logs
+# Add Structured Logs
 
 Write logs as JSON, so you can search and filter them, and follow one request across services.
+
+<!-- requirements:start logging -->
+
+## Requirements
+
+Follow these requirements of the Logging standard (`standards/logging.md`). Cite their IDs in reviews and commit messages.
+
+- **LG-1** (must) In services, log through one logger as one JSON object per line on `stdout`. Never use `console.log`.
+- **LG-2** (must) Write on each line an ISO 8601 UTC `time`, a `level`, a static `message`, the `service`, and the `trace_id` when there is one, with the same field names in every service.
+- **LG-3** (must) Keep the message static, and put the values in fields: `logger.info({ orderId, durationMs }, 'order created')`.
+- **LG-4** (must) Use the levels consistently: `debug` for diagnostics, `info` for milestones, `warn` for problems the code recovers from, `error` for failed operations, and `fatal` for errors that stop the process.
+- **LG-5** (must) Log errors as objects, with their type, message, stack, and cause.
+- **LG-6** (must) Redact credentials, authorization headers, cookies, and personal data in the logger's configuration.
+- **LG-7** (must not) Log full request or response bodies, or large arrays, at `info` on hot paths.
+- **LG-8** (should) Log an error once, where it is handled, not at every layer it passes through.
+
+<!-- requirements:end -->
 
 ## Procedure
 

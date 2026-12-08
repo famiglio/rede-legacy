@@ -55,7 +55,7 @@ Follow these requirements of the Error handling standard (`standards/error-handl
 3. **Fix them one commit at a time, with a test for each fix:**
    - **Throwing, catching, and wrapping in TypeScript:** follow [TypeScript](references/typescript.md).
    - **HTTP API error responses:** follow [API errors](references/api.md).
-   - **Logging the error once, with its cause:** use the `write-structured-logs` skill.
+   - **Logging the error once, with its cause:** use the `add-structured-logs` skill.
    - **Untrusted data:** use the `validate-input` skill.
 
 ## Verification

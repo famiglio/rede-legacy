@@ -30,7 +30,7 @@ The message of an error says what failed; its cause says why. An error rethrown 
 - **EH-4** (must not) Leave a `catch` block empty. To ignore an expected error, check its code, rethrow every other error, and write why in a comment.
 - **EH-5** (should) Return a discriminated union for outcomes the caller must handle, and throw for bugs and failures of the infrastructure.
 - **EH-6** (must) In a command-line tool, catch the top-level rejection, write a clear message to `stderr`, and set `process.exitCode = 1` instead of calling `process.exit(1)`.
-- **EH-7** (must) Log an error once, where it is handled, with its cause (see the [logging](./write-structured-logs.md) standard).
+- **EH-7** (must) Log an error once, where it is handled, with its cause (see the [logging](./logging.md) standard).
 
 ### In HTTP APIs
 
