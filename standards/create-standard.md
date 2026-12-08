@@ -91,4 +91,4 @@ It passes, and the standard is listed in `standards/README.md`.
 ## Related
 
 - [Agent skills](./create-agent-skill.md): Write skills that agents choose at the right moment and follow without guessing.
-- [Agent rules](./create-agent-rule.md): Write rules that agents follow in every matching session.
+- [AI agents](./ai-agents.md): Give every coding agent one short AGENTS.md, with the must requirements of the adopted standards, and the standards themselves in docs/standards/.

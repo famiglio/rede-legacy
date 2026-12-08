@@ -35,6 +35,17 @@ const index = readFileSync('standards/README.md', 'utf8');
 const errors: string[] = [];
 
 /**
+ * Reads the "## Requirements" section of a standard, so examples elsewhere
+ * that look like requirements are not counted.
+ *
+ * @param text - The content of the standard.
+ * @returns The lines of the section, without its heading.
+ */
+function readRequirements(text: string): string {
+  return /\n## Requirements\n([\s\S]*?)(?=\n## |$)/.exec(text)?.[1] ?? '';
+}
+
+/**
 A standard in the template of ADR 0010: its prefix, its requirement IDs, and its skills.
 */
 interface Standard {
@@ -54,7 +65,7 @@ for (const file of standards) {
   const prefix = readText(frontmatter, 'prefix');
   if (!prefix) continue;
   const ids = new Set(
-    readFileSync(file, 'utf8')
+    readRequirements(readFileSync(file, 'utf8'))
       .matchAll(/^- \*\*([A-Z]{2,4}-\d+)\*\* /gm)
       .map((match) => match[1] ?? ''),
   );
@@ -67,6 +78,7 @@ for (const file of standards) {
 // The verbs that start the name of a task skill, in the imperative. Guides start with a gerund. Add a verb when a new skill needs it.
 const verbs = new Set([
   'add',
+  'adopt',
   'audit',
   'bootstrap',
   'build',
@@ -492,7 +504,7 @@ function checkModernStandard(file: string): void {
       );
     }
   }
-  const lines = text
+  const lines = readRequirements(text)
     .matchAll(/^- \*\*([A-Z]{2,4})-(\d+)\*\* (.*)$/gm)
     .toArray();
   if (lines.length === 0) errors.push(`${file}: add at least one requirement.`);

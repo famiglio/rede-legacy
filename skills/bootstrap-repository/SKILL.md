@@ -66,18 +66,18 @@ Follow these requirements of the Repository baseline standard (`standards/reposi
 
 4. **Run each step with its skills,** in this order. After each step, run the checks that exist so far, commit, push, and close its issue.
 
-   | Step            | Skills                                                                                                                             |
-   | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-   | Baseline files  | `audit-repository`, which also sets up `.config/`, `.gitignore`, and `.gitattributes`                                              |
-   | Editor          | EditorConfig, and VS Code for VS Code teams, from spellbook                                                                        |
-   | Project         | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo` for a monorepo                                   |
-   | Code quality    | ESLint, Prettier, CSpell, and TypeScript from spellbook, or Ruff for Python; `run-quality-checks`                                  |
-   | Commits         | Commitlint and czg from spellbook, `configure-lefthook`                                                                            |
-   | Tests           | `add-tests`: Vitest, Playwright for an app, or pytest                                                                              |
-   | Dependencies    | `update-dependencies`, or uv for Python, and `configure-renovate`                                                                  |
-   | Releases        | `prepare-release`, with `publish-package` for a published package                                                                  |
-   | Agents and docs | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter |
-   | GitHub          | `create-github-workflow`, `audit-github-actions`, `configure-coderabbit`                                                           |
+   | Step            | Skills                                                                                            |
+   | --------------- | ------------------------------------------------------------------------------------------------- |
+   | Baseline files  | `audit-repository`, which also sets up `.config/`, `.gitignore`, and `.gitattributes`             |
+   | Editor          | EditorConfig, and VS Code for VS Code teams, from spellbook                                       |
+   | Project         | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo` for a monorepo  |
+   | Code quality    | ESLint, Prettier, CSpell, and TypeScript from spellbook, or Ruff for Python; `run-quality-checks` |
+   | Commits         | Commitlint and czg from spellbook, `configure-lefthook`                                           |
+   | Tests           | `add-tests`: Vitest, Playwright for an app, or pytest                                             |
+   | Dependencies    | `update-dependencies`, or uv for Python, and `configure-renovate`                                 |
+   | Releases        | `prepare-release`, with `publish-package` for a published package                                 |
+   | Agents and docs | `adopt-famiglio`, `write-docs`, and `write-adr` to record the choice of the starter               |
+   | GitHub          | `create-github-workflow`, `audit-github-actions`, `configure-coderabbit`                          |
 
    Skip a step that does not apply, such as releases for an app that is not published, and say why in its issue.
 

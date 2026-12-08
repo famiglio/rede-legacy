@@ -31,7 +31,6 @@ Each topic has a skill for agents and a standard for people, with the same name,
 | ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------ |
 | `skills/<name>/SKILL.md` | [`create-agent-skill`](./skills/create-agent-skill/SKILL.md) | [`skill.template.md`](./skills/create-agent-skill/assets/skill.template.md)    |
 | `standards/<name>.md`    | [`create-standard`](./skills/create-standard/SKILL.md)       | [`standard.template.md`](./skills/create-standard/assets/standard.template.md) |
-| `rules/<topic>.md`       | [`create-agent-rule`](./skills/create-agent-rule/SKILL.md)   | [`rule.template.md`](./skills/create-agent-rule/assets/rule.template.md)       |
 
 [Naming](./docs/naming.md) lists the name of each file. For a new topic, list the standard in [`standards/README.md`](./standards/README.md), and change the standard in the same pull request as its skill or rule.
 

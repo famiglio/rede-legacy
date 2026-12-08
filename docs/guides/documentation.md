@@ -14,7 +14,7 @@ The agent reads the code, the scripts, and the existing docs, and lists what is 
 
 Check it: read the list of what the agent could not verify, and follow the installation steps in a fresh clone.
 
-Read more: [project docs](../../standards/documentation.md), [decision records](../../standards/documentation.md), [AGENTS.md](../../standards/create-agents-md.md).
+Read more: [documentation](../../standards/documentation.md), [AI agents](../../standards/ai-agents.md).
 
 ## Record a decision
 

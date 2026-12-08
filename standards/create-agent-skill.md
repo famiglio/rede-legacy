@@ -105,5 +105,5 @@ All pass. `validate:skills` runs skills-ref, the reference validator of the Agen
 ## Related
 
 - [Standards](./create-standard.md): Write a standard that explains a convention to people.
-- [Agent rules](./create-agent-rule.md): Write rules that agents follow in every matching session.
+- [AI agents](./ai-agents.md): Give every coding agent one short AGENTS.md, with the must requirements of the adopted standards, and the standards themselves in docs/standards/.
 - [Naming](./naming.md): Name files, folders, scripts, and workflows in one predictable way, so they work on every system and anyone can guess them.

@@ -62,4 +62,4 @@ The agent audits the repository and shows you the findings, grouped by size of c
 
 Check it: read the list of what the agent fixed and what it left for later, and open `docs/standards/README.md`.
 
-Read more: [repository audit](../../standards/repository-baseline.md), [installing the standards](../../standards/set-up-standards.md). To give the rules to GitHub Copilot too, see [setting up GitHub Copilot](../../standards/set-up-github-copilot.md).
+Read more: [repository baseline](../../standards/repository-baseline.md), [AI agents](../../standards/ai-agents.md).

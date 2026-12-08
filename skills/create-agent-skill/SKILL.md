@@ -17,7 +17,7 @@ Write a skill that an agent chooses at the right moment, and follows without gue
 
 ## Procedure
 
-1. **Check that it is a skill.** A skill holds the steps of a task, and agents load it only when the task needs it. A limit that applies in every session is a rule (see the `create-agent-rule` skill). An explanation for people is a standard (see the `create-standard` skill).
+1. **Check that it is a skill.** A skill holds the steps of a task, and agents load it only when the task needs it. A limit that applies in every session is a requirement of a standard, which reaches agents through `AGENTS.md`. An explanation for people is a standard (see the `create-standard` skill).
 
 2. **Name it with a verb in the imperative and what it acts on,** in lowercase kebab-case, up to 64 characters: `configure-lefthook`, `create-dockerfile`, `prepare-release`. Write the object in the singular when the skill works on one thing, such as `review-pull-request`, and in the plural only for a set or a name, such as `audit-github-actions`. A convention without steps is not a skill: it lives only in its standard, such as `standards/naming.md`. A task that creates a file starts with `create`. The folder has the same name. Never use `anthropic` or `claude`, and never use a vague name such as `helper` or `utils`.
 
