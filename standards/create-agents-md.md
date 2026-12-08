@@ -38,11 +38,13 @@ Copying the rules into `AGENTS.md`. The copy drifts, and every session loads all
 
 ### Correct way
 
-`AGENTS.md` holds the shared instructions, and `CLAUDE.md` imports it with `@AGENTS.md`.
+`AGENTS.md` holds the shared instructions, and `CLAUDE.md` imports it with `@AGENTS.md`. `CLAUDE.md` is required: Claude Code does not read `AGENTS.md` by itself. Do the same with `GEMINI.md` when the team uses Gemini.
 
 ### Bad way
 
 Different instructions in `AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`. Each agent works differently.
+
+No `CLAUDE.md` at all. Claude Code then ignores `AGENTS.md` and the rules.
 
 ---
 
@@ -69,7 +71,7 @@ Different instructions in `AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`. Each agent 
 
 ## Verification
 
-Open the file: it fits on one page, its links work, and its commands run.
+Open the file: it fits on one page, its links work, and its commands run. `CLAUDE.md` exists and imports `AGENTS.md`.
 
 ## Troubleshooting
 

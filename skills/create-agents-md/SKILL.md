@@ -1,6 +1,6 @@
 ---
 name: create-agents-md
-description: Write a short AGENTS.md that every coding agent reads first - how to start a session, the commands to install and check the project, and links to the rules instead of copies - and keep CLAUDE.md or GEMINI.md pointing to it. Use when creating, reviewing, or shortening AGENTS.md, CLAUDE.md, GEMINI.md, or .github/copilot-instructions.md.
+description: Write a short AGENTS.md that every coding agent reads first - how to start a session, the commands to install and check the project, and links to the rules instead of copies - and create the CLAUDE.md (and GEMINI.md) that imports it. Use when creating, reviewing, or shortening AGENTS.md, CLAUDE.md, GEMINI.md, or .github/copilot-instructions.md.
 license: MIT
 metadata:
   author: famiglio
@@ -33,12 +33,15 @@ Give every agent the same short entry point, so it starts each session the same 
 
 5. **Keep it short,** about a page. Move procedures to skills (see the `create-agent-skill` skill) and limits to rules (see the `create-agent-rule` skill).
 
-6. **Point agent-specific files to it.** A `CLAUDE.md` with the line `@AGENTS.md` makes Claude Code import it. Keep in those files only what is specific to that agent.
+6. **Create `CLAUDE.md` when it is missing,** with the single line `@AGENTS.md`. Claude Code does not read `AGENTS.md` by itself: without this file, every Claude Code session ignores the rules. When `CLAUDE.md` exists, make sure it imports `AGENTS.md`, and keep in it only what is specific to Claude Code.
+
+7. **Ask whether the team uses Gemini.** If it does, do the same for `GEMINI.md`.
 
 ## Verification
 
 ```bash
 wc -l AGENTS.md
+grep -qx '@AGENTS.md' CLAUDE.md && echo "CLAUDE.md imports AGENTS.md"
 ```
 
 The file is short, every link in it works, and every command in it runs.
