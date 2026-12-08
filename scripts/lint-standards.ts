@@ -1,7 +1,8 @@
 /**
- * @file Checks the standards in standards/, the skills in skills/, and the rules in
- * rules/ against their templates, in the assets/ of the create-agent-skill,
- * create-agent-rule, and create-standard skills, and the prompts in
+ * @file Checks the standards in standards/, the skills in skills/ and
+ * .claude/skills/, and the rules in rules/ against their templates, in the
+ * assets/ of the create-agent-skill and create-standard skills in
+ * .claude/skills/, and the prompts in
  * prompts/ against the form in docs/architecture.md.
  *
  * A standard with a "prefix" follows the template of ADR 0010: its requirement
@@ -25,6 +26,11 @@ const standards = globSync('standards/*.md')
   .map((file) => file.replaceAll('\\', '/'))
   .filter((file) => path.basename(file) !== 'README.md');
 const skills = globSync('skills/*/').map((folder) =>
+  path.basename(folder.replaceAll('\\', '/')),
+);
+// The skills that maintain rede. Claude Code loads them in this repository
+// only, and they apply no standard.
+const maintainerSkills = globSync('.claude/skills/*/').map((folder) =>
   path.basename(folder.replaceAll('\\', '/')),
 );
 const rules = globSync('rules/*.md').map((file) => path.basename(file, '.md'));
@@ -192,15 +198,16 @@ function withoutFencedCode(text: string): string {
 }
 
 /**
- * Checks a skill against skills/create-agent-skill/assets/skill.template.md.
+ * Checks a skill against .claude/skills/create-agent-skill/assets/skill.template.md.
  *
  * @param name - The name of the skill's folder.
+ * @param root - The folder that holds it: skills, or .claude/skills.
  * @see https://agentskills.io/specification
  */
-function checkSkill(name: string): void {
-  const file = `skills/${name}/SKILL.md`;
+function checkSkill(name: string, root = 'skills'): void {
+  const file = `${root}/${name}/SKILL.md`;
   if (!existsSync(file)) {
-    errors.push(`skills/${name}: add a SKILL.md.`);
+    errors.push(`${root}/${name}: add a SKILL.md.`);
     return;
   }
   const frontmatter = readFrontmatter(file);
@@ -211,7 +218,7 @@ function checkSkill(name: string): void {
     )
   ) {
     errors.push(
-      `${file}: the frontmatter does not match skills/create-agent-skill/assets/skill.template.md.`,
+      `${file}: the frontmatter does not match .claude/skills/create-agent-skill/assets/skill.template.md.`,
     );
   }
   if (readText(frontmatter, 'name') !== name) {
@@ -235,7 +242,8 @@ function checkSkill(name: string): void {
     errors.push(`${file}: "compatibility" is longer than 500 characters.`);
   }
   const standard = readStandardOf(frontmatter);
-  if (standard) {
+  // Maintainer skills apply no standard.
+  if (root === 'skills' && standard) {
     if (!existsSync(`standards/${standard}.md`)) {
       errors.push(
         `${file}: the standard standards/${standard}.md does not exist.`,
@@ -245,7 +253,7 @@ function checkSkill(name: string): void {
         `${file}: list the skill in "skills" of standards/${standard}.md.`,
       );
     }
-  } else if (!existsSync(`standards/${name}.md`)) {
+  } else if (root === 'skills' && !existsSync(`standards/${name}.md`)) {
     errors.push(
       `${file}: name its standard in "metadata.standard", such as "standard: git-commits".`,
     );
@@ -279,18 +287,18 @@ function checkSkill(name: string): void {
       `${file}: about ${Math.round(skillBody.length / 4)} tokens, more than 5000. Move tasks to references/.`,
     );
   }
-  if (globSync(`skills/${name}/assets/**/SKILL.md`).length > 0) {
+  if (globSync(`${root}/${name}/assets/**/SKILL.md`).length > 0) {
     errors.push(
-      `skills/${name}/assets: rename SKILL.md to skill.template.md, or agents load it as a skill.`,
+      `${root}/${name}/assets: rename SKILL.md to skill.template.md, or agents load it as a skill.`,
     );
   }
 
-  const references = globSync(`skills/${name}/references/*.md`).map((item) =>
+  const references = globSync(`${root}/${name}/references/*.md`).map((item) =>
     item.replaceAll('\\', '/'),
   );
   const skillText = readFileSync(file, 'utf8');
   for (const reference of references) {
-    const relative = reference.slice(`skills/${name}/`.length);
+    const relative = reference.slice(`${root}/${name}/`.length);
     if (!skillText.includes(`](${relative})`)) {
       errors.push(`${file}: link to ${relative}, or remove it.`);
     }
@@ -379,7 +387,7 @@ function checkRule(name: string): void {
 }
 
 /**
- * Checks a standard against skills/create-standard/assets/standard.template.md.
+ * Checks a standard against .claude/skills/create-standard/assets/standard.template.md.
  *
  * @param file - A path such as `standards/write-adr.md`.
  */
@@ -434,14 +442,14 @@ function checkStandard(file: string): void {
     /^## Purpose\n## Prerequisites\n## Dependencies\n(?:## .+\n### Correct way\n### Bad way\n)+## Examples\n(?:### .+\n)*## Verification\n## Troubleshooting\n## Related$/;
   if (!order.test(headings ?? '')) {
     errors.push(
-      `${file}: the sections do not match skills/create-standard/assets/standard.template.md.`,
+      `${file}: the sections do not match .claude/skills/create-standard/assets/standard.template.md.`,
     );
   }
 }
 
 /**
  * Checks a standard against the template of ADR 0010, in
- * skills/create-standard/assets/standard.template.md.
+ * .claude/skills/create-standard/assets/standard.template.md.
  *
  * @param file - A path such as `standards/git-commits.md`.
  */
@@ -454,7 +462,7 @@ function checkModernStandard(file: string): void {
     ids: new Set(),
     skills: [],
   };
-  const template = 'skills/create-standard/assets/standard.template.md';
+  const template = '.claude/skills/create-standard/assets/standard.template.md';
 
   if (
     !/^id: .+\ntitle: .+\nsummary: .+\nprefix: .+\nlabels: \[.*\]\nskills: \[.*\]\nstatus: (?:draft|adopted|deprecated)$/.test(
@@ -632,6 +640,7 @@ function checkPrompt(file: string): void {
 }
 
 for (const name of skills) checkSkill(name);
+for (const name of maintainerSkills) checkSkill(name, '.claude/skills');
 for (const name of rules) checkRule(name);
 for (const file of standards) checkStandard(file);
 for (const file of prompts) checkPrompt(file);

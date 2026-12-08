@@ -21,6 +21,7 @@ A skill holds the procedure. A rule holds only the policy, and names its skill f
 | ------------------------------- | ---------------------------------------------------------------------------------------------- |
 | `skills/<name>/`                | `SKILL.md`, and optionally `references/` (one task per file) and `assets/` (files to copy)     |
 | `skills/*/assets/*.template.md` | The templates of a skill, a reference, a rule, and a standard, in the skills that explain them |
+| `.claude/skills/<name>/`        | The skills that maintain rede, which the plugin does not ship                                  |
 | `rules/`                        | One rule per file, with the `trigger` that says when it applies                                |
 | `standards/`                    | One standard per topic, and `README.md`, the index for people                                  |
 | `prompts/<topic>/`              | Ready requests that start a job of one or more skills, and `README.md`, their index            |

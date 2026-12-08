@@ -21,7 +21,7 @@ export default defineConfig([
     // A standard repeats its frontmatter title as its "# " heading.
     files: [
       'standards/*.md',
-      'skills/create-standard/assets/standard.template.md',
+      '.claude/skills/create-standard/assets/standard.template.md',
     ],
     rules: { 'markdown/no-multiple-h1': ['error', { frontmatterTitle: '' }] },
   },

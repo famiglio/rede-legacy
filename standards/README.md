@@ -30,12 +30,9 @@ The standards are the rede: the conventions that every Famiglio project shares. 
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
 - [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps. (skills: [update-dependencies](../skills/update-dependencies/SKILL.md), [configure-renovate](../skills/configure-renovate/SKILL.md))
 
-### Agents and documentation
+### Agents
 
-- [Agent skills](./create-agent-skill.md): Write skills that agents choose at the right moment and follow without guessing. ([skill](../skills/create-agent-skill/SKILL.md))
 - [AI agents](./ai-agents.md): Give every coding agent one short AGENTS.md, with the must requirements of the adopted standards, and the standards themselves in docs/standards/. ([skill](../skills/adopt-famiglio/SKILL.md))
-- [Standards](./create-standard.md): Write a standard that explains a convention to people. ([skill](../skills/create-standard/SKILL.md))
-- [Agent plugins](./audit-agent-plugin.md): Check that a plugin gives every agent the same skills and rules, under one name and version. ([skill](../skills/audit-agent-plugin/SKILL.md))
 
 ### Code
 
