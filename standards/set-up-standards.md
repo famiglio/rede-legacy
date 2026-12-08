@@ -89,4 +89,4 @@ Every standard in the folder is listed in `docs/standards/README.md`.
 
 ## Related
 
-- [Project docs](./write-docs.md): Document a project in docs/, and record how it applies the standards.
+- [Documentation](./documentation.md): Keep a short README, the project docs in docs/, and the decisions that are hard to reverse in numbered ADRs, all true to the code.

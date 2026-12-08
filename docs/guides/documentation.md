@@ -14,7 +14,7 @@ The agent reads the code, the scripts, and the existing docs, and lists what is 
 
 Check it: read the list of what the agent could not verify, and follow the installation steps in a fresh clone.
 
-Read more: [project docs](../../standards/write-docs.md), [decision records](../../standards/write-adr.md), [AGENTS.md](../../standards/create-agents-md.md).
+Read more: [project docs](../../standards/documentation.md), [decision records](../../standards/documentation.md), [AGENTS.md](../../standards/create-agents-md.md).
 
 ## Record a decision
 
@@ -28,7 +28,7 @@ The values are the choice, the problem that forced it, the options, and the chos
 
 Check it: the record says why the other options lost, and the index links it.
 
-Read more: [decision records](../../standards/write-adr.md).
+Read more: [decision records](../../standards/documentation.md).
 
 ## Document source files
 

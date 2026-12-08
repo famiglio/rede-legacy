@@ -11,7 +11,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge. (skills: [review-pull-request](../skills/review-pull-request/SKILL.md), [configure-coderabbit](../skills/configure-coderabbit/SKILL.md))
 - [Quality checks](./quality-checks.md): Run the same linters, formatter, spelling, type, and test checks on every computer, in Git hooks, and in CI, with scripts that say whether they change files. (skills: [run-quality-checks](../skills/run-quality-checks/SKILL.md), [configure-lefthook](../skills/configure-lefthook/SKILL.md))
 - [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
-- [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
+- [Documentation](./documentation.md): Keep a short README, the project docs in docs/, and the decisions that are hard to reverse in numbered ADRs, all true to the code. (skills: [write-docs](../skills/write-docs/SKILL.md), [write-adr](../skills/write-adr/SKILL.md))
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
 - [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps. (skills: [update-dependencies](../skills/update-dependencies/SKILL.md), [configure-renovate](../skills/configure-renovate/SKILL.md))
 
@@ -20,7 +20,6 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Agent skills](./create-agent-skill.md): Write skills that agents choose at the right moment and follow without guessing. ([skill](../skills/create-agent-skill/SKILL.md))
 - [Agent rules](./create-agent-rule.md): Write rules that agents follow in every matching session. ([skill](../skills/create-agent-rule/SKILL.md))
 - [Standards](./create-standard.md): Write a standard that explains a convention to people. ([skill](../skills/create-standard/SKILL.md))
-- [Project docs](./write-docs.md): Document a project in docs/, and record how it applies the standards. ([skill](../skills/write-docs/SKILL.md))
 - [Installing the standards](./set-up-standards.md): Install the Famiglio standards that a project follows in its docs. ([skill](../skills/set-up-standards/SKILL.md))
 - [Setting up GitHub Copilot](./set-up-github-copilot.md): Install the Famiglio rules that GitHub Copilot follows in a project. ([skill](../skills/set-up-github-copilot/SKILL.md))
 - [Agent plugins](./audit-agent-plugin.md): Check that a plugin gives every agent the same skills and rules, under one name and version. ([skill](../skills/audit-agent-plugin/SKILL.md))

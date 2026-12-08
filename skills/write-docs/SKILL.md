@@ -5,11 +5,31 @@ license: MIT
 metadata:
   author: famiglio
   category: workflow
+  standard: documentation
 ---
 
 # Write Docs
 
 Keep the documentation of a project in `docs/`, true to the code, and easy to find from the README.
+
+<!-- requirements:start documentation -->
+
+## Requirements
+
+Follow these requirements of the Documentation standard (`standards/documentation.md`). Cite their IDs in reviews and commit messages.
+
+- **DC-1** (must) Keep the README short: what the project is, how to install or try it, and links to `docs/` and `CONTRIBUTING.md`.
+- **DC-2** (must) Put the documents in `docs/`, one topic per file, in kebab-case, and list every one of them in `docs/README.md`.
+- **DC-3** (must) Check every command and path in a document against the repository, and link to the code instead of copying it.
+- **DC-4** (must) Update the docs in the same pull request as the change they describe.
+- **DC-5** (must) Record the standards the project applies in `docs/standards/README.md`, and each departure, with its reason, in `docs/standards/<id>.local.md` or an ADR. Never edit the copy of a standard.
+- **DC-6** (must) Write an ADR for a choice that affects the whole system or is hard to reverse, such as a framework, a database, a public API or schema, a security boundary, or how the software is distributed. Skip routine fixes and local refactors.
+- **DC-7** (must) Name it `docs/adr/NNNN-<kebab-case-title>.md`, with the next free four-digit number, starting at `0001`.
+- **DC-8** (must) Compare at least two options, and write the good and the bad consequences of the decision.
+- **DC-9** (must) Use the statuses `proposed`, `accepted`, `rejected`, `deprecated`, or `superseded by NNNN`.
+- **DC-10** (must not) Rewrite an accepted ADR to reverse it. Write a new one, and change only the status of the old one, with a link.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 

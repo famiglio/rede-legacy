@@ -7,7 +7,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 
 ## Apply when relevant
 
-- [`architecture-decisions`](../rules/architecture-decisions.md): Record hard-to-reverse architecture decisions as numbered MADR files in docs/adr/, and never rewrite an accepted one.
 
 ## Apply to matching files
 
