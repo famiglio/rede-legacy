@@ -48,12 +48,11 @@ These standards explain the conventions in Rede to people. The links after each 
 
 - [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))
-- [Monorepo structure](./bootstrap-monorepo-with-pnpm.md): Give every package of a monorepo the same shape, and keep the root for shared tools. ([skill](../skills/bootstrap-monorepo-with-pnpm/SKILL.md))
+- [Monorepos](./monorepos.md): Lay out a monorepo with pnpm workspaces and Turborepo, so every package has the same shape and the root holds only what all of them share. ([skill](../skills/bootstrap-monorepo/SKILL.md))
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks. ([skill](../skills/bootstrap-python-project/SKILL.md))
 - [Playwright](./test-with-playwright.md): Test your application in a real browser, the way a person uses it. ([skill](../skills/test-with-playwright/SKILL.md))
 - [Ruff](./configure-ruff.md): Find likely bugs in Python code, and format it the same way everywhere. ([skill](../skills/configure-ruff/SKILL.md))
-- [Turborepo](./configure-turborepo.md): Run scripts across a monorepo in the right order, and skip work that is already done. ([skill](../skills/configure-turborepo/SKILL.md))
 - [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing. ([skill](../skills/configure-typescript/SKILL.md))
 - [pytest](./test-with-pytest.md): Run fast, isolated tests for your Python code. ([skill](../skills/test-with-pytest/SKILL.md))
 - [uv](./configure-uv.md): Install the same Python and the same packages on every computer and in CI. ([skill](../skills/configure-uv/SKILL.md))

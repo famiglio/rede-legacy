@@ -1,23 +1,15 @@
----
-name: configure-turborepo
-description: Run and cache the tasks of a monorepo with Turborepo - turbo.json task graphs with ^build, accurate outputs, no cache for tasks that change files, root tasks, and filters. Use when creating or changing turbo.json, adding a task, or when a cached result is wrong or nothing is cached.
-license: MIT
-compatibility: Requires turbo 2. Tested with 2.11.
-metadata:
-  author: famiglio
-  category: tooling
----
-
 # Configure Turborepo
+
+Read this to set up `turbo.json`, add a task, or fix a cached result.
 
 Run the scripts of every package in the right order, and skip work whose inputs did not change.
 
-## Prerequisites
+## Before you start
 
 - The repository is a workspace with several packages, such as a pnpm workspace.
 - The packages use the same script names: `build`, `test`, `lint:types`.
 
-## Procedure
+## Steps
 
 1. **Install** at the root: `pnpm add -D -w turbo`.
 

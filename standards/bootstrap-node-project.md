@@ -80,6 +80,6 @@ Every command passes.
 
 ## Related
 
-- [Monorepo structure](./bootstrap-monorepo-with-pnpm.md): Give every package of a monorepo the same shape, and keep the root for shared tools.
+- [Monorepos](./monorepos.md): Lay out a monorepo with pnpm workspaces and Turborepo, so every package has the same shape and the root holds only what all of them share.
 - [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks.
