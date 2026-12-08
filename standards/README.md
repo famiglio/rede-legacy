@@ -9,7 +9,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md))
 - [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge. (skills: [review-pull-request](../skills/review-pull-request/SKILL.md), [configure-coderabbit](../skills/configure-coderabbit/SKILL.md))
-- [Quality checks](./run-quality-checks.md): Run the same checks on your machine that CI runs. ([skill](../skills/run-quality-checks/SKILL.md), [rule](../rules/quality-checks.md))
+- [Quality checks](./quality-checks.md): Run the same linters, formatter, spelling, type, and test checks on every computer, in Git hooks, and in CI, with scripts that say whether they change files. (skills: [run-quality-checks](../skills/run-quality-checks/SKILL.md), [configure-lefthook](../skills/configure-lefthook/SKILL.md))
 - [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
 - [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
@@ -47,19 +47,15 @@ These standards explain the conventions in Rede to people. The links after each 
 
 ## Tools
 
-- [CSpell](./configure-cspell.md): Find spelling mistakes in code and documentation. ([skill](../skills/configure-cspell/SKILL.md))
 - [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))
-- [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code. ([skill](../skills/configure-eslint/SKILL.md))
 - [GitHub Actions](./create-github-workflow.md): Check every pull request automatically. ([skill](../skills/create-github-workflow/SKILL.md))
 - [Monorepo structure](./bootstrap-monorepo-with-pnpm.md): Give every package of a monorepo the same shape, and keep the root for shared tools. ([skill](../skills/bootstrap-monorepo-with-pnpm/SKILL.md))
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks. ([skill](../skills/bootstrap-python-project/SKILL.md))
-- [Lefthook](./configure-lefthook.md): Run checks automatically when you commit. ([skill](../skills/configure-lefthook/SKILL.md))
 - [Playwright](./test-with-playwright.md): Test your application in a real browser, the way a person uses it. ([skill](../skills/test-with-playwright/SKILL.md))
 - [pnpm](./managing-dependencies-with-pnpm.md): Install JavaScript packages, and manage projects that contain several packages. ([skill](../skills/managing-dependencies-with-pnpm/SKILL.md))
 - [Python with pnpm](./managing-python-dependencies-with-pnpm.md): Install the Python tools of a Node.js repository with the same pnpm install. ([skill](../skills/managing-python-dependencies-with-pnpm/SKILL.md))
-- [Prettier](./configure-prettier.md): Format your files automatically. ([skill](../skills/configure-prettier/SKILL.md))
 - [Renovate](./configure-renovate.md): Get a pull request when one of your dependencies has an update. ([skill](../skills/configure-renovate/SKILL.md))
 - [Ruff](./configure-ruff.md): Find likely bugs in Python code, and format it the same way everywhere. ([skill](../skills/configure-ruff/SKILL.md))
 - [Turborepo](./configure-turborepo.md): Run scripts across a monorepo in the right order, and skip work that is already done. ([skill](../skills/configure-turborepo/SKILL.md))

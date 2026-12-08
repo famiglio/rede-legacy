@@ -99,6 +99,6 @@ Hover over the function in your editor, and read the text that appears. If the p
 
 ## Related
 
-- [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code.
+- [Quality checks](./quality-checks.md): Run the same linters, formatter, spelling, type, and test checks on every computer, in Git hooks, and in CI, with scripts that say whether they change files.
 - [TypeScript modules](./writing-typescript-modules.md): Write imports and types that work with modern Node.js.
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

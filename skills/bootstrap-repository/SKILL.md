@@ -66,18 +66,18 @@ Follow these requirements of the Repository baseline standard (`standards/reposi
 
 4. **Run each step with its skills,** in this order. After each step, run the checks that exist so far, commit, push, and close its issue.
 
-   | Step            | Skills                                                                                                                                     |
-   | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-   | Baseline files  | `audit-repository`, which also sets up `.config/`, `.gitignore`, and `.gitattributes`                                                      |
-   | Editor          | EditorConfig, and VS Code for VS Code teams, from spellbook                                                                                |
-   | Project         | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo-with-pnpm` and `configure-turborepo` for a monorepo       |
-   | Code quality    | `configure-prettier`, `configure-eslint`, `configure-typescript`, `configure-cspell`, or `configure-ruff` for Python; `run-quality-checks` |
-   | Commits         | Commitlint and czg from spellbook, `configure-lefthook`                                                                                    |
-   | Tests           | `test-with-vitest`, `test-with-playwright` for an app, or `test-with-pytest`                                                               |
-   | Dependencies    | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                           |
-   | Releases        | `prepare-release`, with `publish-package` for a published package                                                                          |
-   | Agents and docs | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter         |
-   | GitHub          | `create-github-workflow`, `secure-github-actions`, `configure-coderabbit`                                                                  |
+   | Step            | Skills                                                                                                                               |
+   | --------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+   | Baseline files  | `audit-repository`, which also sets up `.config/`, `.gitignore`, and `.gitattributes`                                                |
+   | Editor          | EditorConfig, and VS Code for VS Code teams, from spellbook                                                                          |
+   | Project         | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo-with-pnpm` and `configure-turborepo` for a monorepo |
+   | Code quality    | ESLint, Prettier, CSpell, and TypeScript from spellbook, or `configure-ruff` for Python; `run-quality-checks`                        |
+   | Commits         | Commitlint and czg from spellbook, `configure-lefthook`                                                                              |
+   | Tests           | `test-with-vitest`, `test-with-playwright` for an app, or `test-with-pytest`                                                         |
+   | Dependencies    | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                     |
+   | Releases        | `prepare-release`, with `publish-package` for a published package                                                                    |
+   | Agents and docs | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter   |
+   | GitHub          | `create-github-workflow`, `secure-github-actions`, `configure-coderabbit`                                                            |
 
    Skip a step that does not apply, such as releases for an app that is not published, and say why in its issue.
 

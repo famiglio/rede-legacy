@@ -97,4 +97,4 @@ It finishes without an error and without changing the lockfile.
 
 ## Related
 
-- [Prettier](./configure-prettier.md): Format your files automatically.
+- [Quality checks](./quality-checks.md): Run the same linters, formatter, spelling, type, and test checks on every computer, in Git hooks, and in CI, with scripts that say whether they change files.

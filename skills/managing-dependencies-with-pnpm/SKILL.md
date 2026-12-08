@@ -49,7 +49,7 @@ Install packages fast, and keep the versions of a project, or of every package o
 
    Check what a package's script does before you add it. Never approve an unknown package just because the install failed.
 
-5. **Hoist only what tools must find.** pnpm does not expose the dependencies of your dependencies. For example, Prettier plugins need `publicHoistPattern` (see the `configure-prettier` skill).
+5. **Hoist only what tools must find.** pnpm does not expose the dependencies of your dependencies. For example, Prettier plugins need `publicHoistPattern` (see the spellbook Prettier skill).
 
 6. **Commit `pnpm-lock.yaml` with every change to a `package.json`**, and install with `--frozen-lockfile` in CI.
 

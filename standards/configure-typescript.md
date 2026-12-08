@@ -131,4 +131,4 @@ pnpm exec tsc -p tests
 
 ## Related
 
-- [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code.
+- [Quality checks](./quality-checks.md): Run the same linters, formatter, spelling, type, and test checks on every computer, in Git hooks, and in CI, with scripts that say whether they change files.

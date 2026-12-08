@@ -6,7 +6,7 @@ The names that `pnpm lint:standards` checks, and the ones it does not.
 | -------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
 | Skill and its folder | A task: an imperative verb and its object. A guide: a gerund and a plural object. Kebab-case      | `configure-eslint`, `writing-commit-messages`                |
 | Skill title          | The skill name in title case                                                                      | `# Configure ESLint`                                         |
-| Standard             | The skill name, in `standards/`                                                                   | `standards/configure-eslint.md`                              |
+| Standard             | The skill name, in `standards/`                                                                   | `standards/quality-checks.md`                                |
 | Standard title       | The topic, in sentence case                                                                       | `# ESLint`                                                   |
 | Prompt               | A task, in its topic folder: a verb and its object, kebab-case, not a skill name. A topic: a noun | `prompts/setup/start-node-project.md`                        |
 | Rule                 | A noun for the topic it constrains                                                                | `rules/commit-messages.md`                                   |

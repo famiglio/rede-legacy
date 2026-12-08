@@ -14,7 +14,7 @@ The agent runs the fixers, then the read-only checks, and fixes each failure at 
 
 Check it: the output of the checks passes, and the list of disabled rules is empty, or each rule in it has a reason that you accept.
 
-Read more: [quality checks](../../standards/run-quality-checks.md), [ESLint](../../standards/configure-eslint.md), [atomic commits](../../standards/git-commits.md).
+Read more: [quality checks](../../standards/quality-checks.md), [atomic commits](../../standards/git-commits.md).
 
 ## Add tests
 

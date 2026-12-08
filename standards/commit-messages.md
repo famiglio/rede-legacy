@@ -36,7 +36,7 @@ When every message has the same shape, people scan the history quickly, and tool
 ## Adopt it
 
 - Install Commitlint and czg with the spellbook skills, or with `pnpm dlx @famiglio/sbx init commitlint` and `pnpm dlx @famiglio/sbx init czg`.
-- Run Commitlint in the `commit-msg` hook (see the [quality checks](./run-quality-checks.md) standard) and on the pull request title, which becomes the commit on `main`.
+- Run Commitlint in the `commit-msg` hook (see the [quality checks](./quality-checks.md) standard) and on the pull request title, which becomes the commit on `main`.
 - Agents write the message as the `commit-change` skill says.
 
 The types and their emoji:
