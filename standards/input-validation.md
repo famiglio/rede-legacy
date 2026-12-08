@@ -55,7 +55,7 @@ const { fileName } = uploadSchema.parse(input);
 execFile('convert', [fileName, 'out.png']);
 ```
 
-Breaks the standard: `JSON.parse(body) as User` (IV-1), `exec(`convert ${name} out.png`)` (IV-7), and parsing a webhook before checking its signature (IV-8).
+Breaks the standard: `JSON.parse(body) as User` (IV-1), ``exec(`convert ${name} out.png`)`` (IV-7), and parsing a webhook before checking its signature (IV-8).
 
 ## Exceptions
 
