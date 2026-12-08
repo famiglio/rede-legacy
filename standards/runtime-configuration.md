@@ -33,7 +33,7 @@ A build that holds environment-specific URLs or flags must be rebuilt for each e
 ## Adopt it
 
 - Agents add or change a setting with the `configure-runtime-settings` skill.
-- Keep secrets out of Git (see the [secrets](./manage-secrets.md) standard).
+- Keep secrets out of Git (see the [secrets](./secrets.md) standard).
 - Validate many settings with the project's schema library (see the [input validation](./input-validation.md) standard).
 
 ## Examples

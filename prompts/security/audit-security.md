@@ -1,7 +1,7 @@
 ---
 description: Audit a repository for leaked secrets, risky dependencies, and weak GitHub Actions, then fix the approved findings.
 skills:
-  - manage-secrets
+  - respond-to-leaked-secret
   - update-dependencies
   - audit-github-actions
   - validate-input
@@ -13,7 +13,7 @@ Audit the security of this repository. Do not change files until I approve the f
 
 Check:
 
-1. Secrets in tracked files, in the Git history, in logs, and in browser bundles, with the `manage-secrets` skill.
+1. Secrets in tracked files, in the Git history, in logs, and in browser bundles, with the `respond-to-leaked-secret` skill.
 2. The lock files, install scripts, release delays, and known vulnerabilities, with the `update-dependencies` skill.
 3. The permissions, pinned actions, and script injection in `.github/workflows/`, with the `audit-github-actions` skill.
 4. Untrusted input at the edges of the system, with the `validate-input` skill.

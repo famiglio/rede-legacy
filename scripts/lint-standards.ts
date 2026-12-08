@@ -82,6 +82,7 @@ const verbs = new Set([
   'plan',
   'prepare',
   'publish',
+  'respond',
   'review',
   'run',
   'secure',

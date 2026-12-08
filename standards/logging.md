@@ -72,4 +72,4 @@ Breaks the standard: ``logger.info(`order ${id} created`)`` (LG-3), `console.log
 ## Related
 
 - [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format.
-- [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser.
+- [Secrets](./secrets.md): Keep passwords, keys, and tokens out of Git, logs, and browser bundles, encrypt the env files you commit, and revoke any secret that leaks.

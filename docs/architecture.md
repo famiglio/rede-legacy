@@ -40,7 +40,7 @@ A skill follows the [Agent Skills specification](https://agentskills.io/specific
 
 A skill with several independent tasks keeps `SKILL.md` short: the prerequisites, the rules that always apply, and a "Choose the task" list. Each task is in `references/<task>.md`, which starts with one `# ` title and a sentence that says when to read it. The agent reads a reference only when it needs it.
 
-Skills name each other in prose, such as "the `manage-secrets` skill", instead of linking to rules.
+Skills name each other in prose, such as "the `encrypt-env-file` skill", instead of linking to rules.
 
 ### Names
 

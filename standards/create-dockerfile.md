@@ -106,5 +106,5 @@ The second command must not show `uid=0`.
 
 ## Related
 
-- [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser.
+- [Secrets](./secrets.md): Keep passwords, keys, and tokens out of Git, logs, and browser bundles, encrypt the env files you commit, and revoke any secret that leaks.
 - [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps.

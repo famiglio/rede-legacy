@@ -14,11 +14,11 @@ The agent checks secrets in files, history, logs, and bundles; the lock files, i
 
 Check it: read the table of findings (risk, file, problem, fix), and approve the fixes one by one. Each fix is a commit.
 
-Read more: [secrets](../../standards/manage-secrets.md), [dependencies](../../standards/dependencies.md), [GitHub Actions](../../standards/continuous-integration.md), [input validation](../../standards/input-validation.md).
+Read more: [secrets](../../standards/secrets.md), [dependencies](../../standards/dependencies.md), [GitHub Actions](../../standards/continuous-integration.md), [input validation](../../standards/input-validation.md).
 
 ## Respond to a leaked secret
 
-Use [`respond-to-leaked-secret`](../../prompts/security/respond-to-leaked-secret.md) as soon as a secret reaches Git, a log, or a bundle.
+Use the [`respond-to-leaked-secret`](../../skills/respond-to-leaked-secret/SKILL.md) skill as soon as a secret reaches Git, a log, or a bundle.
 
 ```text
 /rede:respond-to-leaked-secret "the npm token" "commit abc1234"
@@ -28,7 +28,7 @@ The values are the secret and where it leaked. The agent first tells you how to 
 
 Check it: the old secret no longer works at the provider, and the list of what you still must do by hand is done.
 
-Read more: [secrets](../../standards/manage-secrets.md), [encrypted env files](../../standards/encrypt-env-file.md).
+Read more: [secrets](../../standards/secrets.md).
 
 ## Review dependency updates
 

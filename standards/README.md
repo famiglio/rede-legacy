@@ -38,13 +38,12 @@ These standards explain the conventions in Rede to people. The links after each 
 ## Security
 
 - [Input validation](./input-validation.md): Check untrusted data once, where it enters the system, with strict schemas and limits, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md))
-- [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser. ([skill](../skills/manage-secrets/SKILL.md), [rule](../rules/secrets.md))
+- [Secrets](./secrets.md): Keep passwords, keys, and tokens out of Git, logs, and browser bundles, encrypt the env files you commit, and revoke any secret that leaks. (skills: [encrypt-env-file](../skills/encrypt-env-file/SKILL.md), [respond-to-leaked-secret](../skills/respond-to-leaked-secret/SKILL.md))
 - [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need. (skills: [create-github-workflow](../skills/create-github-workflow/SKILL.md), [audit-github-actions](../skills/audit-github-actions/SKILL.md))
 
 ## Tools
 
 - [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
-- [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))
 - [Monorepos](./monorepos.md): Lay out a monorepo with pnpm workspaces and Turborepo, so every package has the same shape and the root holds only what all of them share. ([skill](../skills/bootstrap-monorepo/SKILL.md))
 - [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [Python projects](./python-projects.md): Start every Python project with uv, a lock file, a pinned Python version, Ruff, strict mypy, and pytest, so it is checked from the first commit. ([skill](../skills/bootstrap-python-project/SKILL.md))

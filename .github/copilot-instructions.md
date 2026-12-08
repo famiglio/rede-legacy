@@ -4,7 +4,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 
 ## Always apply
 
-- [`secrets`](../rules/secrets.md): Keep secrets out of Git, logs, and browser bundles, keep .env.example up to date, and rotate any secret that leaked.
 
 ## Apply when relevant
 

@@ -22,7 +22,6 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 ### Security
 
 - [Audit security](./security/audit-security.md): Audit a repository for leaked secrets, risky dependencies, and weak GitHub Actions, then fix the approved findings.
-- [Respond to a leaked secret](./security/respond-to-leaked-secret.md): Contain a secret that reached Git, a log, or a bundle: revoke it first, then remove it and stop the next leak.
 - [Review dependency updates](./security/review-dependency-updates.md): Review the open dependency updates, check each one, and advise which are safe to merge.
 
 ### Collaboration

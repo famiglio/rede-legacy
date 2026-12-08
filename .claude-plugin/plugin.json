@@ -22,7 +22,6 @@
     "./prompts/quality/build-accessible-page.md",
     "./prompts/quality/fix-failing-checks.md",
     "./prompts/security/audit-security.md",
-    "./prompts/security/respond-to-leaked-secret.md",
     "./prompts/security/review-dependency-updates.md",
     "./prompts/setup/adopt-standards.md",
     "./prompts/setup/start-monorepo.md",
