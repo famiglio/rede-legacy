@@ -1,48 +1,45 @@
 ---
-id: <file name without .md, the same name as the skill>
-description: '<What the reader achieves, in one sentence.>'
+id: <the topic in kebab-case, with nouns, the file name without .md, such as git-commits>
+title: <The topic in sentence case, the same as the "# " title>
+summary: '<The convention, in one sentence. Repeat it under the title.>'
+prefix: <Two to four capital letters, unique across the standards, such as GC>
 labels: [<labels from .config/standards/labels.txt>]
+skills: [<the skills written from this standard, or empty>]
+status: <draft, adopted, or deprecated>
 ---
 
-# <Title in sentence case>
+# <The same title>
 
-> <The same sentence as the description.>
+> <The same sentence as the summary.>
 
----
+## Decision
 
-## Purpose
+<What Famiglio chose, in two to four sentences, for people.>
 
-<Why the reader needs this, in one or two sentences.>
+## Why
 
-## Prerequisites
+<The reasons, and the options that were rejected. Link to an ADR when there is one.>
 
-- <What the reader must have or know.>
+## Requirements
 
-## Dependencies
+- **<PREFIX>-1** (must) <One requirement, one sentence, that a review can check.>
+- **<PREFIX>-2** (should) <A requirement that has accepted exceptions.>
+- **<PREFIX>-3** (must not) <What to avoid.>
 
-- <Tools and versions, or "None".>
+<Never renumber or reuse an ID. To drop a requirement, keep its ID and mark it "(removed)".>
 
----
+## Adopt it
 
-## <Task>
-
-### Correct way
-
-### Bad way
-
----
+<What a project does to follow the standard, as a short list. Name the skills that do the steps; do not copy the steps.>
 
 ## Examples
 
----
+<A complete example that follows the requirements, and a short one that breaks them, with the IDs it breaks.>
 
-## Verification
+## Exceptions
 
-## Troubleshooting
-
-| Problem | Solution |
-| ------- | -------- |
+<When a project may skip a "should" requirement, and how it records why. Write "None" when there are none.>
 
 ## Related
 
-- [<Title>](./<file>.md): <Its description.>
+- [<Title>](./<file>.md): <Its summary.>
