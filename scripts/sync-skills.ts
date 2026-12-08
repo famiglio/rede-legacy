@@ -23,9 +23,11 @@ for (const file of globSync('standards/*.md')) {
   if (!/^prefix: /m.test(frontmatter)) continue;
   const id = path.basename(file, '.md');
   const title = /^title: (.+)$/m.exec(frontmatter)?.[1] ?? id;
+  // Links are relative to standards/, so the copy keeps only their text.
   const requirements = text
     .match(/^- \*\*[A-Z]{2,4}-\d+\*\* \((?!removed\)).+$/gm)
-    ?.join('\n');
+    ?.join('\n')
+    .replaceAll(/\[([^\]]+)\]\([^)]+\)/g, '$1');
   const skills = (/^skills: \[([^\]]*)\]/m.exec(frontmatter)?.[1] ?? '')
     .split(',')
     .map((item) => item.trim())

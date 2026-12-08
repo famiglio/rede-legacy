@@ -25,7 +25,7 @@ Follow these requirements of the Git commits standard (`standards/git-commits.md
 - **GC-4** (must) Read the staged diff, with `git diff --cached`, before you commit.
 - **GC-5** (must not) Bypass the hooks with `--no-verify` without a maintainer's approval.
 - **GC-6** (must not) Amend or force-push commits that are already on `main` or `release/*` without a maintainer's approval. Fix them with a new commit or `git revert`.
-- **GC-7** (must) Write the message in the format of the [commit messages](./writing-commit-messages.md) standard.
+- **GC-7** (must) Write the message in the format of the commit messages standard.
 
 <!-- requirements:end -->
 
