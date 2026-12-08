@@ -33,7 +33,7 @@ Without protection, anyone with write access can push to the default branch, del
 
 ## Adopt it
 
-- Run CI on every pull request (see the [GitHub Actions](./create-github-workflow.md) standard).
+- Run CI on every pull request (see the [GitHub Actions](./continuous-integration.md) standard).
 - An administrator applies the ruleset with the `configure-branch-ruleset` skill.
 - On a private repository, check that the GitHub plan supports rulesets.
 

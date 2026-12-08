@@ -76,7 +76,7 @@ metadata:
    | `uv lock --upgrade` | Update every package, in a separate pull request.          |
    | `uvx tool`          | Run a tool once, outside the project.                      |
 
-7. **Set up uv in CI** with the action pinned by commit, as in the `secure-github-actions` skill. It installs the Python version of `.python-version`:
+7. **Set up uv in CI** with the action pinned by commit, as in the `audit-github-actions` skill. It installs the Python version of `.python-version`:
 
    ```yaml
    - name: Setup uv

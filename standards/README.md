@@ -43,13 +43,12 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Input validation](./validate-input.md): Check data when it enters your system, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md), [rule](../rules/input-validation.md))
 - [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser. ([skill](../skills/manage-secrets/SKILL.md), [rule](../rules/secrets.md))
 - [Supply chain security](./secure-dependencies.md): Reduce the risk that comes from the packages you install. ([skill](../skills/secure-dependencies/SKILL.md), [rule](../rules/supply-chain.md))
-- [GitHub Actions security](./secure-github-actions.md): Give workflows only the access they need. ([skill](../skills/secure-github-actions/SKILL.md), [rule](../rules/github-actions-security.md))
+- [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need. (skills: [create-github-workflow](../skills/create-github-workflow/SKILL.md), [audit-github-actions](../skills/audit-github-actions/SKILL.md))
 
 ## Tools
 
 - [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))
-- [GitHub Actions](./create-github-workflow.md): Check every pull request automatically. ([skill](../skills/create-github-workflow/SKILL.md))
 - [Monorepo structure](./bootstrap-monorepo-with-pnpm.md): Give every package of a monorepo the same shape, and keep the root for shared tools. ([skill](../skills/bootstrap-monorepo-with-pnpm/SKILL.md))
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks. ([skill](../skills/bootstrap-python-project/SKILL.md))

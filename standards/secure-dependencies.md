@@ -90,6 +90,6 @@ Every command finishes without an error. Run the uv commands in projects with `u
 
 - [Dependency updates](./update-dependencies.md): Update dependencies in small, regular steps.
 - [pnpm](./managing-dependencies-with-pnpm.md): Install JavaScript packages, and manage projects that contain several packages.
-- [GitHub Actions security](./secure-github-actions.md): Give workflows only the access they need.
+- [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need.
 - [Python with pnpm](./managing-python-dependencies-with-pnpm.md): Install the Python tools of a Node.js repository with the same pnpm install.
 - [uv](./configure-uv.md): Install the same Python and the same packages on every computer and in CI.

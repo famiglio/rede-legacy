@@ -92,4 +92,4 @@ The first command lists only example files and encrypted ones. The second finds 
 
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team.
 - [Application configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code.
-- [GitHub Actions security](./secure-github-actions.md): Give workflows only the access they need.
+- [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need.

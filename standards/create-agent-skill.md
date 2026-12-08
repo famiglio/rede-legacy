@@ -32,7 +32,7 @@ Start with a verb in the imperative, and add what the skill acts on, in lowercas
 
 - `configure-eslint`
 - `create-dockerfile`
-- `secure-github-actions`
+- `audit-github-actions`
 
 ### Bad way
 

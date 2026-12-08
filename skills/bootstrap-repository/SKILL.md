@@ -77,7 +77,7 @@ Follow these requirements of the Repository baseline standard (`standards/reposi
    | Dependencies    | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                     |
    | Releases        | `prepare-release`, with `publish-package` for a published package                                                                    |
    | Agents and docs | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter   |
-   | GitHub          | `create-github-workflow`, `secure-github-actions`, `configure-coderabbit`                                                            |
+   | GitHub          | `create-github-workflow`, `audit-github-actions`, `configure-coderabbit`                                                             |
 
    Skip a step that does not apply, such as releases for an app that is not published, and say why in its issue.
 

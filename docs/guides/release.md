@@ -28,4 +28,4 @@ The values are the package and the registry: `npm`, `jsr`, or `pypi`. The agent 
 
 Check it: the list of files has nothing private or missing, and the dry run passes. Then change the registry settings that the agent lists, and start the first release with the command or tag that it gives you.
 
-Read more: [releases](../../standards/releases.md), [GitHub Actions](../../standards/secure-github-actions.md).
+Read more: [releases](../../standards/releases.md), [GitHub Actions](../../standards/continuous-integration.md).
