@@ -64,4 +64,4 @@ Breaks the standard: `JSON.parse(body) as User` (IV-1), ``exec(`convert ${name} 
 ## Related
 
 - [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format.
-- [Runtime configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code.
+- [Runtime configuration](./runtime-configuration.md): Build once, and configure each environment with environment variables that one module reads, validates, and freezes at startup.

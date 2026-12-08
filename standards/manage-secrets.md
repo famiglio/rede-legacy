@@ -91,5 +91,5 @@ The first command lists only example files and encrypted ones. The second finds 
 ## Related
 
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team.
-- [Application configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code.
+- [Runtime configuration](./runtime-configuration.md): Build once, and configure each environment with environment variables that one module reads, validates, and freezes at startup.
 - [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need.

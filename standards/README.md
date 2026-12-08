@@ -30,7 +30,7 @@ These standards explain the conventions in Rede to people. The links after each 
 
 - [Accessibility](./build-accessible-interface.md): Build interfaces that work with a keyboard, a screen reader, or high zoom. ([skill](../skills/build-accessible-interface/SKILL.md), [rule](../rules/accessibility.md))
 - [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format. ([skill](../skills/harden-error-handling/SKILL.md))
-- [Application configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code. ([skill](../skills/configure-twelve-factor-app/SKILL.md), [rule](../rules/runtime-configuration.md))
+- [Runtime configuration](./runtime-configuration.md): Build once, and configure each environment with environment variables that one module reads, validates, and freezes at startup. ([skill](../skills/configure-runtime-settings/SKILL.md))
 - [Logging](./write-structured-logs.md): Write logs as JSON, so you can search and filter them. ([skill](../skills/write-structured-logs/SKILL.md), [rule](../rules/logging.md))
 - [TypeScript](./typescript.md): Write TypeScript as strict ES modules with explicit public types and a documented header and API, so it compiles everywhere and publishes to npm and JSR. ([skill](../skills/document-source-files/SKILL.md))
 - [Naming](./naming.md): Name files, folders, scripts, and workflows in one predictable way, so they work on every system and anyone can guess them.

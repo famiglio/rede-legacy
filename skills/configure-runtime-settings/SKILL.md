@@ -1,15 +1,32 @@
 ---
-name: configure-twelve-factor-app
+name: configure-runtime-settings
 description: Keep runtime configuration outside the code, following the Twelve-Factor App - one module that reads, validates, and freezes environment variables at startup, safe defaults only for harmless settings, and clear errors that never print secrets. Use when adding a setting or an environment variable, or reviewing how an app reads process.env.
 license: MIT
 metadata:
   author: famiglio
   category: code
+  standard: runtime-configuration
 ---
 
-# Configure Twelve-Factor App
+# Configure Runtime Settings
 
 The same build runs in every environment. Only the environment variables change ([The Twelve-Factor App](https://12factor.net/config)).
+
+<!-- requirements:start runtime-configuration -->
+
+## Requirements
+
+Follow these requirements of the Runtime configuration standard (`standards/runtime-configuration.md`). Cite their IDs in reviews and commit messages.
+
+- **RC-1** (must) Build once, and configure each environment with environment variables. Never put environment-specific URLs or flags in the build.
+- **RC-2** (must not) Branch on the environment's name, such as `if (env === 'production')`. Add a setting for the behavior instead.
+- **RC-3** (must) Read `process.env` in one configuration module, parse and validate the values at startup, and export a frozen, typed object.
+- **RC-4** (must) Stop at startup when a value is missing or malformed, with a message that names the key and the problem, never the value of a secret.
+- **RC-5** (must not) Give a secret a default. Defaults are fine for harmless settings, such as `PORT=3000` or `LOG_LEVEL=info`.
+- **RC-6** (must) Parse flags into numbers and booleans, not strings such as `"yes"`.
+- **RC-7** (must) Document every variable in `.env.example`, without real values.
+
+<!-- requirements:end -->
 
 ## Procedure
 

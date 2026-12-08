@@ -87,4 +87,4 @@ It prints `.env.keys`.
 ## Related
 
 - [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser.
-- [Application configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code.
+- [Runtime configuration](./runtime-configuration.md): Build once, and configure each environment with environment variables that one module reads, validates, and freezes at startup.
