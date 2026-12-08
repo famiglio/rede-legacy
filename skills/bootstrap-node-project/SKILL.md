@@ -55,7 +55,7 @@ A new Node.js project starts with a pinned runtime, a lock file, and the checks 
 
 5. **Add tests** with the `test-with-vitest` skill, and write the first test in `tests/`.
 
-6. **Name the scripts** with the `naming-scripts` skill, and check them with the `run-quality-checks` skill:
+6. **Name the scripts** as the naming standard says (`action[:target][:modifier]`), and check them with the `run-quality-checks` skill:
 
    | Script       | Runs                                                  |
    | ------------ | ----------------------------------------------------- |

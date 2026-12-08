@@ -113,6 +113,6 @@ Open a pull request, and check that the workflow runs and passes.
 
 ## Related
 
-- [Workflow names](./naming-github-workflows.md): Name a GitHub Actions workflow after what it does.
+- [Naming](./naming.md): Name files, folders, scripts, and workflows in one predictable way, so they work on every system and anyone can guess them.
 - [Renovate](./configure-renovate.md): Get a pull request when one of your dependencies has an update.
 - [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.

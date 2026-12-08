@@ -62,7 +62,7 @@ Follow these requirements of the Repository baseline standard (`standards/reposi
 
    Skip the skill folders of the starter, such as `.agents/`, `.claude/skills/`, and `.openhands/`, and `skills-lock.json`: the rede plugin gives the skills. When a starter file and a rede skill disagree, follow the skill, and tell the user.
 
-3. **Plan the work** with the `plan-work-in-issues` skill: one issue per step of step 4, on one branch, such as `chore/bootstrap`, and one draft pull request. Read the guides first, and follow them in every step: `naming-files`, `naming-scripts`, and `naming-github-workflows`, and the commit-messages standard.
+3. **Plan the work** with the `plan-work-in-issues` skill: one issue per step of step 4, on one branch, such as `chore/bootstrap`, and one draft pull request. Follow the naming and commit-messages standards in every step.
 
 4. **Run each step with its skills,** in this order. After each step, run the checks that exist so far, commit, push, and close its issue.
 

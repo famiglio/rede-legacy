@@ -50,7 +50,7 @@ A monorepo keeps several packages in one repository, so a change that touches th
 
    An app may depend on packages, and a package on other packages. Never let a package depend on an app, and never create a cycle.
 
-5. **Give every package the same scripts:** `build`, `lint:types`, and `test`, with the `naming-scripts` skill. Root scripts run them in every package through Turborepo, set up with the `configure-turborepo` skill:
+5. **Give every package the same scripts:** `build`, `lint:types`, and `test`, as the naming standard says. Root scripts run them in every package through Turborepo, set up with the `configure-turborepo` skill:
 
    ```json
    "scripts": {
