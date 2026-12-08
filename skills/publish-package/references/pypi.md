@@ -1,24 +1,16 @@
----
-name: publish-to-pypi
-description: Check, build, and publish a Python package to PyPI safely - [project] metadata, uv build, the contents of the wheel and the sdist, TestPyPI first, and trusted publishing from GitHub Actions with an environment instead of API tokens. Use when preparing or reviewing a PyPI release, or setting up the publish workflow.
-license: MIT
-compatibility: Requires uv 0.9 or later, and a PyPI account with trusted publishing. Tested with uv 0.13.
-metadata:
-  author: famiglio
-  category: release
----
-
 # Publish to PyPI
+
+Read this to publish a Python package to PyPI.
 
 A release on PyPI cannot be replaced: a version number, once uploaded, is used up even if you delete the files. Check the package before it leaves the computer, and publish from CI, where no long-lived token can leak.
 
-## Prerequisites
+## Before you start
 
 - The project uses uv and a build backend, such as the src layout of `uv init --lib` (see the `bootstrap-python-project` skill).
-- The version is set for this release (see the `version-with-commitizen` skill).
+- The version is set for this release (see the `prepare-release` skill).
 - **Publish only when the user asks.** Never upload from an agent without approval.
 
-## Procedure
+## Steps
 
 1. **Complete `[project]`** in `pyproject.toml`. PyPI shows these fields:
 
@@ -62,7 +54,7 @@ A release on PyPI cannot be replaced: a version number, once uploaded, is used u
 
    `uv publish --index testpypi --dry-run` checks the files without uploading them.
 
-4. **Publish from GitHub Actions with trusted publishing,** never with an API token in a secret. On PyPI, add a trusted publisher with the repository, the workflow file name, and the environment `pypi`. Then, following the `secure-github-actions` skill:
+4. **Publish from GitHub Actions with trusted publishing,** never with an API token in a secret. On PyPI, add a trusted publisher with the repository, the workflow file name, and the environment `pypi`. Then, following the continuous-integration standard:
 
    ```yaml
    on:

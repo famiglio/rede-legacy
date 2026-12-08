@@ -32,7 +32,7 @@ You get `apps/` and `packages/`, Turborepo tasks with a cache, and Changesets wh
 
 Check it: run the build and the tests of one package with the commands that the agent gives you, then every check from the root.
 
-Read more: [pnpm monorepo](../../standards/bootstrap-monorepo-with-pnpm.md), [Turborepo](../../standards/configure-turborepo.md), [Changesets](../../standards/version-with-changesets.md).
+Read more: [pnpm monorepo](../../standards/bootstrap-monorepo-with-pnpm.md), [Turborepo](../../standards/configure-turborepo.md), [Changesets](../../standards/releases.md).
 
 ## Start a Python project
 

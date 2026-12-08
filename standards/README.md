@@ -13,11 +13,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
 - [Repository hygiene](./audit-repository.md): Keep a repository easy to clone, set up, and understand. ([skill](../skills/audit-repository/SKILL.md), [rule](../rules/repository-baseline.md))
 - [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
-- [Versions and changelogs](./version-release.md): Choose version numbers and write changelogs that tell people if an update is safe. ([skill](../skills/version-release/SKILL.md), [rule](../rules/versioning.md))
-- [commitizen](./version-with-commitizen.md): Let the commit messages decide the next version, and update every file that holds it. ([skill](../skills/version-with-commitizen/SKILL.md))
-- [Changesets](./version-with-changesets.md): Write release notes in each pull request, and let Changesets update the versions. ([skill](../skills/version-with-changesets/SKILL.md))
-- [Releasing to PyPI](./publish-to-pypi.md): Check a Python package before you publish it, and publish it from CI without tokens. ([skill](../skills/publish-to-pypi/SKILL.md))
-- [Releasing to npm](./publish-to-npm.md): Check an npm package before you publish it, and publish it safely. ([skill](../skills/publish-to-npm/SKILL.md))
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
 - [Dependency updates](./update-dependencies.md): Update dependencies in small, regular steps. ([skill](../skills/update-dependencies/SKILL.md))
 
 ## Agents and documentation
@@ -41,7 +37,6 @@ These standards explain the conventions in Rede to people. The links after each 
 - [TypeScript modules](./writing-typescript-modules.md): Write imports and types that work with modern Node.js. ([skill](../skills/writing-typescript-modules/SKILL.md), [rule](../rules/typescript-modules.md))
 - [Code comments with JSDoc](./write-jsdoc.md): Document the code you export, so people can read it in their editor. ([skill](../skills/write-jsdoc/SKILL.md), [rule](../rules/jsdoc.md))
 - [File headers](./writing-file-headers.md): Start each source file with a short comment that says why it exists. ([skill](../skills/writing-file-headers/SKILL.md))
-- [Publishing to JSR](./publish-to-jsr.md): Write exports that JSR can publish without slow type checks. ([skill](../skills/publish-to-jsr/SKILL.md), [rule](../rules/jsr.md))
 - [File names](./naming-files.md): Name files in lowercase, with hyphens between words. ([skill](../skills/naming-files/SKILL.md), [rule](../rules/file-names.md))
 - [Script names](./naming-scripts.md): Name scripts in one pattern, so people can guess them. ([skill](../skills/naming-scripts/SKILL.md), [rule](../rules/script-names.md))
 

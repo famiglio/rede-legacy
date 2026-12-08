@@ -23,8 +23,6 @@
     "./prompts/quality/build-accessible-page.md",
     "./prompts/quality/fix-failing-checks.md",
     "./prompts/quality/harden-error-handling.md",
-    "./prompts/release/prepare-release.md",
-    "./prompts/release/publish-package.md",
     "./prompts/security/audit-security.md",
     "./prompts/security/respond-to-leaked-secret.md",
     "./prompts/security/review-dependency-updates.md",

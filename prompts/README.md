@@ -26,11 +26,6 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 - [Respond to a leaked secret](./security/respond-to-leaked-secret.md): Contain a secret that reached Git, a log, or a bundle: revoke it first, then remove it and stop the next leak.
 - [Review dependency updates](./security/review-dependency-updates.md): Review the open dependency updates, check each one, and advise which are safe to merge.
 
-### Release
-
-- [Prepare a release](./release/prepare-release.md): Choose the version of the next release from the changes since the last tag, and write the changelog entry for users.
-- [Publish a package](./release/publish-package.md): Check the contents and metadata of a package, and prepare a CI workflow that publishes it to npm, JSR, or PyPI with provenance.
-
 ### Collaboration
 
 - [Plan a request](./collaboration/plan-request.md): Split a request into atomic GitHub issues, approved before any file changes, then deliver them on one branch and one pull request.

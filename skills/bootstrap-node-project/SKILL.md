@@ -40,7 +40,7 @@ A new Node.js project starts with a pinned runtime, a lock file, and the checks 
    }
    ```
 
-   Add `"private": true` to an app. For a library, add `exports`, `files`, and the repository fields with the `publish-to-npm` skill. Remove the `main` and `test` placeholders of `pnpm init`.
+   Add `"private": true` to an app. For a library, add `exports`, `files`, and the repository fields with the `publish-package` skill. Remove the `main` and `test` placeholders of `pnpm init`.
 
 3. **Install the spellbook configurations** for ESLint, Prettier, CSpell, EditorConfig, Commitlint, czg, Lefthook, and VS Code:
 
@@ -67,7 +67,7 @@ A new Node.js project starts with a pinned runtime, a lock file, and the checks 
 
 7. **Add the shared files** with their skills: `.gitignore` with `create-gitignore`, `.gitattributes` with `create-gitattributes`, and the README and license with `audit-repository`. Add dependencies with the `managing-dependencies-with-pnpm` and `secure-dependencies` skills.
 
-8. **Set up releases** for a published package: Changesets with the `version-with-changesets` skill, or commitizen with the `version-with-commitizen` skill and `version_provider = 'npm'`.
+8. **Set up releases** for a published package with the `prepare-release` skill: Changesets, or commitizen with `version_provider = 'npm'`.
 
 9. **Add CI** with the `create-github-workflow` skill: `pnpm install --frozen-lockfile`, then `pnpm lint:check`, `pnpm test`, and `pnpm build`, each as its own step.
 

@@ -97,4 +97,4 @@ pnpm exec tsc -p tsconfig.json --noEmit
 
 - [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.
 - [Code comments with JSDoc](./write-jsdoc.md): Document the code you export, so people can read it in their editor.
-- [Publishing to JSR](./publish-to-jsr.md): Write exports that JSR can publish without slow type checks.
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

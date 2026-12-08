@@ -89,4 +89,4 @@ Every check passes.
 
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks.
 - [uv](./configure-uv.md): Install the same Python and the same packages on every computer and in CI.
-- [commitizen](./version-with-commitizen.md): Let the commit messages decide the next version, and update every file that holds it.
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

@@ -101,4 +101,4 @@ Hover over the function in your editor, and read the text that appears. If the p
 
 - [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code.
 - [TypeScript modules](./writing-typescript-modules.md): Write imports and types that work with modern Node.js.
-- [Publishing to JSR](./publish-to-jsr.md): Write exports that JSR can publish without slow type checks.
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

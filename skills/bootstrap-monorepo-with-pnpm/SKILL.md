@@ -64,7 +64,7 @@ A monorepo keeps several packages in one repository, so a change that touches th
 
 7. **Version the published packages together or apart:**
 
-   - Changesets, with `fixed` for packages that always share a version and `linked` for packages that move together: see the `version-with-changesets` skill.
+   - Changesets, with `fixed` for packages that always share a version and `linked` for packages that move together: see the `prepare-release` skill.
    - Use the package names as commit scopes, so the history shows which package changed (see the commit-messages standard).
 
 ## Verification

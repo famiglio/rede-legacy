@@ -1,23 +1,15 @@
----
-name: publish-to-npm
-description: Check, pack, and publish an npm package safely - package.json fields, tarball contents, pnpm publish for workspace and catalog versions, release pull requests on a protected main, tags, trusted publishing with provenance, and dist-tags for prereleases. Use when preparing or reviewing an npm release.
-license: MIT
-compatibility: 'Requires git >= 2.40, npm, and pnpm when the package uses workspace: or catalog: versions.'
-metadata:
-  author: famiglio
-  category: release
----
-
 # Publish to npm
+
+Read this to publish a package to npm.
 
 An npm release cannot be fully undone, so find the problems before it is public. **Never publish, tag, or push a release without the user's explicit approval.**
 
-## Prerequisites
+## Before you start
 
 - `main` is up to date, the working tree is clean, and CI passes on the release commit.
 - `package.json` has `files`, `exports`, `license`, and `repository`. A public scoped package also has `"publishConfig": { "access": "public" }`.
 
-## Procedure
+## Steps
 
 1. **Build and check in `prepack`,** so every tarball holds fresh files:
 
@@ -33,7 +25,7 @@ An npm release cannot be fully undone, so find the problems before it is public.
 
    It must hold only what users need. No `coverage/`, `*.tsbuildinfo`, `.env*`, tests, or internal documents.
 
-3. **Bump the version and the changelog in a pull request.** `main` accepts only pull requests, so the release commit, such as `chore(release): 1.4.0`, goes through one. With Changesets, run `changeset version` on a branch (see the `version-with-changesets` skill).
+3. **Bump the version and the changelog in a pull request.** `main` accepts only pull requests, so the release commit, such as `chore(release): 1.4.0`, goes through one. With Changesets, run `changeset version` on a branch (see the `prepare-release` skill).
 
 4. **After the merge, tag the release commit** on `main`:
 

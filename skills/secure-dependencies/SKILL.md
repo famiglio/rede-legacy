@@ -43,7 +43,7 @@ Every dependency runs with your permissions. Install only what you checked, in t
 
 5. **Think before adding a dependency.** Prefer Node.js built-ins, such as `fetch`, `node:test`, and `util.parseArgs`. Check how many dependencies the package brings, and whether it is maintained.
 
-6. **Publish with provenance** (see the `publish-to-npm` skill), and keep a `SECURITY.md` in public repositories.
+6. **Publish with provenance** (see the `publish-package` skill), and keep a `SECURITY.md` in public repositories.
 
 7. **Apply the same steps to Python dependencies managed with uv** (see the `configure-uv` skill):
 

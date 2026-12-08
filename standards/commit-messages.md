@@ -81,4 +81,4 @@ It has no type (CM-2), is not in the imperative, and ends with a period (CM-4). 
 ## Related
 
 - [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert.
-- [Releases](./version-release.md): Choose version numbers and write changelogs that tell people if an update is safe.
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

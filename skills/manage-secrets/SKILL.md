@@ -40,7 +40,7 @@ A secret in Git, in a log, or in the browser is public. Keep secrets in the envi
 
 5. **Keep secrets out of logs.** Redact headers, cookies, and passwords in the logger (see the `write-structured-logs` skill).
 
-6. **In CI, prefer OIDC** to stored keys, for clouds and for npm (see the `publish-to-npm` skill).
+6. **In CI, prefer OIDC** to stored keys, for clouds and for npm (see the `publish-package` skill).
 
 7. **If a secret leaked,** stop and tell the user: they must revoke it and create a new one. Rewriting the history does not help once it was pushed. Never run commands that rewrite a shared history without approval.
 

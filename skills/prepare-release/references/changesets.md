@@ -1,18 +1,10 @@
----
-name: version-with-changesets
-description: Use Changesets to record a release note and a SemVer level in each pull request, then bump versions and write changelogs, in a single package or a monorepo. Covers .changeset/config.json, writing changeset files without the interactive prompt, status, version, and fixed or linked packages. Use when a change to a published package needs a changeset, or when preparing a release.
-license: MIT
-compatibility: Requires @changesets/cli and @changesets/changelog-github. Tested with 3.1 and 2.0.
-metadata:
-  author: famiglio
-  category: release
----
-
 # Version with Changesets
+
+Read this when the project releases with Changesets, as pnpm workspaces do.
 
 Each pull request that changes a published package adds a small file with the version level and a note for users. At release time, Changesets bumps the versions and writes the changelogs from those files.
 
-## Prerequisites
+## Set up
 
 - Changesets and its GitHub changelog are installed:
 
@@ -40,11 +32,11 @@ Each pull request that changes a published package adds a small file with the ve
 
 - `changeset version` needs a `GITHUB_TOKEN` with the `read:user` and `repo:status` permissions, or it fails. In GitHub Actions, pass `${{ secrets.GITHUB_TOKEN }}`. On a computer, a person can run `GITHUB_TOKEN=$(gh auth token) pnpm exec changeset version`.
 
-## Procedure
+## Steps
 
 1. **Add a changeset only when a published package changes for its users.** Skip it for changes to tests, CI, or internal documentation.
 
-2. **Choose the level** with the `version-release` skill: `major` for a breaking change, `minor` for a new feature, `patch` for a fix. Before `1.0.0`, write `minor` for a breaking change: a `major` changeset on `0.4.2` releases `1.0.0`.
+2. **Choose the level** as in the main procedure: `major` for a breaking change, `minor` for a new feature, `patch` for a fix. Before `1.0.0`, write `minor` for a breaking change: a `major` changeset on `0.4.2` releases `1.0.0`.
 
 3. **Write the file yourself**, never with the interactive prompt. Name it `.changeset/<kebab-case-summary>.md`:
 
@@ -66,7 +58,7 @@ Each pull request that changes a published package adds a small file with the ve
    pnpm exec changeset status
    ```
 
-6. **Release only when the user asks.** `changeset version` bumps the versions, writes `CHANGELOG.md`, and deletes the changeset files: show the user the result. A person runs `changeset publish` (see the `publish-to-npm` skill).
+6. **Release only when the user asks.** `changeset version` bumps the versions, writes `CHANGELOG.md`, and deletes the changeset files: show the user the result. A person runs `changeset publish` (see the `publish-package` skill).
 
 ## Verification
 

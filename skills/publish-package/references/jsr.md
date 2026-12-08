@@ -1,18 +1,10 @@
----
-name: publish-to-jsr
-description: Make a TypeScript package publishable on JSR, alone or next to npm - jsr.json, explicit types instead of slow types, no global augmentation, pure ESM - and check it with a dry run. Use when adding jsr.json or deno.json, or when jsr publish reports slow types.
-license: MIT
-compatibility: Requires network access to run jsr publish --dry-run.
-metadata:
-  author: famiglio
-  category: release
----
-
 # Publish to JSR
+
+Read this to publish a TypeScript package to JSR.
 
 [JSR](https://jsr.io/docs/publishing-packages) publishes TypeScript source, and generates the types and documentation from it. It refuses exports whose types it must infer from the code, the "slow types".
 
-## Procedure
+## Steps
 
 1. **Add `jsr.json`,** next to `package.json`:
 
@@ -39,7 +31,7 @@ metadata:
    }
    ```
 
-   A function that returns an object without a declared type fails with `missing-explicit-return-type`. The `configure-typescript` skill's library presets turn on `isolatedDeclarations`, which finds the same problems.
+   A function that returns an object without a declared type fails with `missing-explicit-return-type`. The library presets of `@famiglio/typescript-config` turn on `isolatedDeclarations`, which finds the same problems.
 
 3. **Avoid what JSR cannot publish:** `declare global`, `declare module`, `export as namespace`, exports by destructuring, properties added to an object after it is created, and CommonJS.
 

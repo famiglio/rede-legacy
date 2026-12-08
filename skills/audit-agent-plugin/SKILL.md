@@ -39,7 +39,7 @@ Check that a repository packages its skills and rules as one plugin that every a
 
    The three lines are identical.
 
-4. **Check the version.** `package.json`, if there is one, has the same `version`. The release tool writes all of them, such as commitizen with `version_files`, and CI checks that they match. A renamed plugin or skill is a breaking change (see the `version-release` skill).
+4. **Check the version.** `package.json`, if there is one, has the same `version`. The release tool writes all of them, such as commitizen with `version_files`, and CI checks that they match. A renamed plugin or skill is a breaking change (see the releases standard).
 
 5. **Validate the manifests, the skills, and the rules:**
 

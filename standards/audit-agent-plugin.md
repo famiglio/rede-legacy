@@ -82,4 +82,4 @@ Both pass.
 ## Related
 
 - [Agent skills](./create-agent-skill.md): Write skills that agents choose at the right moment and follow without guessing.
-- [Versions and changelogs](./version-release.md): Choose version numbers and write changelogs that tell people if an update is safe.
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance.

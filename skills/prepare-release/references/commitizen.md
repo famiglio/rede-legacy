@@ -1,25 +1,17 @@
----
-name: version-with-commitizen
-description: Release with commitizen, the Python tool on PyPI, which reads Conventional Commits, bumps the version in every file that holds it, and writes CHANGELOG.md. Covers [tool.commitizen], version providers, version_files, tag_format, major_version_zero, the incremental changelog, and releases on a protected main with squash merges. Use when setting up commitizen, preparing a release, or when cz bump picks the wrong version.
-license: MIT
-compatibility: Requires commitizen 4 on PyPI, installed with uv, and Git. Tested with 4.20.
-metadata:
-  author: famiglio
-  category: release
----
-
 # Version with commitizen
+
+Read this when the project releases with commitizen, from the Conventional Commits since the last tag.
 
 [commitizen](https://commitizen-tools.github.io/commitizen/) works out the next version from the Conventional Commits since the last tag, writes it in every file that holds the version, and adds the release to `CHANGELOG.md`. It works for Python and Node.js projects.
 
 The npm package also named `commitizen` is a different tool, a commit prompt: see the commit-messages standard. Both install a `cz` command, so run this one with `uv run cz`.
 
-## Prerequisites
+## Set up
 
 - The commits on `main` follow Conventional Commits (see the commit-messages standard). With squash merges, the pull request titles become those commits, so check the titles in CI.
-- uv manages the Python tools (see the `configure-uv` skill).
+- uv manages the Python tools (see the python-projects standard).
 
-## Procedure
+## Steps
 
 1. **Install commitizen** in the dev group, pinned:
 
@@ -61,7 +53,7 @@ The npm package also named `commitizen` is a different tool, a commit prompt: se
    uv run cz bump --dry-run --yes
    ```
 
-   It prints the new version, the tag, and the changelog. Check that the level matches the changes with the `version-release` skill. Force a level with `--increment MINOR`.
+   It prints the new version, the tag, and the changelog. Check that the level matches the changes, as in the main procedure. Force a level with `--increment MINOR`.
 
 4. **On a protected `main`, bump on a branch without committing or tagging:**
 
