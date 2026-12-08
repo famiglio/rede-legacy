@@ -6,6 +6,7 @@ compatibility: Optional - axe, for example through @axe-core/playwright.
 metadata:
   author: famiglio
   category: frontend
+  standard: accessibility
 ---
 
 <!-- cspell:ignore WCAG -->
@@ -13,6 +14,25 @@ metadata:
 # Build Accessible Interface
 
 An accessible interface works with a keyboard, a screen reader, and high zoom. Aim for [WCAG 2.2](https://www.w3.org/TR/WCAG22/) level AA.
+
+<!-- requirements:start accessibility -->
+
+## Requirements
+
+Follow these requirements of the Accessibility standard (`standards/accessibility.md`). Cite their IDs in reviews and commit messages.
+
+- **AX-1** (must) Use native elements, such as `<button>`, `<a href>`, `<input>`, `<select>`, `<main>`, and `<nav>`. Never make a `<div>` or `<span>` clickable.
+- **AX-2** (must) Add ARIA only when HTML cannot express the role or the name.
+- **AX-3** (must) Use one `<h1>` per page, keep heading levels in order, put the main content in `<main>`, and add a link that skips to it.
+- **AX-4** (must) Make every control work with the keyboard, with a visible focus of at least 3:1 contrast.
+- **AX-5** (must) In a dialog, keep the focus inside, close on `Escape`, and return the focus to the control that opened it.
+- **AX-6** (must) Give each input a `<label>`, each icon-only button a name, and each meaningful image an `alt` text. Use `alt=""` for decorative images. A placeholder is not a label.
+- **AX-7** (must) Keep text contrast at 4.5:1, and 3:1 for large text and controls.
+- **AX-8** (must not) Show an error or a status with color alone. Link each error to its control.
+- **AX-9** (must) Reduce non-essential animation under `@media (prefers-reduced-motion: reduce)`.
+- **AX-10** (must) Make targets at least 24 by 24 CSS pixels, and 44 by 44 for touch-first interfaces.
+
+<!-- requirements:end -->
 
 ## Procedure
 

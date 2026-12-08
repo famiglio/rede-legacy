@@ -28,7 +28,7 @@ These standards explain the conventions in Rede to people. The links after each 
 
 ## Code
 
-- [Accessibility](./build-accessible-interface.md): Build interfaces that work with a keyboard, a screen reader, or high zoom. ([skill](../skills/build-accessible-interface/SKILL.md), [rule](../rules/accessibility.md))
+- [Accessibility](./accessibility.md): Build interfaces that meet WCAG 2.2 AA, so they work with a keyboard, a screen reader, and high zoom. ([skill](../skills/build-accessible-interface/SKILL.md))
 - [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format. ([skill](../skills/harden-error-handling/SKILL.md))
 - [Runtime configuration](./runtime-configuration.md): Build once, and configure each environment with environment variables that one module reads, validates, and freezes at startup. ([skill](../skills/configure-runtime-settings/SKILL.md))
 - [Logging](./logging.md): Write service logs as one JSON object per line, with static messages, consistent fields, and no secrets, so they can be searched and followed across services. ([skill](../skills/add-structured-logs/SKILL.md))

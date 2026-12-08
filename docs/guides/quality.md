@@ -56,4 +56,4 @@ The value is the page or component. The agent fixes the markup first, and uses A
 
 Check it: use the page with the keyboard yourself, and read each problem with the WCAG criterion that it failed.
 
-Read more: [accessible interfaces](../../standards/build-accessible-interface.md), [Playwright](../../standards/test-with-playwright.md).
+Read more: [accessible interfaces](../../standards/accessibility.md), [Playwright](../../standards/test-with-playwright.md).
