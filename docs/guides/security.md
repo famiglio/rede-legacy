@@ -14,7 +14,7 @@ The agent checks secrets in files, history, logs, and bundles; the lock files, i
 
 Check it: read the table of findings (risk, file, problem, fix), and approve the fixes one by one. Each fix is a commit.
 
-Read more: [secrets](../../standards/manage-secrets.md), [dependencies](../../standards/dependencies.md), [GitHub Actions](../../standards/continuous-integration.md), [input validation](../../standards/validate-input.md).
+Read more: [secrets](../../standards/manage-secrets.md), [dependencies](../../standards/dependencies.md), [GitHub Actions](../../standards/continuous-integration.md), [input validation](../../standards/input-validation.md).
 
 ## Respond to a leaked secret
 

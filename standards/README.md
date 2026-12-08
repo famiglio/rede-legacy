@@ -37,7 +37,7 @@ These standards explain the conventions in Rede to people. The links after each 
 
 ## Security
 
-- [Input validation](./validate-input.md): Check data when it enters your system, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md), [rule](../rules/input-validation.md))
+- [Input validation](./input-validation.md): Check untrusted data once, where it enters the system, with strict schemas and limits, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md))
 - [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser. ([skill](../skills/manage-secrets/SKILL.md), [rule](../rules/secrets.md))
 - [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need. (skills: [create-github-workflow](../skills/create-github-workflow/SKILL.md), [audit-github-actions](../skills/audit-github-actions/SKILL.md))
 

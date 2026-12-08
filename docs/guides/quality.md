@@ -42,7 +42,7 @@ The value is the path or module to review. The agent shows you the findings, ran
 
 Check it: each fix has a test that fails without it, and each error keeps its cause and is logged once.
 
-Read more: [error handling](../../standards/error-handling.md), [structured logs](../../standards/write-structured-logs.md), [input validation](../../standards/validate-input.md).
+Read more: [error handling](../../standards/error-handling.md), [structured logs](../../standards/write-structured-logs.md), [input validation](../../standards/input-validation.md).
 
 ## Build an accessible page
 

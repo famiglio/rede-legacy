@@ -87,4 +87,4 @@ Only the configuration file reads the environment.
 
 - [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser.
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team.
-- [Input validation](./validate-input.md): Check data when it enters your system, so the rest of the code can trust it.
+- [Input validation](./input-validation.md): Check untrusted data once, where it enters the system, with strict schemas and limits, so the rest of the code can trust it.

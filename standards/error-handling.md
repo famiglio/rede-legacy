@@ -93,5 +93,5 @@ Breaks the standard: `catch {}` (EH-4), `throw 'not found'` (EH-1), and a `500` 
 
 ## Related
 
-- [Input validation](./validate-input.md): Check data when it enters your system, so the rest of the code can trust it.
+- [Input validation](./input-validation.md): Check untrusted data once, where it enters the system, with strict schemas and limits, so the rest of the code can trust it.
 - [TypeScript](./typescript.md): Write TypeScript as strict ES modules with explicit public types and a documented header and API, so it compiles everywhere and publishes to npm and JSR.

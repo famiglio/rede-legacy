@@ -9,7 +9,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 ## Apply when relevant
 
 - [`architecture-decisions`](../rules/architecture-decisions.md): Record hard-to-reverse architecture decisions as numbered MADR files in docs/adr/, and never rewrite an accepted one.
-- [`input-validation`](../rules/input-validation.md): Validate untrusted data where it enters the system with strict schemas, limit its size, and block path traversal, injection, and forged webhooks.
 - [`logging`](../rules/logging.md): Write service logs as one-line JSON with a time, a level, a static message, the service, and a trace ID, and redact secrets and personal data.
 - [`runtime-configuration`](../rules/runtime-configuration.md): Keep settings that change between environments outside the code, read and validate them in one module at startup, and never give secrets a default.
 

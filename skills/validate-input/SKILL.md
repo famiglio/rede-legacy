@@ -6,11 +6,30 @@ compatibility: The examples use Zod 4 and Node.js.
 metadata:
   author: famiglio
   category: security
+  standard: input-validation
 ---
 
 # Validate Input
 
 Check data once, where it enters the system, so the rest of the code can trust it.
+
+<!-- requirements:start input-validation -->
+
+## Requirements
+
+Follow these requirements of the Input validation standard (`standards/input-validation.md`). Cite their IDs in reviews and commit messages.
+
+- **IV-1** (must) Parse external data with a strict runtime schema. Never cast it.
+- **IV-2** (must) Reject unknown fields at APIs and in configuration files, with strict objects or `additionalProperties: false`.
+- **IV-3** (must) Validate every input: request bodies, query and path parameters, headers, cookies, webhooks, environment variables, command-line flags, configuration files, files from users, and queue messages.
+- **IV-4** (must) Limit the size of bodies, strings, arrays, uploads, and pages before you process them.
+- **IV-5** (must) Resolve external paths against a trusted folder, and reject any result outside it.
+- **IV-6** (must) Use parameterized queries, and run programs with `execFile` or `spawn` and an array of arguments.
+- **IV-7** (must not) Run untrusted values through `exec` or `shell: true`.
+- **IV-8** (must) Check webhook signatures on the raw request bytes, with a constant-time comparison, before you parse the payload.
+- **IV-9** (should) Return validation errors as `422` Problem Details (see the error handling standard).
+
+<!-- requirements:end -->
 
 ## Procedure
 
