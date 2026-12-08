@@ -4,7 +4,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 
 ## Always apply
 
-- [`atomic-commits`](../rules/atomic-commits.md): Keep Git commits atomic, stage explicit paths, exclude secrets, protect shared history, and preserve hooks.
 - [`commit-messages`](../rules/commit-messages.md): Write commit messages in the Conventional Commits format, following the repository's Commitlint and czg configuration.
 - [`file-names`](../rules/file-names.md): Name new files and folders in lowercase kebab-case with lowercase extensions, keep the standard uppercase names, and rename case-only changes in two steps.
 - [`pull-requests`](../rules/pull-requests.md): Keep pull requests focused and self-reviewed, report checks truthfully, and review with Conventional Comments that say what blocks the merge.

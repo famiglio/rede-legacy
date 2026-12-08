@@ -115,6 +115,6 @@ The command prints nothing when every text file is stored with LF.
 ## Related
 
 - [Git settings](./configure-git.md): Set up Git once on each computer, so it works the same way everywhere.
-- [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert.
+- [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert.
 - [Ignored files](./create-gitignore.md): Keep dependencies, build output, secrets, and logs out of the repository.
 - [EditorConfig](./configure-editorconfig.md): Give everyone the same indentation and line endings in any editor.

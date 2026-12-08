@@ -66,8 +66,6 @@ Follow `AGENTS.md`. The rules in `rules/` come from [rede](https://github.com/fa
 
 ## Always apply
 
-- [`atomic-commits`](../rules/atomic-commits.md): Keep Git commits atomic, stage explicit paths, exclude secrets, protect shared history, and preserve hooks.
-
 ## Apply to matching files
 
 The files in `.github/instructions/` apply the rules that have globs to the matching files only.

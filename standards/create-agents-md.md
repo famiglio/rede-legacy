@@ -58,8 +58,6 @@ Different instructions in `AGENTS.md`, `CLAUDE.md`, and `GEMINI.md`. Each agent 
 
 ## Rules
 
-- [`rules/atomic-commits.md`](rules/atomic-commits.md): make atomic commits.
-
 ## Project
 
 - Install with `pnpm install`, and check with `pnpm lint:check`.

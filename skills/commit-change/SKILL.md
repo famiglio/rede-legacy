@@ -6,11 +6,28 @@ compatibility: Requires git >= 2.40 inside an initialized Git repository.
 metadata:
   author: famiglio
   category: workflow
+  standard: git-commits
 ---
 
 # Commit Change
 
 Execute clean, atomic, reversible Git commits that isolate single logical changes and pass local quality gates before entering history.
+
+<!-- requirements:start git-commits -->
+
+## Requirements
+
+Follow these requirements of the Git commits standard (`standards/git-commits.md`). Cite their IDs in reviews and commit messages.
+
+- **GC-1** (must) Keep one logical change per commit. Do not mix unrelated refactors, formatting sweeps, and features.
+- **GC-2** (must) Stage explicit paths or hunks, with `git add <path>` or `git add -p`. Run `git add -A` or `git add .` only after you read every path in `git status --short`.
+- **GC-3** (must not) Stage `.env*` files, credentials, generated output such as `dist/`, or temporary debug files.
+- **GC-4** (must) Read the staged diff, with `git diff --cached`, before you commit.
+- **GC-5** (must not) Bypass the hooks with `--no-verify` without a maintainer's approval.
+- **GC-6** (must not) Amend or force-push commits that are already on `main` or `release/*` without a maintainer's approval. Fix them with a new commit or `git revert`.
+- **GC-7** (must) Write the message in the format of the [commit messages](./writing-commit-messages.md) standard.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 

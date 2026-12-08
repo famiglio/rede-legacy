@@ -63,5 +63,5 @@ Breaks the standard: one issue called "Improve the app" (IW-3, IW-4), commits th
 
 ## Related
 
-- [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert.
+- [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert.
 - [Pull requests](./review-pull-request.md): Open small pull requests, and review them with clear, labeled comments.

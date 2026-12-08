@@ -90,4 +90,4 @@ The required checks pass, and no blocking comment is open.
 
 - [CodeRabbit](./review-with-coderabbit.md): Get an AI review of your branch before a person reviews it.
 - [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work.
-- [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert.
+- [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert.

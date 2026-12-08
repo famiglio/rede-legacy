@@ -6,7 +6,7 @@ These standards explain the conventions in Rede to people. The links after each 
 
 - [New repositories](./bootstrap-repository.md): Start a new repository with everything a Famiglio starter has, one reviewed step at a time. ([skill](../skills/bootstrap-repository/SKILL.md))
 - [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work. ([skill](../skills/plan-work-in-issues/SKILL.md))
-- [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md), [rule](../rules/atomic-commits.md))
+- [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md))
 - [Conventional commits](./writing-commit-messages.md): Write commit messages in one format that people and tools can read. ([skill](../skills/writing-commit-messages/SKILL.md), [rule](../rules/commit-messages.md))
 - [Pull requests and reviews](./review-pull-request.md): Open small pull requests, and review them with clear, labeled comments. ([skill](../skills/review-pull-request/SKILL.md), [rule](../rules/pull-requests.md))
 - [Quality checks](./run-quality-checks.md): Run the same checks on your machine that CI runs. ([skill](../skills/run-quality-checks/SKILL.md), [rule](../rules/quality-checks.md))

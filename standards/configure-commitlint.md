@@ -129,4 +129,4 @@ The first command passes, and the second one fails.
 ## Related
 
 - [Conventional commits](./writing-commit-messages.md): Write commit messages in one format that people and tools can read.
-- [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert.
+- [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert.
