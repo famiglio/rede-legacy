@@ -60,7 +60,7 @@ Follow these requirements of the Repository baseline standard (`standards/reposi
 
 4. **Keep the root tidy.** Move tool configuration to `.config/` when the tool reads it from there, such as CSpell and Lefthook (follow [.config/](references/dot-config.md)). Leave files that a tool requires at the root.
 
-5. **Keep agent entry files short.** `AGENTS.md` links to the standards instead of copying them, and `CLAUDE.md` imports it (see the `adopt-famiglio` skill).
+5. **Keep agent entry files short.** `AGENTS.md` links to the standards instead of copying them. `CLAUDE.md` exists and imports `AGENTS.md` with the line `@AGENTS.md`: Claude Code does not read `AGENTS.md` by itself. If it is missing, create it with the `adopt-famiglio` skill.
 
 6. **Look for tracked build output** with the script below. Before removing a file from Git, check that it is generated and not a source asset or a test fixture, and ask the user.
 
@@ -77,6 +77,7 @@ done
 git ls-files \
   | grep -E '(^|/)(node_modules|dist|build|coverage|\.next|\.turbo|\.vercel)/|(^|/)(\.DS_Store|Thumbs\.db)$|(\.tsbuildinfo|\.log)$' \
   || echo "No tracked build output."
+test -f AGENTS.md && { grep -qx '@AGENTS.md' CLAUDE.md 2> /dev/null || echo "CLAUDE.md does not import AGENTS.md"; }
 ```
 
 Nothing is missing, and no build output is tracked.
