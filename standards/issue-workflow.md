@@ -36,7 +36,7 @@ A session can stop at any moment: an agent runs out of credits, a laptop closes,
 
 ## Adopt it
 
-- Protect `main` so it accepts only pull requests, merged with squash (see the [branch protection](./configure-branch-ruleset.md) standard).
+- Protect `main` so it accepts only pull requests, merged with squash (see the [branch protection](./branch-protection.md) standard).
 - Sign in to the GitHub CLI, with `gh auth status`, wherever agents work.
 - Agents follow the `plan-work-in-issues` skill. People follow the same steps by hand.
 

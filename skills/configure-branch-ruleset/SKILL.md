@@ -6,11 +6,29 @@ compatibility: Requires the GitHub CLI (gh), signed in as an administrator of th
 metadata:
   author: famiglio
   category: workflow
+  standard: branch-protection
 ---
 
 # Configure Branch Ruleset
 
 Protect the default branch of a GitHub repository with a ruleset, so that every change reaches it through a pull request with passing checks.
+
+<!-- requirements:start branch-protection -->
+
+## Requirements
+
+Follow these requirements of the Branch protection standard (`standards/branch-protection.md`). Cite their IDs in reviews and commit messages.
+
+- **BP-1** (must) Protect the default branch with one ruleset that targets it.
+- **BP-2** (must) Forbid deleting the default branch and force-pushing to it.
+- **BP-3** (must) Accept changes only through pull requests, merged with squash.
+- **BP-4** (must) Require the CI checks that run on every pull request, by job name, reported by GitHub Actions.
+- **BP-5** (must not) Require a check that runs only on some pull requests, such as a job limited by `paths`: the others wait for it forever.
+- **BP-6** (should) Require an approving review when the team has more than one person.
+- **BP-7** (must not) Keep classic branch protection next to the ruleset. Move its rules into the ruleset, then remove it.
+- **BP-8** (must) Show a new or changed ruleset to the repository's administrators before it is applied.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 

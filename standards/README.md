@@ -10,7 +10,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge. (skills: [review-pull-request](../skills/review-pull-request/SKILL.md), [configure-coderabbit](../skills/configure-coderabbit/SKILL.md))
 - [Quality checks](./run-quality-checks.md): Run the same checks on your machine that CI runs. ([skill](../skills/run-quality-checks/SKILL.md), [rule](../rules/quality-checks.md))
-- [Branch rulesets](./configure-branch-ruleset.md): Protect the main branch, so every change reaches it through a reviewed pull request. ([skill](../skills/configure-branch-ruleset/SKILL.md))
+- [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
 - [Repository hygiene](./audit-repository.md): Keep a repository easy to clone, set up, and understand. ([skill](../skills/audit-repository/SKILL.md), [rule](../rules/repository-baseline.md))
 - [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
 - [Versions and changelogs](./version-release.md): Choose version numbers and write changelogs that tell people if an update is safe. ([skill](../skills/version-release/SKILL.md), [rule](../rules/versioning.md))

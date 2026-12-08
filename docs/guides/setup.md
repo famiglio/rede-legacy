@@ -16,7 +16,7 @@ You get the baseline files, the Node.js and TypeScript setup, a workflow that ru
 
 Check it: the commands that the agent gives you install, check, and test the project, and a pull request on GitHub runs the checks.
 
-Read more: [repository baseline](../../standards/bootstrap-repository.md), [Node.js project](../../standards/bootstrap-node-project.md), [branch ruleset](../../standards/configure-branch-ruleset.md).
+Read more: [repository baseline](../../standards/bootstrap-repository.md), [Node.js project](../../standards/bootstrap-node-project.md), [branch ruleset](../../standards/branch-protection.md).
 
 ## Start a monorepo
 

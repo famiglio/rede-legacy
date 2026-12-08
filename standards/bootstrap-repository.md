@@ -75,4 +75,4 @@ Every check of the pull request passes.
 
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks.
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks.
-- [Branch rulesets](./configure-branch-ruleset.md): Protect the main branch, so every change reaches it through a reviewed pull request.
+- [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks.
