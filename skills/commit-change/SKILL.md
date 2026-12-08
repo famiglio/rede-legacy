@@ -1,6 +1,6 @@
 ---
 name: commit-change
-description: Stage, review, and commit single logical changes cleanly with Git. Use when preparing staged diffs, running pre-commit checks, or verifying commit atomicity and working tree status.
+description: Stage, review, and commit single logical changes with Git, with a Conventional Commits message that the repository's Commitlint accepts. Use before every commit, when a commit or its message is rejected, or when choosing a commit type, scope, or emoji.
 license: MIT
 compatibility: Requires git >= 2.40 inside an initialized Git repository.
 metadata:
@@ -31,7 +31,7 @@ Follow these requirements of the Git commits standard (`standards/git-commits.md
 
 ## Prerequisites
 
-- Write the message with the `writing-commit-messages` skill, which reads the repository's Commitlint and czg configuration.
+- Read the repository's Commitlint and czg configuration: `commitlint.config.*`, `.commitlintrc*`, or a `commitlint` field in `package.json`, `cz.config.*` or `.czrc`, and the presets they extend. Their rules win over the defaults below.
 
 ## Execution Steps
 
@@ -59,7 +59,20 @@ Follow these requirements of the Git commits standard (`standards/git-commits.md
    git diff --cached
    ```
 
-4. **Commit without bypassing hooks:**
+4. **Write the message** as `<type>(<scope>): <summary>`, following the commit-messages standard:
+   - a type that `type-enum` allows: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, or `revert`;
+   - a scope only if `scope-enum` allows it, and none in a single-package repository;
+   - the summary in the imperative, lowercase, without a final period, and the header within 72 characters;
+   - the emoji of the type after the colon only when `cz.config.*` sets `useEmoji: true`: ✨ feat, 🐛 fix, 📖 docs, 🎨 style, 🧹 refactor, 🚀 perf, 🧪 test, 📦 build, 🤖 ci, ♻️ chore, 🔙 revert;
+   - `!` and a `BREAKING CHANGE:` footer for a breaking change, and a body when the reason is not obvious.
+
+   Never run czg from an agent: it waits for answers. Check the message first:
+
+   ```bash
+   printf '%s\n' "feat: ✨ add a dry-run flag" | pnpm exec commitlint
+   ```
+
+5. **Commit without bypassing hooks:**
 
    ```bash
    git commit -m "type: concise summary"
@@ -72,6 +85,7 @@ Follow these requirements of the Git commits standard (`standards/git-commits.md
 ```bash
 git log -1 --stat
 git status --short
+pnpm exec commitlint --last --verbose
 ```
 
 Confirm `git log -1 --stat` lists only files for the single logical change and no unintended edits or untracked artifacts remain.

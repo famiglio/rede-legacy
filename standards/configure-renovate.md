@@ -49,7 +49,7 @@ Merging major updates automatically.
 
 ### Correct way
 
-Set the commit type, and remove the scope, so the messages pass [Commitlint](./configure-commitlint.md):
+Set the commit type, and remove the scope, so the messages pass [Commitlint](./commit-messages.md):
 
 ```json5
 semanticCommitType: 'build',

@@ -28,7 +28,7 @@ A commit with one change is quick to understand and can be reverted without losi
 - **GC-4** (must) Read the staged diff, with `git diff --cached`, before you commit.
 - **GC-5** (must not) Bypass the hooks with `--no-verify` without a maintainer's approval.
 - **GC-6** (must not) Amend or force-push commits that are already on `main` or `release/*` without a maintainer's approval. Fix them with a new commit or `git revert`.
-- **GC-7** (must) Write the message in the format of the [commit messages](./writing-commit-messages.md) standard.
+- **GC-7** (must) Write the message in the format of the [commit messages](./commit-messages.md) standard.
 
 ## Adopt it
 
@@ -61,5 +61,5 @@ None
 
 ## Related
 
-- [Commit messages](./writing-commit-messages.md): Write commit messages in one format that people and tools can read.
+- [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work.

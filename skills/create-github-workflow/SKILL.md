@@ -72,7 +72,7 @@ Run the project's checks on every pull request and every push to `main`, fast an
 
 7. **Keep publishing and deploying in their own workflows,** with environments and approvals.
 
-8. **If pull requests are squash-merged, check their title** with Commitlint (see the `configure-commitlint` skill).
+8. **If pull requests are squash-merged, check their title** with Commitlint (see the commit-messages standard).
 
 ## Verification
 

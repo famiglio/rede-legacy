@@ -115,4 +115,4 @@ Open a pull request, and check that the workflow runs and passes.
 
 - [Workflow names](./naming-github-workflows.md): Name a GitHub Actions workflow after what it does.
 - [Renovate](./configure-renovate.md): Get a pull request when one of your dependencies has an update.
-- [Commitlint](./configure-commitlint.md): Reject commit messages that do not follow the project's format.
+- [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.

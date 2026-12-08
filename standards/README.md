@@ -7,7 +7,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [New repositories](./bootstrap-repository.md): Start a new repository with everything a Famiglio starter has, one reviewed step at a time. ([skill](../skills/bootstrap-repository/SKILL.md))
 - [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work. ([skill](../skills/plan-work-in-issues/SKILL.md))
 - [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md))
-- [Conventional commits](./writing-commit-messages.md): Write commit messages in one format that people and tools can read. ([skill](../skills/writing-commit-messages/SKILL.md), [rule](../rules/commit-messages.md))
+- [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [Pull requests and reviews](./review-pull-request.md): Open small pull requests, and review them with clear, labeled comments. ([skill](../skills/review-pull-request/SKILL.md), [rule](../rules/pull-requests.md))
 - [Quality checks](./run-quality-checks.md): Run the same checks on your machine that CI runs. ([skill](../skills/run-quality-checks/SKILL.md), [rule](../rules/quality-checks.md))
 - [Branch rulesets](./configure-branch-ruleset.md): Protect the main branch, so every change reaches it through a reviewed pull request. ([skill](../skills/configure-branch-ruleset/SKILL.md))
@@ -56,9 +56,7 @@ These standards explain the conventions in Rede to people. The links after each 
 
 - [CodeRabbit](./review-with-coderabbit.md): Get an AI review of your branch before a person reviews it. ([skill](../skills/review-with-coderabbit/SKILL.md))
 - [CodeRabbit configuration](./configure-coderabbit.md): Let CodeRabbit review ready pull requests against the rules of your project. ([skill](../skills/configure-coderabbit/SKILL.md))
-- [Commitlint](./configure-commitlint.md): "Reject commit messages that do not follow the project's format." ([skill](../skills/configure-commitlint/SKILL.md))
 - [CSpell](./configure-cspell.md): Find spelling mistakes in code and documentation. ([skill](../skills/configure-cspell/SKILL.md))
-- [czg](./configure-czg.md): Answer a few questions and get a commit message in the right format. ([skill](../skills/configure-czg/SKILL.md))
 - [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
 - [The .config folder](./use-dot-config.md): Put tool configuration in one folder, so the root of the repository stays short. ([skill](../skills/use-dot-config/SKILL.md))
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))

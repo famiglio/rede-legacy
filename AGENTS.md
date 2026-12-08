@@ -26,7 +26,7 @@ Follow these rules in every session. Each one names the skill that holds the com
 
 - [`standards/issue-workflow.md`](standards/issue-workflow.md): plan each request as atomic GitHub issues, and close them before planning the next request.
 - [`standards/git-commits.md`](standards/git-commits.md): make atomic commits.
-- [`rules/commit-messages.md`](rules/commit-messages.md): write commit messages in the Conventional Commits format.
+- [`standards/commit-messages.md`](standards/commit-messages.md): write commit messages in the Conventional Commits format.
 
 Use the other skills in [`skills/`](skills/) when a task matches their description.
 

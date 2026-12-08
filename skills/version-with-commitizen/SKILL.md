@@ -12,11 +12,11 @@ metadata:
 
 [commitizen](https://commitizen-tools.github.io/commitizen/) works out the next version from the Conventional Commits since the last tag, writes it in every file that holds the version, and adds the release to `CHANGELOG.md`. It works for Python and Node.js projects.
 
-The npm package also named `commitizen` is a different tool, a commit prompt: see the `configure-czg` skill. Both install a `cz` command, so run this one with `uv run cz`.
+The npm package also named `commitizen` is a different tool, a commit prompt: see the commit-messages standard. Both install a `cz` command, so run this one with `uv run cz`.
 
 ## Prerequisites
 
-- The commits on `main` follow Conventional Commits (see the `writing-commit-messages` skill). With squash merges, the pull request titles become those commits, so check the titles in CI.
+- The commits on `main` follow Conventional Commits (see the commit-messages standard). With squash merges, the pull request titles become those commits, so check the titles in CI.
 - uv manages the Python tools (see the `configure-uv` skill).
 
 ## Procedure

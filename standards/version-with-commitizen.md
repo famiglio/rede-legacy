@@ -16,7 +16,7 @@ labels: [release, python, workflow]
 
 ## Prerequisites
 
-- The commits on `main` follow [Conventional commits](./writing-commit-messages.md).
+- The commits on `main` follow [Conventional commits](./commit-messages.md).
 - The Python tools are managed with [uv](./configure-uv.md).
 
 ## Dependencies
@@ -44,7 +44,7 @@ Preview with `cz bump --dry-run`. On a protected `main`, run `cz bump --version-
 ### Bad way
 
 - Tagging the release branch before a squash merge: the tag points to a commit that is not on `main`.
-- Installing the npm `commitizen` package for releases. It is a [commit prompt](./configure-czg.md), not this tool.
+- Installing the npm `commitizen` package for releases. It is a commit prompt (see [commit messages](./commit-messages.md)), not this tool.
 
 ---
 

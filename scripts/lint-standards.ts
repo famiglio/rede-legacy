@@ -449,12 +449,10 @@ function checkModernStandard(file: string): void {
   if (readText(frontmatter, 'id') !== name) {
     errors.push(`${file}: "id" must match the file name.`);
   }
-  if (
-    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name) ||
-    verbs.has(name.split('-', 1)[0] ?? '')
-  ) {
+  // A standard is a topic, a skill a task: they never share a name.
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name) || skills.includes(name)) {
     errors.push(
-      `${file}: name the standard after its topic, with nouns in kebab-case, such as git-commits.md.`,
+      `${file}: name the standard after its topic, with nouns in kebab-case, such as git-commits.md, not after a skill.`,
     );
   }
   if (!index.includes(`](./${name}.md)`)) {

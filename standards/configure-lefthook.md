@@ -111,7 +111,7 @@ pnpm exec lefthook run pre-commit
 ## Related
 
 - [The .config folder](./use-dot-config.md): Put tool configuration in one folder, so the root of the repository stays short.
-- [Commitlint](./configure-commitlint.md): Reject commit messages that do not follow the project's format.
+- [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code.
 - [Prettier](./configure-prettier.md): Format your files automatically.
 - [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert.

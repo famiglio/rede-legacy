@@ -28,7 +28,7 @@ The agent splits the work into atomic commits with checked messages, runs an AI 
 
 Check it: open the pull request link, read the description and the diff, and merge it yourself.
 
-Read more: [atomic commits](../../standards/git-commits.md), [commit messages](../../standards/writing-commit-messages.md), [CodeRabbit review](../../standards/review-with-coderabbit.md), [pull requests](../../standards/review-pull-request.md).
+Read more: [atomic commits](../../standards/git-commits.md), [commit messages](../../standards/commit-messages.md), [CodeRabbit review](../../standards/review-with-coderabbit.md), [pull requests](../../standards/review-pull-request.md).
 
 ## Review an open pull request
 

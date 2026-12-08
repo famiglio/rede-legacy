@@ -39,7 +39,7 @@ Turn a new repository into one that matches a Famiglio starter, with each step d
 
    Skip the skill folders of the starter, such as `.agents/`, `.claude/skills/`, and `.openhands/`, and `skills-lock.json`: the rede plugin gives the skills. When a starter file and a rede skill disagree, follow the skill, and tell the user.
 
-3. **Plan the work** with the `plan-work-in-issues` skill: one issue per step of step 4, on one branch, such as `chore/bootstrap`, and one draft pull request. Read the guides first, and follow them in every step: `naming-files`, `naming-scripts`, `naming-github-workflows`, and `writing-commit-messages`.
+3. **Plan the work** with the `plan-work-in-issues` skill: one issue per step of step 4, on one branch, such as `chore/bootstrap`, and one draft pull request. Read the guides first, and follow them in every step: `naming-files`, `naming-scripts`, and `naming-github-workflows`, and the commit-messages standard.
 
 4. **Run each step with its skills,** in this order. After each step, run the checks that exist so far, commit, push, and close its issue.
 
@@ -50,7 +50,7 @@ Turn a new repository into one that matches a Famiglio starter, with each step d
    | Editor               | `configure-editorconfig`, and `configure-vscode` for VS Code                                                                               |
    | Project              | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo-with-pnpm` and `configure-turborepo` for a monorepo       |
    | Code quality         | `configure-prettier`, `configure-eslint`, `configure-typescript`, `configure-cspell`, or `configure-ruff` for Python; `run-quality-checks` |
-   | Commits              | `configure-commitlint`, `configure-czg`, `configure-lefthook`                                                                              |
+   | Commits              | Commitlint and czg from spellbook, `configure-lefthook`                                                                                    |
    | Tests                | `test-with-vitest`, `test-with-playwright` for an app, or `test-with-pytest`                                                               |
    | Dependencies         | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                           |
    | Releases             | `version-with-changesets` or `version-with-commitizen`, with `publish-to-npm` or `publish-to-pypi` for a published package                 |
