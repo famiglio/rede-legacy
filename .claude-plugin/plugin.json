@@ -1,7 +1,7 @@
 {
   "name": "rede",
   "version": "0.3.0",
-  "description": "Skills and rules for AI agents.",
+  "description": "Standards for people, and the skills that apply them for AI agents.",
   "author": {
     "name": "Davide Di Criscito",
     "url": "https://github.com/dcdavidev"
@@ -9,28 +9,7 @@
   "homepage": "https://github.com/famiglio/rede",
   "repository": "https://github.com/famiglio/rede",
   "license": "MIT",
-  "keywords": ["skills", "rules"],
+  "keywords": ["skills", "standards", "agents"],
   "displayName": "Famiglio's Rede",
-  "icon": "./assets/icon.png",
-  "commands": [
-    "./prompts/collaboration/plan-request.md",
-    "./prompts/collaboration/review-open-pull-request.md",
-    "./prompts/collaboration/ship-change.md",
-    "./prompts/documentation/document-project.md",
-    "./prompts/documentation/document-source-files.md",
-    "./prompts/documentation/record-decision.md",
-    "./prompts/quality/add-tests.md",
-    "./prompts/quality/build-accessible-page.md",
-    "./prompts/quality/fix-failing-checks.md",
-    "./prompts/quality/harden-error-handling.md",
-    "./prompts/release/prepare-release.md",
-    "./prompts/release/publish-package.md",
-    "./prompts/security/audit-security.md",
-    "./prompts/security/respond-to-leaked-secret.md",
-    "./prompts/security/review-dependency-updates.md",
-    "./prompts/setup/adopt-standards.md",
-    "./prompts/setup/start-monorepo.md",
-    "./prompts/setup/start-node-project.md",
-    "./prompts/setup/start-python-project.md"
-  ]
+  "icon": "./assets/icon.png"
 }

@@ -1,5 +1,5 @@
 /**
- * @file Validates every skill in skills/ with skills-ref, the reference
+ * @file Validates every skill in skills/ and .claude/skills/ with skills-ref, the reference
  * validator of the Agent Skills specification.
  *
  * Run it with pnpm, which installs skills-ref from pylock.toml and puts
@@ -9,8 +9,8 @@
 import { spawnSync } from 'node:child_process';
 import { globSync } from 'node:fs';
 
-const skills = globSync('skills/*/SKILL.md').map((file) =>
-  file.replaceAll('\\', '/').replace(/\/SKILL\.md$/, ''),
+const skills = globSync(['skills/*/SKILL.md', '.claude/skills/*/SKILL.md']).map(
+  (file) => file.replaceAll('\\', '/').replace(/\/SKILL\.md$/, ''),
 );
 let failed = 0;
 

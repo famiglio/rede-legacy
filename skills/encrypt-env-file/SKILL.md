@@ -6,11 +6,31 @@ compatibility: Requires @dotenvx/dotenvx 2. Tested with 2.38.
 metadata:
   author: famiglio
   category: tooling
+  standard: secrets
 ---
 
 # Encrypt Env File
 
 Encrypt each `.env` file with a public key, commit it, and decrypt it in memory when the application starts. The private keys stay in `.env.keys`, which never enters Git.
+
+<!-- requirements:start secrets -->
+
+## Requirements
+
+Follow these requirements of the Secrets standard (`standards/secrets.md`). Cite their IDs in reviews and commit messages.
+
+- **SC-1** (must not) Commit secrets or private keys: `.env` files with plain values, `.env.keys`, `*.pem`, `*.key`, `*.p12`, service account files, or tokens.
+- **SC-2** (must) Commit `.env.example`, with every variable and empty or fake values, and update it in the same change that adds, renames, or removes a variable.
+- **SC-3** (must) Commit an encrypted `.env` file only when every value is encrypted, with one key pair for each environment.
+- **SC-4** (must not) Print decrypted values where the output is logged, including an agent's transcript.
+- **SC-5** (must not) Put secrets in variables that reach the browser: `NEXT_PUBLIC_*`, `VITE_*`, `PUBLIC_*`, or `REACT_APP_*`.
+- **SC-6** (must not) Log `process.env`, authorization headers, cookies, or connection strings.
+- **SC-7** (must) Use separate secrets for each environment, and prefer short-lived OIDC credentials to long-lived keys.
+- **SC-8** (must) When a secret was committed, pushed, logged, or bundled, revoke and replace it at once, before any clean-up.
+- **SC-9** (must not) Rewrite shared Git history or force-push to remove a secret without a person's approval.
+- **SC-10** (must) Ask before you change a person's global Git setup, as `dotenvx protect` does.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 

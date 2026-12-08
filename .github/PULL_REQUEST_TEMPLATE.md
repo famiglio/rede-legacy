@@ -17,8 +17,8 @@ Closes #
 <!-- List the checks you ran and their results. Say which ones you did not run. -->
 
 - [ ] `pnpm run lint:check`
-- [ ] `pnpm run validate:plugin`, for skills, rules, and manifests
-- [ ] Tried the skill or rule with an agent
+- [ ] `pnpm run validate:plugin`, for skills and manifests
+- [ ] Tried the skill with an agent
 
 ## Checklist
 

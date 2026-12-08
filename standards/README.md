@@ -1,87 +1,58 @@
 # Standards
 
-These standards explain the conventions in Rede to people. The links after each one open the skill and the rule that agents follow.
+The standards are the rede: the conventions that every Famiglio project shares. Each one says what to do, why, and its requirements by ID. The skills are the spells that apply them: agents load a skill when a task matches it, and the skill carries the requirements of its standard.
 
-## Workflow
+## Principles
 
-- [New repositories](./bootstrap-repository.md): Start a new repository with everything a Famiglio starter has, one reviewed step at a time. ([skill](../skills/bootstrap-repository/SKILL.md))
-- [Development workflow](./plan-work-in-issues.md): Plan work as GitHub issues and pull requests, so anyone can resume it. ([skill](../skills/plan-work-in-issues/SKILL.md), [rule](../rules/issue-workflow.md))
-- [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md), [rule](../rules/atomic-commits.md))
-- [Conventional commits](./writing-commit-messages.md): Write commit messages in one format that people and tools can read. ([skill](../skills/writing-commit-messages/SKILL.md), [rule](../rules/commit-messages.md))
-- [Pull requests and reviews](./review-pull-request.md): Open small pull requests, and review them with clear, labeled comments. ([skill](../skills/review-pull-request/SKILL.md), [rule](../rules/pull-requests.md))
-- [Quality checks](./run-quality-checks.md): Run the same checks on your machine that CI runs. ([skill](../skills/run-quality-checks/SKILL.md), [rule](../rules/quality-checks.md))
-- [Branch rulesets](./configure-branch-ruleset.md): Protect the main branch, so every change reaches it through a reviewed pull request. ([skill](../skills/configure-branch-ruleset/SKILL.md))
-- [Repository hygiene](./audit-repository.md): Keep a repository easy to clone, set up, and understand. ([skill](../skills/audit-repository/SKILL.md), [rule](../rules/repository-baseline.md))
-- [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
-- [Versions and changelogs](./version-release.md): Choose version numbers and write changelogs that tell people if an update is safe. ([skill](../skills/version-release/SKILL.md), [rule](../rules/versioning.md))
-- [commitizen](./version-with-commitizen.md): Let the commit messages decide the next version, and update every file that holds it. ([skill](../skills/version-with-commitizen/SKILL.md))
-- [Changesets](./version-with-changesets.md): Write release notes in each pull request, and let Changesets update the versions. ([skill](../skills/version-with-changesets/SKILL.md))
-- [Releasing to PyPI](./publish-to-pypi.md): Check a Python package before you publish it, and publish it from CI without tokens. ([skill](../skills/publish-to-pypi/SKILL.md))
-- [Releasing to npm](./publish-to-npm.md): Check an npm package before you publish it, and publish it safely. ([skill](../skills/publish-to-npm/SKILL.md))
-- [Dependency updates](./update-dependencies.md): Update dependencies in small, regular steps. ([skill](../skills/update-dependencies/SKILL.md))
+1. **Plan in issues, deliver in one pull request.** Work can be resumed by anyone, and reaches the default branch only through review and passing checks. See [issue workflow](./issue-workflow.md), [pull requests](./pull-requests.md), and [branch protection](./branch-protection.md).
+2. **One change, one commit, one clear message.** The history can be read, reviewed, and reverted. See [Git commits](./git-commits.md) and [commit messages](./commit-messages.md).
+3. **The same checks everywhere.** A computer, a Git hook, and CI run the same commands, so a green check means the same thing. See [quality checks](./quality-checks.md) and [continuous integration](./continuous-integration.md).
+4. **Test behavior, not implementation.** Tests show what callers rely on, and pass alone and in any order. See [testing](./testing.md).
+5. **Trust nothing at the edges.** Check input once where it enters, keep the cause of every error, and type the code strictly. See [input validation](./input-validation.md), [error handling](./error-handling.md), and [TypeScript](./typescript.md).
+6. **Secrets stay in the environment.** Never in Git, logs, bundles, or images, and revoked at once when they leak. See [secrets](./secrets.md), [runtime configuration](./runtime-configuration.md), and [containers](./containers.md).
+7. **Grant the least power.** Few dependencies, updated in small steps; workflows and containers with only the permissions they need. See [dependencies](./dependencies.md), [continuous integration](./continuous-integration.md), and [containers](./containers.md).
+8. **Every project has the same shape.** Anyone can clone, set up, and find their way. See [repository baseline](./repository-baseline.md), [naming](./naming.md), [Node.js projects](./node-projects.md), [Python projects](./python-projects.md), and [monorepos](./monorepos.md).
+9. **Write down what others need.** Docs that change with the code, decisions in ADRs, logs that can be searched, and changelogs for users. See [documentation](./documentation.md), [logging](./logging.md), and [releases](./releases.md).
+10. **Build for everyone, people and agents.** Interfaces work with a keyboard and a screen reader, and every agent reads the same requirements in `AGENTS.md`. See [accessibility](./accessibility.md) and [AI agents](./ai-agents.md).
 
-## Agents and documentation
+## Standards by area
 
-- [Agent skills](./create-agent-skill.md): Write skills that agents choose at the right moment and follow without guessing. ([skill](../skills/create-agent-skill/SKILL.md))
-- [Agent rules](./create-agent-rule.md): Write rules that agents follow in every matching session. ([skill](../skills/create-agent-rule/SKILL.md))
-- [Standards](./create-standard.md): Write a standard that explains a convention to people. ([skill](../skills/create-standard/SKILL.md))
-- [Project docs](./write-docs.md): Document a project in docs/, and record how it applies the standards. ([skill](../skills/write-docs/SKILL.md))
-- [Installing the standards](./set-up-standards.md): Install the Famiglio standards that a project follows in its docs. ([skill](../skills/set-up-standards/SKILL.md))
-- [Setting up GitHub Copilot](./set-up-github-copilot.md): Install the Famiglio rules that GitHub Copilot follows in a project. ([skill](../skills/set-up-github-copilot/SKILL.md))
-- [Agent plugins](./audit-agent-plugin.md): Check that a plugin gives every agent the same skills and rules, under one name and version. ([skill](../skills/audit-agent-plugin/SKILL.md))
-- [AGENTS.md](./create-agents-md.md): Give every coding agent one short entry point to the project. ([skill](../skills/create-agents-md/SKILL.md))
+### Workflow
 
-## Code
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it. (skills: [audit-repository](../skills/audit-repository/SKILL.md), [bootstrap-repository](../skills/bootstrap-repository/SKILL.md))
+- [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work. ([skill](../skills/plan-work-in-issues/SKILL.md))
+- [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md))
+- [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
+- [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge. (skills: [review-pull-request](../skills/review-pull-request/SKILL.md), [configure-coderabbit](../skills/configure-coderabbit/SKILL.md))
+- [Quality checks](./quality-checks.md): Run the same linters, formatter, spelling, type, and test checks on every computer, in Git hooks, and in CI, with scripts that say whether they change files. (skills: [run-quality-checks](../skills/run-quality-checks/SKILL.md), [configure-lefthook](../skills/configure-lefthook/SKILL.md))
+- [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
+- [Documentation](./documentation.md): Keep a short README, the project docs in docs/, and the decisions that are hard to reverse in numbered ADRs, all true to the code. (skills: [write-docs](../skills/write-docs/SKILL.md), [write-adr](../skills/write-adr/SKILL.md))
+- [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
+- [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps. (skills: [update-dependencies](../skills/update-dependencies/SKILL.md), [configure-renovate](../skills/configure-renovate/SKILL.md))
 
-- [Accessibility](./build-accessible-interface.md): Build interfaces that work with a keyboard, a screen reader, or high zoom. ([skill](../skills/build-accessible-interface/SKILL.md), [rule](../rules/accessibility.md))
-- [API errors](./handle-api-error.md): Return every API error in the same format. ([skill](../skills/handle-api-error/SKILL.md), [rule](../rules/api-errors.md))
-- [Errors in TypeScript](./handle-typescript-error.md): Handle errors without losing their original cause. ([skill](../skills/handle-typescript-error/SKILL.md), [rule](../rules/typescript-errors.md))
-- [Application configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code. ([skill](../skills/configure-twelve-factor-app/SKILL.md), [rule](../rules/runtime-configuration.md))
-- [Logging](./write-structured-logs.md): Write logs as JSON, so you can search and filter them. ([skill](../skills/write-structured-logs/SKILL.md), [rule](../rules/logging.md))
-- [TypeScript modules](./writing-typescript-modules.md): Write imports and types that work with modern Node.js. ([skill](../skills/writing-typescript-modules/SKILL.md), [rule](../rules/typescript-modules.md))
-- [Code comments with JSDoc](./write-jsdoc.md): Document the code you export, so people can read it in their editor. ([skill](../skills/write-jsdoc/SKILL.md), [rule](../rules/jsdoc.md))
-- [File headers](./writing-file-headers.md): Start each source file with a short comment that says why it exists. ([skill](../skills/writing-file-headers/SKILL.md))
-- [Publishing to JSR](./publish-to-jsr.md): Write exports that JSR can publish without slow type checks. ([skill](../skills/publish-to-jsr/SKILL.md), [rule](../rules/jsr.md))
-- [File names](./naming-files.md): Name files in lowercase, with hyphens between words. ([skill](../skills/naming-files/SKILL.md), [rule](../rules/file-names.md))
-- [Script names](./naming-scripts.md): Name scripts in one pattern, so people can guess them. ([skill](../skills/naming-scripts/SKILL.md), [rule](../rules/script-names.md))
+### Agents
 
-## Security
+- [AI agents](./ai-agents.md): Give every coding agent one short AGENTS.md, with the must requirements of the adopted standards, and the standards themselves in docs/standards/. ([skill](../skills/adopt-famiglio/SKILL.md))
 
-- [Input validation](./validate-input.md): Check data when it enters your system, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md), [rule](../rules/input-validation.md))
-- [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser. ([skill](../skills/manage-secrets/SKILL.md), [rule](../rules/secrets.md))
-- [Supply chain security](./secure-dependencies.md): Reduce the risk that comes from the packages you install. ([skill](../skills/secure-dependencies/SKILL.md), [rule](../rules/supply-chain.md))
-- [GitHub Actions security](./secure-github-actions.md): Give workflows only the access they need. ([skill](../skills/secure-github-actions/SKILL.md), [rule](../rules/github-actions-security.md))
+### Code
 
-## Tools
+- [Accessibility](./accessibility.md): Build interfaces that meet WCAG 2.2 AA, so they work with a keyboard, a screen reader, and high zoom. ([skill](../skills/build-accessible-interface/SKILL.md))
+- [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format. ([skill](../skills/harden-error-handling/SKILL.md))
+- [Runtime configuration](./runtime-configuration.md): Build once, and configure each environment with environment variables that one module reads, validates, and freezes at startup. ([skill](../skills/configure-runtime-settings/SKILL.md))
+- [Logging](./logging.md): Write service logs as one JSON object per line, with static messages, consistent fields, and no secrets, so they can be searched and followed across services. ([skill](../skills/add-structured-logs/SKILL.md))
+- [TypeScript](./typescript.md): Write TypeScript as strict ES modules with explicit public types and a documented header and API, so it compiles everywhere and publishes to npm and JSR. ([skill](../skills/document-source-files/SKILL.md))
+- [Naming](./naming.md): Name files, folders, scripts, and workflows in one predictable way, so they work on every system and anyone can guess them.
 
-- [CodeRabbit](./review-with-coderabbit.md): Get an AI review of your branch before a person reviews it. ([skill](../skills/review-with-coderabbit/SKILL.md))
-- [CodeRabbit configuration](./configure-coderabbit.md): Let CodeRabbit review ready pull requests against the rules of your project. ([skill](../skills/configure-coderabbit/SKILL.md))
-- [Commitlint](./configure-commitlint.md): "Reject commit messages that do not follow the project's format." ([skill](../skills/configure-commitlint/SKILL.md))
-- [CSpell](./configure-cspell.md): Find spelling mistakes in code and documentation. ([skill](../skills/configure-cspell/SKILL.md))
-- [czg](./configure-czg.md): Answer a few questions and get a commit message in the right format. ([skill](../skills/configure-czg/SKILL.md))
-- [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
-- [The .config folder](./use-dot-config.md): Put tool configuration in one folder, so the root of the repository stays short. ([skill](../skills/use-dot-config/SKILL.md))
-- [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))
-- [EditorConfig](./configure-editorconfig.md): Give everyone the same indentation and line endings in any editor. ([skill](../skills/configure-editorconfig/SKILL.md))
-- [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code. ([skill](../skills/configure-eslint/SKILL.md))
-- [Git settings](./configure-git.md): Set up Git once on each computer, so it works the same way everywhere. ([skill](../skills/configure-git/SKILL.md))
-- [Git attributes](./create-gitattributes.md): Store every text file with the same line endings, whatever system people use. ([skill](../skills/create-gitattributes/SKILL.md))
-- [GitHub Actions](./create-github-workflow.md): Check every pull request automatically. ([skill](../skills/create-github-workflow/SKILL.md))
-- [Workflow names](./naming-github-workflows.md): Name a GitHub Actions workflow after what it does. ([skill](../skills/naming-github-workflows/SKILL.md), [rule](../rules/workflow-names.md))
-- [Ignored files](./create-gitignore.md): Keep dependencies, build output, secrets, and logs out of the repository. ([skill](../skills/create-gitignore/SKILL.md))
-- [Monorepo structure](./bootstrap-monorepo-with-pnpm.md): Give every package of a monorepo the same shape, and keep the root for shared tools. ([skill](../skills/bootstrap-monorepo-with-pnpm/SKILL.md))
-- [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks. ([skill](../skills/bootstrap-node-project/SKILL.md))
-- [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks. ([skill](../skills/bootstrap-python-project/SKILL.md))
-- [Lefthook](./configure-lefthook.md): Run checks automatically when you commit. ([skill](../skills/configure-lefthook/SKILL.md))
-- [Playwright](./test-with-playwright.md): Test your application in a real browser, the way a person uses it. ([skill](../skills/test-with-playwright/SKILL.md))
-- [pnpm](./managing-dependencies-with-pnpm.md): Install JavaScript packages, and manage projects that contain several packages. ([skill](../skills/managing-dependencies-with-pnpm/SKILL.md))
-- [Python with pnpm](./managing-python-dependencies-with-pnpm.md): Install the Python tools of a Node.js repository with the same pnpm install. ([skill](../skills/managing-python-dependencies-with-pnpm/SKILL.md))
-- [Prettier](./configure-prettier.md): Format your files automatically. ([skill](../skills/configure-prettier/SKILL.md))
-- [Renovate](./configure-renovate.md): Get a pull request when one of your dependencies has an update. ([skill](../skills/configure-renovate/SKILL.md))
-- [Ruff](./configure-ruff.md): Find likely bugs in Python code, and format it the same way everywhere. ([skill](../skills/configure-ruff/SKILL.md))
-- [Turborepo](./configure-turborepo.md): Run scripts across a monorepo in the right order, and skip work that is already done. ([skill](../skills/configure-turborepo/SKILL.md))
-- [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing. ([skill](../skills/configure-typescript/SKILL.md))
-- [pytest](./test-with-pytest.md): Run fast, isolated tests for your Python code. ([skill](../skills/test-with-pytest/SKILL.md))
-- [uv](./configure-uv.md): Install the same Python and the same packages on every computer and in CI. ([skill](../skills/configure-uv/SKILL.md))
-- [Vitest](./test-with-vitest.md): Run fast tests for your TypeScript code. ([skill](../skills/test-with-vitest/SKILL.md))
-- [VS Code](./configure-vscode.md): Share the same editor settings with everyone on the project. ([skill](../skills/configure-vscode/SKILL.md))
+### Security
+
+- [Input validation](./input-validation.md): Check untrusted data once, where it enters the system, with strict schemas and limits, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md))
+- [Secrets](./secrets.md): Keep passwords, keys, and tokens out of Git, logs, and browser bundles, encrypt the env files you commit, and revoke any secret that leaks. (skills: [encrypt-env-file](../skills/encrypt-env-file/SKILL.md), [respond-to-leaked-secret](../skills/respond-to-leaked-secret/SKILL.md))
+- [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need. (skills: [create-github-workflow](../skills/create-github-workflow/SKILL.md), [audit-github-actions](../skills/audit-github-actions/SKILL.md))
+
+### Tools
+
+- [Containers](./containers.md): Build small container images that hold only what runs, pin their base, run as a normal user, and never hold a secret. ([skill](../skills/create-dockerfile/SKILL.md))
+- [Monorepos](./monorepos.md): Lay out a monorepo with pnpm workspaces and Turborepo, so every package has the same shape and the root holds only what all of them share. ([skill](../skills/bootstrap-monorepo/SKILL.md))
+- [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects. ([skill](../skills/bootstrap-node-project/SKILL.md))
+- [Python projects](./python-projects.md): Start every Python project with uv, a lock file, a pinned Python version, Ruff, strict mypy, and pytest, so it is checked from the first commit. ([skill](../skills/bootstrap-python-project/SKILL.md))
+- [Testing](./testing.md): Test the behavior that callers depend on, with isolated tests that pass alone and in any order: Vitest for TypeScript, pytest for Python, and Playwright for the browser. ([skill](../skills/add-tests/SKILL.md))

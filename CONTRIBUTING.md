@@ -8,7 +8,7 @@ To report a security vulnerability, follow the [Security Policy](./SECURITY.md) 
 
 Open an [issue](https://github.com/famiglio/rede/issues/new/choose) before you work on a new topic or a large change. You can send small fixes directly as a pull request.
 
-Read the [architecture](./docs/architecture.md) to see how topics, skills, rules, and standards fit together.
+Read the [architecture](./docs/architecture.md) to see how standards and skills fit together.
 
 ## Set up the repository
 
@@ -25,17 +25,16 @@ You need the Node.js version in [`.nvmrc`](./.nvmrc) and [pnpm](https://pnpm.io/
 
 ## Where to edit
 
-Each topic has a skill for agents and a standard for people, with the same name, and optionally a rule. Follow the skill that explains each format, and copy its template:
+Each standard records one convention for people, and the skills that apply it carry its requirements for agents. Follow the skill that explains each format, and copy its template:
 
-| File                     | Skill                                                        | Template                                                                       |
-| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------ |
-| `skills/<name>/SKILL.md` | [`create-agent-skill`](./skills/create-agent-skill/SKILL.md) | [`skill.template.md`](./skills/create-agent-skill/assets/skill.template.md)    |
-| `standards/<name>.md`    | [`create-standard`](./skills/create-standard/SKILL.md)       | [`standard.template.md`](./skills/create-standard/assets/standard.template.md) |
-| `rules/<topic>.md`       | [`create-agent-rule`](./skills/create-agent-rule/SKILL.md)   | [`rule.template.md`](./skills/create-agent-rule/assets/rule.template.md)       |
+| File                     | Skill                                                                | Template                                                                               |
+| ------------------------ | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `skills/<name>/SKILL.md` | [`create-agent-skill`](./.claude/skills/create-agent-skill/SKILL.md) | [`skill.template.md`](./.claude/skills/create-agent-skill/assets/skill.template.md)    |
+| `standards/<id>.md`      | [`create-standard`](./.claude/skills/create-standard/SKILL.md)       | [`standard.template.md`](./.claude/skills/create-standard/assets/standard.template.md) |
 
-[Naming](./docs/naming.md) lists the name of each file. For a new topic, list the standard in [`standards/README.md`](./standards/README.md), and change the standard in the same pull request as its skill or rule.
+The skills that maintain rede, `create-agent-skill`, `create-standard`, and `audit-agent-plugin`, are in [`.claude/skills/`](./.claude/skills/). Claude Code loads them when you work in this repository, and the plugin does not ship them.
 
-To add a prompt, write `prompts/<topic>/<name>.md` in the form that [Architecture](./docs/architecture.md#prompts) describes, list it in [`prompts/README.md`](./prompts/README.md), and add it to the `commands` of `.claude-plugin/plugin.json`, so Claude Code runs it as `/rede:<name>`.
+[Naming](./docs/naming.md) lists the name of each file. List a new standard in [`standards/README.md`](./standards/README.md). Change a requirement in its standard, never in a skill, then run `pnpm sync:skills:fix`, and change the standard and its skills in the same pull request.
 
 ## Check your changes
 

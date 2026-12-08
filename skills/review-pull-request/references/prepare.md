@@ -14,7 +14,7 @@ Read this before you mark your own pull request as ready.
 
    Remove debug output, commented-out code, and temporary files.
 
-   If the `coderabbit` CLI is installed and signed in, also run a CodeRabbit review, and fix its `critical` and `major` findings (see the `review-with-coderabbit` skill).
+   If the `coderabbit` CLI is installed and signed in, also run a CodeRabbit review, and fix its `critical` and `major` findings: follow [CodeRabbit review](coderabbit-review.md).
 
 3. **Write the description** with `.github/PULL_REQUEST_TEMPLATE.md` if it exists. Otherwise:
 

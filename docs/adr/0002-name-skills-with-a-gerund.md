@@ -1,6 +1,6 @@
 # 0002. Name Skills with a Gerund
 
-- **Status:** superseded by [0006](./0006-name-skills-with-an-imperative-verb.md)
+- **Status:** superseded by [0006](./0006-name-skills-with-an-imperative-verb.md) and [0010](./0010-make-standards-the-source.md)
 - **Date:** 2026-12-05
 
 ## Context and Problem Statement

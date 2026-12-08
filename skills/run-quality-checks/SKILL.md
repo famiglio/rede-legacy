@@ -6,11 +6,32 @@ compatibility: Requires the project's package manager and installed dev dependen
 metadata:
   author: famiglio
   category: workflow
+  standard: quality-checks
 ---
 
 # Run Quality Checks
 
 Run on your computer the same checks that CI runs, so problems are found before the push.
+
+<!-- requirements:start quality-checks -->
+
+## Requirements
+
+Follow these requirements of the Quality checks standard (`standards/quality-checks.md`). Cite their IDs in reviews and commit messages.
+
+- **QC-1** (must) Read what a script does in `package.json` before you run it, and know which scripts change files (`lint:fix`, `format:fix`) and which only report (`lint:check`, `format:check`, `lint:spelling`, `lint:types`, `test`).
+- **QC-2** (must) After editing, run the fixers, then read the diff: they can touch files you did not edit.
+- **QC-3** (must) Before each commit, run the read-only checks and the tests that apply, fix every failure, and run the check again.
+- **QC-4** (must not) Report that a check passed when it did not run. Name the checks that did not run, and why.
+- **QC-5** (must) Configure ESLint, Prettier, and CSpell from the spellbook packages, and put project changes after the shared configuration.
+- **QC-6** (must) Keep `lint:check` running every static check, so one command tells whether the project is clean.
+- **QC-7** (must) Run the quick checks on the staged files in a `pre-commit` hook, and Commitlint in a `commit-msg` hook, with one hook manager: Lefthook, or Husky when the project already has it.
+- **QC-8** (must not) Check the whole repository, or run the full test suite, in a `pre-commit` hook.
+- **QC-9** (must) Run the same read-only checks in CI, each as its own step, so the failing one is clear.
+- **QC-10** (should) Add project words to `.config/cspell/project-words.txt`, instead of disabling CSpell in a file.
+- **QC-11** (must not) Use TypeScript 7 for ESLint until `typescript-eslint` supports it. Install it next to TypeScript 6 when the project needs it.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 
@@ -34,7 +55,7 @@ Run on your computer the same checks that CI runs, so problems are found before 
    pnpm run test
    ```
 
-   Fix each failure, and run that check again. An AI review, such as CodeRabbit, does not replace these checks: run it after they pass and the work is committed (see the `review-with-coderabbit` skill).
+   Fix each failure, and run that check again. An AI review, such as CodeRabbit, does not replace these checks: run it after they pass and the work is committed (see the `review-pull-request` skill).
 
 3. **Report the result truthfully:** the checks you ran, and the ones you did not run, with the reason.
 

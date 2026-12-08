@@ -6,6 +6,7 @@ compatibility: Requires git >= 2.40 and an authenticated GitHub CLI (gh) >= 2.40
 metadata:
   author: famiglio
   category: workflow
+  standard: issue-workflow
 ---
 
 # Plan Work in Issues
@@ -19,6 +20,26 @@ Keep the plan and the progress of every request on GitHub, so any agent or perso
 | Pull request | The whole plan: `Closes #N` for each issue, and the checks |
 
 An issue is closed when its change is committed and pushed. The pull request is merged later, by a person.
+
+<!-- requirements:start issue-workflow -->
+
+## Requirements
+
+Follow these requirements of the Issue workflow standard (`standards/issue-workflow.md`). Cite their IDs in reviews and commit messages.
+
+- **IW-1** (must) Before you edit files, read the Git state, the open issues, and the open pull requests.
+- **IW-2** (must) Finish the open issues of the current plan before you plan a new request. Only a person drops an issue, by closing it or labeling it `blocked`.
+- **IW-3** (must) Split a new request into atomic changes before you edit files, and create one issue for each, or for each group of changes that cannot work apart.
+- **IW-4** (must) Give each issue an imperative title, and a body that says what to change, why, and how to verify it.
+- **IW-5** (must) Work on one branch for the plan, created from an up-to-date `main` and named `<type>/<slug>`. Never commit to `main`.
+- **IW-6** (must) Work on one issue at a time, from the lowest number. Commit, push, then close the issue with a comment that names the commit.
+- **IW-7** (must) After the first push, open one draft pull request for the plan, with a Conventional Commits title and `Closes #N` for each issue.
+- **IW-8** (must not) Create, edit, or close milestones.
+- **IW-9** (must) When every issue is closed and the checks pass, mark the pull request as ready.
+- **IW-10** (must not) Let an agent merge the pull request: a person squash-merges it.
+- **IW-11** (should) Reuse the existing labels, and create a new issue, linked from the pull request, for work found along the way.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 

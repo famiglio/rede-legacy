@@ -1,6 +1,6 @@
 # 0007. Name the Object of a Skill in the Singular
 
-- **Status:** accepted
+- **Status:** superseded by [0010](./0010-make-standards-the-source.md)
 - **Date:** 2026-12-06
 
 ## Context and Problem Statement
