@@ -47,6 +47,4 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Monorepos](./monorepos.md): Lay out a monorepo with pnpm workspaces and Turborepo, so every package has the same shape and the root holds only what all of them share. ([skill](../skills/bootstrap-monorepo/SKILL.md))
 - [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [Python projects](./python-projects.md): Start every Python project with uv, a lock file, a pinned Python version, Ruff, strict mypy, and pytest, so it is checked from the first commit. ([skill](../skills/bootstrap-python-project/SKILL.md))
-- [Playwright](./test-with-playwright.md): Test your application in a real browser, the way a person uses it. ([skill](../skills/test-with-playwright/SKILL.md))
-- [pytest](./test-with-pytest.md): Run fast, isolated tests for your Python code. ([skill](../skills/test-with-pytest/SKILL.md))
-- [Vitest](./test-with-vitest.md): Run fast tests for your TypeScript code. ([skill](../skills/test-with-vitest/SKILL.md))
+- [Testing](./testing.md): Test the behavior that callers depend on, with isolated tests that pass alone and in any order: Vitest for TypeScript, pytest for Python, and Playwright for the browser. ([skill](../skills/add-tests/SKILL.md))

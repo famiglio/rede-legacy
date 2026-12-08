@@ -18,7 +18,6 @@
     "./prompts/collaboration/ship-change.md",
     "./prompts/documentation/document-project.md",
     "./prompts/documentation/record-decision.md",
-    "./prompts/quality/add-tests.md",
     "./prompts/quality/build-accessible-page.md",
     "./prompts/quality/fix-failing-checks.md",
     "./prompts/security/audit-security.md",

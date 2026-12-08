@@ -1,23 +1,15 @@
----
-name: test-with-vitest
-description: Write and run isolated TypeScript unit and integration tests with Vitest and V8 coverage - explicit imports, tests in tests/, restored mocks and env stubs, and temporary files outside the repository. Use when configuring vitest.config.ts, writing or fixing tests, or measuring coverage.
-license: MIT
-compatibility: Requires vitest and @vitest/coverage-v8. Tested with Vitest 5.1.
-metadata:
-  author: famiglio
-  category: testing
----
-
 # Test with Vitest
+
+Read this for TypeScript unit and integration tests.
 
 Show quickly whether a change breaks something, with tests that do not depend on each other.
 
-## Prerequisites
+## Before you start
 
 - The package has a `vitest.config.ts`, or you create one.
 - The tests have their own `tests/tsconfig.json` (see the node-projects standard).
 
-## Procedure
+## Steps
 
 1. **Install and configure:**
 

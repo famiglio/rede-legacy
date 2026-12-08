@@ -80,7 +80,7 @@ Follow these requirements of the Node.js projects standard (`standards/node-proj
 
    TypeScript 7 gives `tsc`; TypeScript 6, under the name `typescript`, is what `typescript-eslint` and VS Code load. Add a `tsconfig.json` that extends a `check/` preset, such as `@famiglio/typescript-config/check/node-library.json`, a `tsconfig.build.json` with a `build/` preset for a project that compiles, and a `tests/tsconfig.json` that lists the `check/` preset, then `@famiglio/typescript-config/test/vitest.json`.
 
-5. **Add tests** with the `test-with-vitest` skill, and write the first test in `tests/`.
+5. **Add tests** with the `add-tests` skill (Vitest), and write the first test in `tests/`.
 
 6. **Name the scripts** as the naming standard says (`action[:target][:modifier]`), and check them with the `run-quality-checks` skill:
 

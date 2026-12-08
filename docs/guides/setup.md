@@ -48,7 +48,7 @@ You get a uv project in the src layout, Ruff for lint and format, a first pytest
 
 Check it: `uv sync`, then the check and test commands that the agent gives you.
 
-Read more: [Python projects](../../standards/python-projects.md), [pytest](../../standards/test-with-pytest.md).
+Read more: [Python projects](../../standards/python-projects.md), [testing](../../standards/testing.md).
 
 ## Adopt the standards
 

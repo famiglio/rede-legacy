@@ -18,7 +18,7 @@ Read more: [quality checks](../../standards/quality-checks.md), [atomic commits]
 
 ## Add tests
 
-Use [`add-tests`](../../prompts/quality/add-tests.md) for code that has no tests.
+Use the [`add-tests`](../../skills/add-tests/SKILL.md) skill for code that has no tests.
 
 ```text
 /rede:add-tests src/dates
@@ -28,7 +28,7 @@ The value is the path or module to test. The agent lists the behaviors that call
 
 Check it: the coverage of the path before and after, and the list of behaviors against what you expect the code to do.
 
-Read more: [Vitest](../../standards/test-with-vitest.md), [pytest](../../standards/test-with-pytest.md), [Playwright](../../standards/test-with-playwright.md).
+Read more: [testing](../../standards/testing.md).
 
 ## Harden error handling
 
@@ -56,4 +56,4 @@ The value is the page or component. The agent fixes the markup first, and uses A
 
 Check it: use the page with the keyboard yourself, and read each problem with the WCAG criterion that it failed.
 
-Read more: [accessible interfaces](../../standards/accessibility.md), [Playwright](../../standards/test-with-playwright.md).
+Read more: [accessible interfaces](../../standards/accessibility.md), [testing](../../standards/testing.md).

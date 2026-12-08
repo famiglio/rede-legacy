@@ -65,8 +65,9 @@ select = ['E', 'W', 'F', 'I', 'B', 'UP', 'SIM', 'PGH', 'RUF']
 [tool.mypy]
 strict = true
 
-[tool.pytest.ini_options]
+[tool.pytest]
 testpaths = ['tests']
+strict = true
 ```
 
 ```python

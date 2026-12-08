@@ -1,23 +1,15 @@
----
-name: test-with-playwright
-description: Write and run reliable Playwright end-to-end tests - user-facing locators, web-first assertions, isolated data, traces on failure, and a config that starts the app. Use when writing e2e tests, changing playwright.config.ts, or fixing a flaky or failing Playwright test.
-license: MIT
-compatibility: Requires @playwright/test and its browsers. Tested with 1.65.
-metadata:
-  author: famiglio
-  category: testing
----
-
 # Test with Playwright
+
+Read this for end-to-end tests of a user flow in the browser.
 
 Test the application in a real browser, the way a person uses it, without tests that fail only sometimes.
 
-## Prerequisites
+## Before you start
 
 - The application starts with one command, such as `pnpm run dev`.
 - The browsers are installed: `pnpm exec playwright install`, or `pnpm exec playwright install --with-deps` in CI.
 
-## Procedure
+## Steps
 
 1. **Keep the tests in their own folder,** such as `e2e/`, with its own `e2e/tsconfig.json` (see the node-projects standard).
 

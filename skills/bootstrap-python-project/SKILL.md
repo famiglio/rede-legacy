@@ -76,8 +76,9 @@ Follow these requirements of the Python projects standard (`standards/python-pro
    [tool.mypy]
    strict = true
    
-   [tool.pytest.ini_options]
+   [tool.pytest]
    testpaths = ['tests']
+   strict = true
    ```
 
 4. **Write the first test** in `tests/`, named `test_*.py`, and run every check:

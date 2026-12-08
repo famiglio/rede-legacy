@@ -1,22 +1,14 @@
----
-name: test-with-pytest
-description: Write and run isolated Python tests with pytest and coverage - tests in tests/, strict configuration in [tool.pytest], fixtures and conftest.py, tmp_path and monkeypatch instead of real files and environment, parametrize, markers, and pytest-cov with a minimum. Use when configuring pytest, writing or fixing Python tests, or measuring coverage.
-license: MIT
-compatibility: Requires pytest 9 and uv. Tested with pytest 9.2 and pytest-cov 7.
-metadata:
-  author: famiglio
-  category: testing
----
-
 # Test with pytest
+
+Read this for Python tests.
 
 [pytest](https://docs.pytest.org/) finds the `test_*` functions in `tests/`, runs them, and shows why an `assert` failed. Each test must pass alone, in any order, without touching real files, the network, or the environment of the computer.
 
-## Prerequisites
+## Before you start
 
 - The project uses uv and the src layout (see the `bootstrap-python-project` skill). Read `[tool.pytest]` or `[tool.pytest.ini_options]` in `pyproject.toml`, and `conftest.py`, if they exist.
 
-## Procedure
+## Steps
 
 1. **Install pytest and pytest-cov** in the dev group:
 

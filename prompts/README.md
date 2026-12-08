@@ -16,7 +16,6 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 ### Quality
 
 - [Fix failing checks](./quality/fix-failing-checks.md): Run every check of the project, fix what fails at its cause, and commit each fix on its own.
-- [Add tests](./quality/add-tests.md): Add isolated tests to code that has none, from the behavior that callers depend on.
 - [Build an accessible page](./quality/build-accessible-page.md): Build or review a web page so it meets WCAG 2.2 AA, and test it with the keyboard and an automated check.
 
 ### Security

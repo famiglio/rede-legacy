@@ -36,7 +36,7 @@ About one person in six lives with a disability, and everyone is sometimes limit
 ## Adopt it
 
 - Agents build and check interfaces with the `build-accessible-interface` skill.
-- Run automated checks, such as axe with Playwright, in the end-to-end tests (see the [testing](./test-with-playwright.md) standard). They find about a third of the problems: test the keyboard and a screen reader by hand too.
+- Run automated checks, such as axe with Playwright, in the end-to-end tests (see the [testing](./testing.md) standard). They find about a third of the problems: test the keyboard and a screen reader by hand too.
 
 ## Examples
 

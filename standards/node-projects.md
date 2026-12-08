@@ -29,7 +29,7 @@ When every project uses the same tools and script names, people and agents move 
 - **NP-5** (must) Keep the strict settings of the presets. Never use `any`; use `unknown` and narrow it.
 - **NP-6** (must) Install TypeScript 7 as `@typescript/native` next to TypeScript 6 as `typescript` while `typescript-eslint` does not support TypeScript 7, and use only options that both accept.
 - **NP-7** (must) Provide the scripts `lint:check`, `lint:fix`, `lint:types`, `test`, and, when the project builds, `build` (see the [naming](./naming.md) standard).
-- **NP-8** (must) Test with Vitest, in `tests/` (see the [testing](./test-with-vitest.md) standard).
+- **NP-8** (must) Test with Vitest, in `tests/` (see the [testing](./testing.md) standard).
 - **NP-9** (should) For a library, declare `exports`, `files`, `license`, and `repository` in `package.json` from the start.
 
 ## Adopt it
