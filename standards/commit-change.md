@@ -87,4 +87,4 @@ The commit lists only the files for this change.
 - [Conventional commits](./writing-commit-messages.md): Write commit messages in one format that people and tools can read.
 - [Skill](../skills/commit-change/SKILL.md): The steps that agents follow.
 - [Rule](../rules/atomic-commits.md): The policy that agents follow.
-- [Development workflow](./plan-work-in-issues.md): Plan work as GitHub issues and pull requests, so anyone can resume it.
+- [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work.

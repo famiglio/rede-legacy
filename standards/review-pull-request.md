@@ -16,7 +16,7 @@ Small pull requests get better reviews. Labeled comments show the author what mu
 
 ## Prerequisites
 
-- Your changes are on a branch created from an up-to-date `main`, as in the [development workflow](./plan-work-in-issues.md).
+- Your changes are on a branch created from an up-to-date `main`, as in the [issue workflow](./issue-workflow.md).
 - The project's checks pass.
 
 ## Dependencies
@@ -89,5 +89,5 @@ The required checks pass, and no blocking comment is open.
 ## Related
 
 - [CodeRabbit](./review-with-coderabbit.md): Get an AI review of your branch before a person reviews it.
-- [Development workflow](./plan-work-in-issues.md): Plan work as GitHub issues and pull requests, so anyone can resume it.
+- [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work.
 - [Git commits](./commit-change.md): Make commits that hold one logical change and are easy to review and revert.

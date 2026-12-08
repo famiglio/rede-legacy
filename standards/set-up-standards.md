@@ -66,7 +66,7 @@ This project applies these standards of [rede](https://github.com/famiglio/rede)
 
 ## Workflow
 
-- [Development workflow](./plan-work-in-issues.md): Plan work as GitHub issues and pull requests, so anyone can resume it.
+- [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work.
 ```
 
 ---

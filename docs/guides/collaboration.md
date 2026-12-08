@@ -14,7 +14,7 @@ The value is the request. The agent reads the open issues and pull requests firs
 
 Check it: each issue is one change that can be reviewed alone, and the pull request closes all of them. If the session stops, run the agent again: it resumes from the open issues.
 
-Read more: [planning work in issues](../../standards/plan-work-in-issues.md).
+Read more: [planning work in issues](../../standards/issue-workflow.md).
 
 ## Ship a change
 
