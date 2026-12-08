@@ -1,25 +1,17 @@
----
-name: configure-uv
-description: Manage a Python project with uv - pyproject.toml, dependency groups, uv.lock with --locked and --frozen, .python-version, git sources pinned to a commit, a release delay with exclude-newer, uvx for one-off tools, and astral-sh/setup-uv in CI. Use when adding uv to a project, adding or updating Python dependencies, or when an install differs between computers and CI.
-license: MIT
-compatibility: Requires uv 0.9 or later. Tested with 0.13.
-metadata:
-  author: famiglio
-  category: tooling
----
-
 # Configure uv
+
+Read this to set up uv, add dependencies, or install in CI.
 
 [uv](https://docs.astral.sh/uv/) installs Python, resolves the dependencies of `pyproject.toml` into `uv.lock`, and runs commands in the project's `.venv`. The same lock file gives the same packages on every computer and in CI.
 
-## Prerequisites
+## Before you start
 
 - uv is installed: `uv --version`. If it is not, ask the person to install it from the [uv documentation](https://docs.astral.sh/uv/getting-started/installation/).
 - Read `pyproject.toml`, `uv.lock`, and `.python-version` if they exist. Never mix uv with `requirements.txt`, Poetry, or pip installs in the same project. In a Node.js repository that needs only a few Python tools, pnpm 12 can install them instead, as an experimental feature: see the dependencies standard.
 
-## Procedure
+## Steps
 
-1. **Create the project** with the `bootstrap-python-project` skill. For a repository that only needs Python tools, such as a Node.js project with a Python linter, write a `pyproject.toml` with no package:
+1. **Create the project** as the main procedure says. For a repository that only needs Python tools, such as a Node.js project with a Python linter, write a `pyproject.toml` with no package:
 
    ```toml
    [project]

@@ -38,7 +38,7 @@ Every dependency runs with the project's permissions, and a compromised release 
 
 ## Adopt it
 
-- Pin pnpm in `packageManager`, and keep its settings and catalog in `pnpm-workspace.yaml`. For Python, follow the [Python projects](./bootstrap-python-project.md) standard.
+- Pin pnpm in `packageManager`, and keep its settings and catalog in `pnpm-workspace.yaml`. For Python, follow the [Python projects](./python-projects.md) standard.
 - Install the Renovate app, and configure it with the `configure-renovate` skill.
 - Add `pnpm audit` or `uv audit` to CI (see the [continuous integration](./continuous-integration.md) standard).
 - Agents review and apply updates with the `update-dependencies` skill.

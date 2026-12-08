@@ -14,7 +14,7 @@ status: adopted
 
 ## Decision
 
-Every Famiglio JavaScript or TypeScript project checks its code with ESLint, formats it with Prettier, checks its spelling with CSpell, type-checks it with TypeScript, and runs its tests, from the shared spellbook configurations: `@famiglio/eslint-plugin`, `@famiglio/prettier-config`, and `@famiglio/cspell-config`. The same scripts run on a computer, in Lefthook hooks on the staged files, and in CI. `lint:fix` changes files; `lint:check` only reports. Python projects use Ruff, as the [Python projects](./bootstrap-python-project.md) standard says.
+Every Famiglio JavaScript or TypeScript project checks its code with ESLint, formats it with Prettier, checks its spelling with CSpell, type-checks it with TypeScript, and runs its tests, from the shared spellbook configurations: `@famiglio/eslint-plugin`, `@famiglio/prettier-config`, and `@famiglio/cspell-config`. The same scripts run on a computer, in Lefthook hooks on the staged files, and in CI. `lint:fix` changes files; `lint:check` only reports. Python projects use Ruff, as the [Python projects](./python-projects.md) standard says.
 
 ## Why
 

@@ -37,7 +37,7 @@ Every dependency runs with your permissions. Install only what you checked, in t
 
 6. **Publish with provenance** (see the `publish-package` skill), and keep a `SECURITY.md` in public repositories.
 
-7. **Apply the same steps to Python dependencies managed with uv** (see the `configure-uv` skill):
+7. **Apply the same steps to Python dependencies managed with uv** (see the `bootstrap-python-project` skill):
 
    | Step                  | uv                                                          |
    | --------------------- | ----------------------------------------------------------- |

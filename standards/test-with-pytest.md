@@ -16,7 +16,7 @@ labels: [testing, python, quality]
 
 ## Prerequisites
 
-- The project uses [uv](./configure-uv.md).
+- The project uses [uv](./python-projects.md).
 
 ## Dependencies
 
@@ -100,4 +100,4 @@ Every test passes, and the coverage reaches the minimum.
 ## Related
 
 - [Vitest](./test-with-vitest.md): Run fast tests for your TypeScript code.
-- [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks.
+- [Python projects](./python-projects.md): Start every Python project with uv, a lock file, a pinned Python version, Ruff, strict mypy, and pytest, so it is checked from the first commit.

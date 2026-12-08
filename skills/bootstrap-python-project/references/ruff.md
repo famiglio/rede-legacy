@@ -1,22 +1,14 @@
----
-name: configure-ruff
-description: Lint and format Python with Ruff - [tool.ruff] in pyproject.toml, a rule selection to start from, per-file ignores, noqa comments with a rule code, the formatter, a pre-commit hook for staged files, CI, and the VS Code extension. Use when adding Ruff to a project, changing its rules, or fixing a Ruff error.
-license: MIT
-compatibility: Requires Ruff 0.9 or later, installed with uv. Tested with 0.17.
-metadata:
-  author: famiglio
-  category: tooling
----
-
 # Configure Ruff
+
+Read this to set up Ruff, or when it reports errors.
 
 [Ruff](https://docs.astral.sh/ruff/) is the linter and the formatter of a Python project. It replaces Flake8, isort, pyupgrade, and Black, and checks a whole project in a fraction of a second.
 
-## Prerequisites
+## Before you start
 
-- The project uses uv (see the `configure-uv` skill). Read `[tool.ruff]` in `pyproject.toml`, or `ruff.toml`, if it exists, and keep one of them.
+- The project uses uv (see [uv](uv.md)). Read `[tool.ruff]` in `pyproject.toml`, or `ruff.toml`, if it exists, and keep one of them.
 
-## Procedure
+## Steps
 
 1. **Install Ruff** in the dev group, pinned, so every computer reports the same errors:
 
