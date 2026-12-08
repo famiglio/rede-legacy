@@ -98,4 +98,4 @@ Each record has its own number.
 
 ## Related
 
-- [Pull requests and reviews](./review-pull-request.md): Open small pull requests, and review them with clear, labeled comments.
+- [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge.

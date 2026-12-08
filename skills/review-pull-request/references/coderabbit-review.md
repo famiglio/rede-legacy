@@ -1,8 +1,16 @@
-# Review the Branch
+# Review the Branch with CodeRabbit
 
 Read this when the work is committed, the project's checks pass, and you are about to mark the pull request as ready.
 
-1. **Check the cost before you start:**
+1. **Check a person installed the CLI and signed in:**
+
+   ```bash
+   coderabbit auth status --agent
+   ```
+
+   It prints `"authenticated":true`. If not, skip the review and say so in the pull request, or ask the user to run `coderabbit auth login`. Never install the CLI, sign in, or handle its tokens yourself. Never review a diff that holds a secret: the CLI sends it to CodeRabbit.
+
+2. **Check the cost before you start:**
 
    ```bash
    coderabbit usage --agent
@@ -10,7 +18,7 @@ Read this when the work is committed, the project's checks pass, and you are abo
 
    If `includedReviews.remaining` is `0`, or `billingPeriod.usageBillingStatus` is not `inactive`, the review can cost money, even without `--use-credits`. Ask the user first.
 
-2. **Run the review of the whole branch,** when the work is committed and the project's checks pass:
+3. **Run the review of the whole branch,** when the work is committed and the project's checks pass:
 
    ```bash
    coderabbit review --agent --base main --gate major
@@ -28,4 +36,4 @@ Read this when the work is committed, the project's checks pass, and you are abo
 
    Other scopes: `--base-commit <sha>` for everything after one commit, `--uncommitted` for local edits, `--dir <path>` for one folder.
 
-3. **Read the result** with [results](results.md).
+4. **Read the result** with [CodeRabbit results](coderabbit-results.md).

@@ -74,4 +74,4 @@ The output lists `deletion`, `non_fast_forward`, `pull_request`, and `required_s
 ## Related
 
 - [GitHub Actions](./create-github-workflow.md): Check every pull request automatically.
-- [Pull requests and reviews](./review-pull-request.md): Open small pull requests, and review them with clear, labeled comments.
+- [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge.
