@@ -1,21 +1,14 @@
----
-name: use-dot-config
-description: Keep the root of a repository short by moving tool configuration into the .config/ folder, only for tools that find it there by themselves (CSpell, Lefthook), with the naming of the dot-config convention. Use when creating or moving a configuration file, tidying the root, or checking whether a tool supports .config/.
-license: MIT
-metadata:
-  author: famiglio
-  category: tooling
----
-
 # Use Dot-Config
+
+Read this to move tool configuration to `.config/`.
 
 Put tool configuration in `.config/`, as the [dot-config convention](https://dot-config.github.io/) proposes, so the root holds only what people look for first.
 
-## Prerequisites
+## Before you start
 
 - Read the root and `.config/`. Change only the files that the task covers.
 
-## Procedure
+## Steps
 
 1. **Check that the tool finds the file in `.config/` by itself.** Tested in the Famiglio stack:
 

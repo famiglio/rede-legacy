@@ -65,7 +65,7 @@ A new Node.js project starts with a pinned runtime, a lock file, and the checks 
    | `test`       | `vitest run`                                          |
    | `build`      | The build, for a library or an app                    |
 
-7. **Add the shared files** with their skills: `.gitignore` with `create-gitignore`, `.gitattributes` with `create-gitattributes`, and the README and license with `audit-repository`. Add dependencies with the `managing-dependencies-with-pnpm` and `secure-dependencies` skills.
+7. **Add the shared files** with the `audit-repository` skill: `.gitignore`, `.gitattributes`, `.editorconfig`, the README, and the license. Add dependencies with the `managing-dependencies-with-pnpm` and `secure-dependencies` skills.
 
 8. **Set up releases** for a published package with the `prepare-release` skill: Changesets, or commitizen with `version_provider = 'npm'`.
 

@@ -79,4 +79,4 @@ Open the file: it fits on one page, its links work, and its commands run.
 ## Related
 
 - [Agent rules](./create-agent-rule.md): Write rules that agents follow in every matching session.
-- [Repository hygiene](./audit-repository.md): Keep a repository easy to clone, set up, and understand.
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it.

@@ -6,11 +6,34 @@ compatibility: Requires Git and the GitHub CLI (gh), with Node.js and pnpm for a
 metadata:
   author: famiglio
   category: workflow
+  standard: repository-baseline
 ---
 
 # Bootstrap Repository
 
 Turn a new repository into one that matches a Famiglio starter, with each step done by the skill that owns it.
+
+<!-- requirements:start repository-baseline -->
+
+## Requirements
+
+Follow these requirements of the Repository baseline standard (`standards/repository-baseline.md`). Cite their IDs in reviews and commit messages.
+
+- **RB-1** (must) Keep `README.md` at the root, with the purpose, the prerequisites, the setup from a fresh clone, and the checks. Take its commands from the manifests and workflows.
+- **RB-2** (must) Keep `LICENSE`, or a notice for a private repository, at the root.
+- **RB-3** (should) Give public or shared repositories `CONTRIBUTING.md`, `SECURITY.md`, and, when teams own parts of the code, `.github/CODEOWNERS`.
+- **RB-4** (must) Pin the runtime and the package manager, such as `.nvmrc`, `engines`, and `packageManager` for Node.js, or `.python-version` for Python.
+- **RB-5** (must) Ignore dependencies, build output, caches, logs, and local secrets in `.gitignore`, and keep an `.env.example` tracked.
+- **RB-6** (must not) Ignore lockfiles, such as `pnpm-lock.yaml` or `uv.lock`.
+- **RB-7** (must not) Track generated files, such as `node_modules/`, `dist/`, `coverage/`, `*.tsbuildinfo`, `*.log`, or `.DS_Store`.
+- **RB-8** (must) Commit a `.gitattributes` that stores text files with LF line endings and marks binary files as `binary`.
+- **RB-9** (must) Commit an `.editorconfig` with `root = true`, from `@famiglio/editorconfig` when the project uses spellbook.
+- **RB-10** (should) Put tool configuration in `.config/<tool>.<ext>` when the tool reads it from there by itself, and leave at the root what a tool requires there. Never move a file with a `--config` flag.
+- **RB-11** (should) Share editor settings and recommended extensions in `.vscode/` when the team uses VS Code.
+- **RB-12** (must) Start a new repository from the files of a Famiglio starter, one reviewed step per issue, and say in its issue why a step was skipped.
+- **RB-13** (must not) Create, move, or delete files outside the task. Report missing baseline files instead.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 
@@ -43,19 +66,18 @@ Turn a new repository into one that matches a Famiglio starter, with each step d
 
 4. **Run each step with its skills,** in this order. After each step, run the checks that exist so far, commit, push, and close its issue.
 
-   | Step                 | Skills                                                                                                                                     |
-   | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-   | Configuration folder | `use-dot-config`                                                                                                                           |
-   | Baseline files       | `audit-repository`, `create-gitignore`, `create-gitattributes`                                                                             |
-   | Editor               | `configure-editorconfig`, and `configure-vscode` for VS Code                                                                               |
-   | Project              | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo-with-pnpm` and `configure-turborepo` for a monorepo       |
-   | Code quality         | `configure-prettier`, `configure-eslint`, `configure-typescript`, `configure-cspell`, or `configure-ruff` for Python; `run-quality-checks` |
-   | Commits              | Commitlint and czg from spellbook, `configure-lefthook`                                                                                    |
-   | Tests                | `test-with-vitest`, `test-with-playwright` for an app, or `test-with-pytest`                                                               |
-   | Dependencies         | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                           |
-   | Releases             | `prepare-release`, with `publish-package` for a published package                                                                          |
-   | Agents and docs      | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter         |
-   | GitHub               | `create-github-workflow`, `secure-github-actions`, `configure-coderabbit`                                                                  |
+   | Step            | Skills                                                                                                                                     |
+   | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+   | Baseline files  | `audit-repository`, which also sets up `.config/`, `.gitignore`, and `.gitattributes`                                                      |
+   | Editor          | EditorConfig, and VS Code for VS Code teams, from spellbook                                                                                |
+   | Project         | `bootstrap-node-project` or `bootstrap-python-project`, with `bootstrap-monorepo-with-pnpm` and `configure-turborepo` for a monorepo       |
+   | Code quality    | `configure-prettier`, `configure-eslint`, `configure-typescript`, `configure-cspell`, or `configure-ruff` for Python; `run-quality-checks` |
+   | Commits         | Commitlint and czg from spellbook, `configure-lefthook`                                                                                    |
+   | Tests           | `test-with-vitest`, `test-with-playwright` for an app, or `test-with-pytest`                                                               |
+   | Dependencies    | `managing-dependencies-with-pnpm` or `configure-uv`, `secure-dependencies`, `configure-renovate`                                           |
+   | Releases        | `prepare-release`, with `publish-package` for a published package                                                                          |
+   | Agents and docs | `create-agents-md`, `set-up-standards`, `set-up-github-copilot`, `write-docs`, and `write-adr` to record the choice of the starter         |
+   | GitHub          | `create-github-workflow`, `secure-github-actions`, `configure-coderabbit`                                                                  |
 
    Skip a step that does not apply, such as releases for an app that is not published, and say why in its issue.
 

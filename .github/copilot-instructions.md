@@ -6,7 +6,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 
 - [`file-names`](../rules/file-names.md): Name new files and folders in lowercase kebab-case with lowercase extensions, keep the standard uppercase names, and rename case-only changes in two steps.
 - [`quality-checks`](../rules/quality-checks.md): Run the project's fixers after editing, and pass its read-only checks before committing or marking a pull request ready.
-- [`repository-baseline`](../rules/repository-baseline.md): Keep the repository easy to clone, set up, and understand - baseline files, pinned runtimes, a tidy root, and no committed build output.
 - [`secrets`](../rules/secrets.md): Keep secrets out of Git, logs, and browser bundles, keep .env.example up to date, and rotate any secret that leaked.
 
 ## Apply when relevant

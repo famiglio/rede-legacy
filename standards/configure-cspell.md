@@ -130,5 +130,4 @@ It finds no unknown words.
 
 ## Related
 
-- [The .config folder](./use-dot-config.md): Put tool configuration in one folder, so the root of the repository stays short.
-- [EditorConfig](./configure-editorconfig.md): Give everyone the same indentation and line endings in any editor.
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it.

@@ -137,4 +137,4 @@ It reports no errors.
 ## Related
 
 - [CSpell](./configure-cspell.md): Find spelling mistakes in code and documentation.
-- [EditorConfig](./configure-editorconfig.md): Give everyone the same indentation and line endings in any editor.
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it.

@@ -110,7 +110,7 @@ pnpm exec lefthook run pre-commit
 
 ## Related
 
-- [The .config folder](./use-dot-config.md): Put tool configuration in one folder, so the root of the repository stays short.
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it.
 - [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code.
 - [Prettier](./configure-prettier.md): Format your files automatically.

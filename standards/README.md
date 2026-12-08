@@ -4,14 +4,13 @@ These standards explain the conventions in Rede to people. The links after each 
 
 ## Workflow
 
-- [New repositories](./bootstrap-repository.md): Start a new repository with everything a Famiglio starter has, one reviewed step at a time. ([skill](../skills/bootstrap-repository/SKILL.md))
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it. (skills: [audit-repository](../skills/audit-repository/SKILL.md), [bootstrap-repository](../skills/bootstrap-repository/SKILL.md))
 - [Issue workflow](./issue-workflow.md): Plan every request as GitHub issues, and deliver them on one branch and one pull request, so anyone can resume the work. ([skill](../skills/plan-work-in-issues/SKILL.md))
 - [Git commits](./git-commits.md): Make commits that hold one logical change, pass the hooks, and are easy to review and revert. ([skill](../skills/commit-change/SKILL.md))
 - [Commit messages](./commit-messages.md): Write commit messages in the Conventional Commits format, so people can scan the history and tools can build changelogs from it.
 - [Pull requests](./pull-requests.md): Open small, self-reviewed pull requests, and review them with labeled comments that say what blocks the merge. (skills: [review-pull-request](../skills/review-pull-request/SKILL.md), [configure-coderabbit](../skills/configure-coderabbit/SKILL.md))
 - [Quality checks](./run-quality-checks.md): Run the same checks on your machine that CI runs. ([skill](../skills/run-quality-checks/SKILL.md), [rule](../rules/quality-checks.md))
 - [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
-- [Repository hygiene](./audit-repository.md): Keep a repository easy to clone, set up, and understand. ([skill](../skills/audit-repository/SKILL.md), [rule](../rules/repository-baseline.md))
 - [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
 - [Dependency updates](./update-dependencies.md): Update dependencies in small, regular steps. ([skill](../skills/update-dependencies/SKILL.md))
@@ -51,15 +50,10 @@ These standards explain the conventions in Rede to people. The links after each 
 
 - [CSpell](./configure-cspell.md): Find spelling mistakes in code and documentation. ([skill](../skills/configure-cspell/SKILL.md))
 - [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
-- [The .config folder](./use-dot-config.md): Put tool configuration in one folder, so the root of the repository stays short. ([skill](../skills/use-dot-config/SKILL.md))
 - [dotenvx](./encrypt-env-file.md): Encrypt `.env` files, so you can commit them and share them with your team. ([skill](../skills/encrypt-env-file/SKILL.md))
-- [EditorConfig](./configure-editorconfig.md): Give everyone the same indentation and line endings in any editor. ([skill](../skills/configure-editorconfig/SKILL.md))
 - [ESLint](./configure-eslint.md): Find likely bugs and inconsistent code. ([skill](../skills/configure-eslint/SKILL.md))
-- [Git settings](./configure-git.md): Set up Git once on each computer, so it works the same way everywhere. ([skill](../skills/configure-git/SKILL.md))
-- [Git attributes](./create-gitattributes.md): Store every text file with the same line endings, whatever system people use. ([skill](../skills/create-gitattributes/SKILL.md))
 - [GitHub Actions](./create-github-workflow.md): Check every pull request automatically. ([skill](../skills/create-github-workflow/SKILL.md))
 - [Workflow names](./naming-github-workflows.md): Name a GitHub Actions workflow after what it does. ([skill](../skills/naming-github-workflows/SKILL.md), [rule](../rules/workflow-names.md))
-- [Ignored files](./create-gitignore.md): Keep dependencies, build output, secrets, and logs out of the repository. ([skill](../skills/create-gitignore/SKILL.md))
 - [Monorepo structure](./bootstrap-monorepo-with-pnpm.md): Give every package of a monorepo the same shape, and keep the root for shared tools. ([skill](../skills/bootstrap-monorepo-with-pnpm/SKILL.md))
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks. ([skill](../skills/bootstrap-python-project/SKILL.md))
@@ -75,4 +69,3 @@ These standards explain the conventions in Rede to people. The links after each 
 - [pytest](./test-with-pytest.md): Run fast, isolated tests for your Python code. ([skill](../skills/test-with-pytest/SKILL.md))
 - [uv](./configure-uv.md): Install the same Python and the same packages on every computer and in CI. ([skill](../skills/configure-uv/SKILL.md))
 - [Vitest](./test-with-vitest.md): Run fast tests for your TypeScript code. ([skill](../skills/test-with-vitest/SKILL.md))
-- [VS Code](./configure-vscode.md): Share the same editor settings with everyone on the project. ([skill](../skills/configure-vscode/SKILL.md))

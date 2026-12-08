@@ -33,7 +33,7 @@ A commit with one change is quick to understand and can be reverted without losi
 ## Adopt it
 
 - Install the hooks of the project, such as Lefthook, so every commit runs them.
-- Ignore secrets and build output in `.gitignore` (see the [repository baseline](./audit-repository.md) standard).
+- Ignore secrets and build output in `.gitignore` (see the [repository baseline](./repository-baseline.md) standard).
 - Agents follow the `commit-change` skill.
 
 ## Examples

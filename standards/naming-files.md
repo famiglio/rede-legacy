@@ -79,4 +79,4 @@ The list contains only names that tools or conventions need.
 ## Related
 
 - [Script names](./naming-scripts.md): Name scripts in one pattern, so people can guess them.
-- [Git settings](./configure-git.md): Set up Git to avoid common problems between computers.
+- [Repository baseline](./repository-baseline.md): Give every repository the same baseline files, pinned runtimes, and a tidy root, so anyone can clone, set up, and understand it.

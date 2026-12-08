@@ -1,22 +1,14 @@
----
-name: create-gitignore
-description: Write or fix a .gitignore file that keeps dependencies, build output, secrets, and logs out of Git. Use when setting up a repository, when git status lists files that should not be committed, or when an ignored file is still tracked.
-license: MIT
-compatibility: Requires git >= 2.40.
-metadata:
-  author: famiglio
-  category: tooling
----
-
 # Create .gitignore
+
+Read this to create or fix `.gitignore`.
 
 Keep files that the project generates, or that hold local secrets, out of the repository.
 
-## Prerequisites
+## Before you start
 
 - Know the languages and tools of the project. Read its manifests, such as `package.json`, `pyproject.toml`, or `Cargo.toml`.
 
-## Procedure
+## Steps
 
 1. **Read the existing `.gitignore`.** Keep its rules, and add only what is missing.
 2. **Start from the template for the stack**, from <https://github.com/github/gitignore>, when the repository has no `.gitignore`.
