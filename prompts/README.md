@@ -17,7 +17,6 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 
 - [Fix failing checks](./quality/fix-failing-checks.md): Run every check of the project, fix what fails at its cause, and commit each fix on its own.
 - [Add tests](./quality/add-tests.md): Add isolated tests to code that has none, from the behavior that callers depend on.
-- [Harden error handling](./quality/harden-error-handling.md): Find lost, swallowed, or leaked errors in a module, and fix them so each error keeps its cause and is logged once.
 - [Build an accessible page](./quality/build-accessible-page.md): Build or review a web page so it meets WCAG 2.2 AA, and test it with the keyboard and an automated check.
 
 ### Security

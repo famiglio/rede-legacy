@@ -92,4 +92,4 @@ Breaks the standard: `export const timeout = getTimeout()` in a published packag
 ## Related
 
 - [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects.
-- [Error handling](./handle-typescript-error.md): Handle errors without losing their original cause.
+- [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format.

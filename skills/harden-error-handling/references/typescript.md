@@ -1,18 +1,10 @@
----
-name: handle-typescript-error
-description: Handle errors in TypeScript without losing their cause - Error objects, unknown catch values, { cause }, no empty catch blocks, result unions for expected outcomes, and clean CLI exits. Use when writing or reviewing try/catch, throw, or error types in TypeScript.
-license: MIT
-compatibility: Requires TypeScript with ES2022 lib or later, for Error cause.
-metadata:
-  author: famiglio
-  category: code
----
-
 # Handle TypeScript Error
+
+Read this to fix how TypeScript code throws, catches, and wraps errors.
 
 Handle errors so the message says what failed, and the cause says why.
 
-## Procedure
+## Steps
 
 1. **Throw `Error` objects**, or subclasses, never strings or plain objects. Only `Error` has a stack.
 

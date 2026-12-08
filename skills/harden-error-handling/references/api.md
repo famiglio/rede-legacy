@@ -1,17 +1,10 @@
----
-name: handle-api-error
-description: Return HTTP API errors in one format, RFC 9457 Problem Details (application/problem+json), with accurate status codes, a trace ID, and no internal details, and test them. Use when writing or reviewing an HTTP API's error responses, error handlers, or their tests.
-license: MIT
-metadata:
-  author: famiglio
-  category: code
----
-
 # Handle API Error
+
+Read this to fix the error responses of an HTTP API.
 
 Clients handle every error with the same code when every error has the same shape: [Problem Details](https://www.rfc-editor.org/rfc/rfc9457).
 
-## Procedure
+## Steps
 
 1. **Add one error handler** for the whole API, plus one for unknown routes, so the framework never returns its own error page.
 

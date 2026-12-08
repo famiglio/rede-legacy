@@ -29,8 +29,7 @@ These standards explain the conventions in Rede to people. The links after each 
 ## Code
 
 - [Accessibility](./build-accessible-interface.md): Build interfaces that work with a keyboard, a screen reader, or high zoom. ([skill](../skills/build-accessible-interface/SKILL.md), [rule](../rules/accessibility.md))
-- [API errors](./handle-api-error.md): Return every API error in the same format. ([skill](../skills/handle-api-error/SKILL.md), [rule](../rules/api-errors.md))
-- [Errors in TypeScript](./handle-typescript-error.md): Handle errors without losing their original cause. ([skill](../skills/handle-typescript-error/SKILL.md), [rule](../rules/typescript-errors.md))
+- [Error handling](./error-handling.md): Keep the cause of every error, handle only the errors you expect, and return HTTP API errors in one safe format. ([skill](../skills/harden-error-handling/SKILL.md))
 - [Application configuration](./configure-twelve-factor-app.md): Keep settings that change between environments outside the code. ([skill](../skills/configure-twelve-factor-app/SKILL.md), [rule](../rules/runtime-configuration.md))
 - [Logging](./write-structured-logs.md): Write logs as JSON, so you can search and filter them. ([skill](../skills/write-structured-logs/SKILL.md), [rule](../rules/logging.md))
 - [TypeScript](./typescript.md): Write TypeScript as strict ES modules with explicit public types and a documented header and API, so it compiles everywhere and publishes to npm and JSR. ([skill](../skills/document-source-files/SKILL.md))

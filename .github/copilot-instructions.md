@@ -8,7 +8,6 @@ Follow [`AGENTS.md`](../AGENTS.md) for the start of each session, the commands, 
 
 ## Apply when relevant
 
-- [`api-errors`](../rules/api-errors.md): Return every HTTP API error as RFC 9457 Problem Details with an accurate status code, and never expose internal details.
 - [`architecture-decisions`](../rules/architecture-decisions.md): Record hard-to-reverse architecture decisions as numbered MADR files in docs/adr/, and never rewrite an accepted one.
 - [`input-validation`](../rules/input-validation.md): Validate untrusted data where it enters the system with strict schemas, limit its size, and block path traversal, injection, and forged webhooks.
 - [`logging`](../rules/logging.md): Write service logs as one-line JSON with a time, a level, a static message, the service, and a trace ID, and redact secrets and personal data.

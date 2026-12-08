@@ -75,6 +75,7 @@ const verbs = new Set([
   'document',
   'encrypt',
   'handle',
+  'harden',
   'manage',
   'name',
   'plan',

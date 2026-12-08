@@ -32,7 +32,7 @@ Read more: [Vitest](../../standards/test-with-vitest.md), [pytest](../../standar
 
 ## Harden error handling
 
-Use [`harden-error-handling`](../../prompts/quality/harden-error-handling.md) when errors are lost, swallowed, logged twice, or leak internal details.
+Use the [`harden-error-handling`](../../skills/harden-error-handling/SKILL.md) skill when errors are lost, swallowed, logged twice, or leak internal details.
 
 ```text
 /rede:harden-error-handling src/api
@@ -42,7 +42,7 @@ The value is the path or module to review. The agent shows you the findings, ran
 
 Check it: each fix has a test that fails without it, and each error keeps its cause and is logged once.
 
-Read more: [TypeScript errors](../../standards/handle-typescript-error.md), [API errors](../../standards/handle-api-error.md), [structured logs](../../standards/write-structured-logs.md), [input validation](../../standards/validate-input.md).
+Read more: [error handling](../../standards/error-handling.md), [structured logs](../../standards/write-structured-logs.md), [input validation](../../standards/validate-input.md).
 
 ## Build an accessible page
 
