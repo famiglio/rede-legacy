@@ -36,7 +36,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [TypeScript modules](./writing-typescript-modules.md): Write imports and types that work with modern Node.js. ([skill](../skills/writing-typescript-modules/SKILL.md), [rule](../rules/typescript-modules.md))
 - [Code comments with JSDoc](./write-jsdoc.md): Document the code you export, so people can read it in their editor. ([skill](../skills/write-jsdoc/SKILL.md), [rule](../rules/jsdoc.md))
 - [File headers](./writing-file-headers.md): Start each source file with a short comment that says why it exists. ([skill](../skills/writing-file-headers/SKILL.md))
-- [Naming](./naming.md): Name files, folders, scripts, and workflows in one predictable way, so they work on every system and anyone can guess them. (skills: )
+- [Naming](./naming.md): Name files, folders, scripts, and workflows in one predictable way, so they work on every system and anyone can guess them.
 
 ## Security
 
