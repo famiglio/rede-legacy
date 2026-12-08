@@ -11,20 +11,5 @@
   "license": "MIT",
   "keywords": ["skills", "rules"],
   "displayName": "Famiglio's Rede",
-  "icon": "./assets/icon.png",
-  "commands": [
-    "./prompts/collaboration/plan-request.md",
-    "./prompts/collaboration/review-open-pull-request.md",
-    "./prompts/collaboration/ship-change.md",
-    "./prompts/documentation/document-project.md",
-    "./prompts/documentation/record-decision.md",
-    "./prompts/quality/build-accessible-page.md",
-    "./prompts/quality/fix-failing-checks.md",
-    "./prompts/security/audit-security.md",
-    "./prompts/security/review-dependency-updates.md",
-    "./prompts/setup/adopt-standards.md",
-    "./prompts/setup/start-monorepo.md",
-    "./prompts/setup/start-node-project.md",
-    "./prompts/setup/start-python-project.md"
-  ]
+  "icon": "./assets/icon.png"
 }
