@@ -1,17 +1,10 @@
----
-name: writing-file-headers
-description: Write the header comment of a source file - its role in the system, side effects and environment variables, an example for the main export - as a JSDoc @file block in JavaScript and TypeScript, @packageDocumentation for a TypeDoc entry point, or a module docstring in Python (PEP 257), with no authors, dates, or change logs. Use when creating a source file, or writing or reviewing the comment at the top of one.
-license: MIT
-metadata:
-  author: famiglio
-  category: code
----
+# Write File Headers
 
-# Writing File Headers
+Read this for the header of a file in any language.
 
 Give each source file a short header that says why the file exists and what happens when it is imported, so a reader understands it before reading the code.
 
-## Procedure
+## Steps
 
 1. **Say what the file is for in the system,** in one sentence. Never restate the file name: `User helpers` in `user-helpers.ts` says nothing. Never list every function: the exports and their comments do that.
 
@@ -22,11 +15,11 @@ Give each source file a short header that says why the file exists and what happ
 
 3. **Leave out metadata.** Never write `@author`, `@date`, `@version`, or a change log: Git records them, and comments go stale.
 
-4. **Keep small files short.** A small, self-explanatory file gets one sentence. Do not skip it: the `rules/jsdoc.md` rule requires a header in every hand-written TypeScript file, and Ruff's `D100` a docstring in every Python module.
+4. **Keep small files short.** A small, self-explanatory file gets one sentence. Do not skip it: the typescript standard requires a header in every hand-written TypeScript file, and Ruff's `D100` a docstring in every Python module.
 
 5. **Use the form of the language:**
 
-   - **JavaScript and TypeScript:** a `/** @file … */` block at the top, before the imports. Never repeat the types (see the `write-jsdoc` skill).
+   - **JavaScript and TypeScript:** a `/** @file … */` block at the top, before the imports. Never repeat the types.
 
      ```ts
      /**

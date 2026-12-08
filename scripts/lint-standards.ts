@@ -72,6 +72,7 @@ const verbs = new Set([
   'commit',
   'configure',
   'create',
+  'document',
   'encrypt',
   'handle',
   'manage',

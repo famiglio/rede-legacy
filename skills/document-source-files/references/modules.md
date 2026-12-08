@@ -1,17 +1,10 @@
----
-name: writing-typescript-modules
-description: Write TypeScript ES modules that work with modern Node.js and strict compiler options - .js extensions on relative imports, the node protocol for built-ins, import type, explicit types on exports, no enum or CommonJS. Use when writing or reviewing imports, exports, or types in TypeScript files.
-license: MIT
-metadata:
-  author: famiglio
-  category: code
----
+# Write TypeScript Modules
 
-# Writing TypeScript Modules
+Read this when the type check fails, or when you fix the imports and types of a file you document.
 
 Write imports and types that compile with the project's strict settings and run in Node.js without a bundler. For the `tsconfig` files themselves, use the spellbook TypeScript skill.
 
-## Procedure
+## Steps
 
 1. **Read the project's `tsconfig`** first: `module`, `moduleResolution`, `verbatimModuleSyntax`, `isolatedDeclarations`, `erasableSyntaxOnly`, and `exactOptionalPropertyTypes` decide what is allowed.
 

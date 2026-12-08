@@ -36,4 +36,3 @@ In Claude Code, run a prompt as a command with its values, such as `/rede:start-
 
 - [Document a project](./documentation/document-project.md): Write or update the docs of a project: an index, the architecture, installation, releasing, and the decisions.
 - [Record a decision](./documentation/record-decision.md): Write an Architecture Decision Record for a choice that is hard to reverse, with the options and the reasons.
-- [Document source files](./documentation/document-source-files.md): Add file headers and JSDoc to the source files and public exports of a TypeScript package.

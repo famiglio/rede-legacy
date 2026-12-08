@@ -17,7 +17,6 @@
     "./prompts/collaboration/review-open-pull-request.md",
     "./prompts/collaboration/ship-change.md",
     "./prompts/documentation/document-project.md",
-    "./prompts/documentation/document-source-files.md",
     "./prompts/documentation/record-decision.md",
     "./prompts/quality/add-tests.md",
     "./prompts/quality/build-accessible-page.md",

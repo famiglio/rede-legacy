@@ -32,7 +32,7 @@ Read more: [decision records](../../standards/write-adr.md).
 
 ## Document source files
 
-Use [`document-source-files`](../../prompts/documentation/document-source-files.md) for a TypeScript package whose files and exports have no comments.
+Use the [`document-source-files`](../../skills/document-source-files/SKILL.md) skill for a TypeScript package whose files and exports have no comments.
 
 ```text
 /rede:document-source-files src
@@ -42,4 +42,4 @@ The value is the path. The agent adds a header to each file, with its role, its 
 
 Check it: the checks pass, and read the list of exports that need a better name.
 
-Read more: [file headers](../../standards/writing-file-headers.md), [JSDoc](../../standards/write-jsdoc.md).
+Read more: [TypeScript](../../standards/typescript.md).
