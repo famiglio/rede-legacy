@@ -6,11 +6,30 @@ compatibility: Requires Docker 24 or later with BuildKit. Optional - hadolint an
 metadata:
   author: famiglio
   category: tooling
+  standard: containers
 ---
 
 # Create Dockerfile
 
 Build images that hold only what the application needs at run time, and that do not run as root.
+
+<!-- requirements:start containers -->
+
+## Requirements
+
+Follow these requirements of the Containers standard (`standards/containers.md`). Cite their IDs in reviews and commit messages.
+
+- **CT-1** (must) Build in one stage, and copy only the runtime files to a final stage, so build tools, development dependencies, and the source never ship.
+- **CT-2** (must) Pin the base image to a version, such as `node:24-slim`, or to a digest. Never use `latest`.
+- **CT-3** (should) Copy the manifests and the lock file, install, then copy the source, so the installed dependencies stay cached.
+- **CT-4** (must) Install with the lock file frozen.
+- **CT-5** (must) Run the process as a normal user, such as `USER node` or a numeric UID, and give it the files it writes with `COPY --chown`.
+- **CT-6** (must not) Put secrets in `ENV`, `ARG`, or a copied `.env` file. Pass them when the container starts, or use `RUN --mount=type=secret` at build time.
+- **CT-7** (must) Start the process with the exec form, `CMD ["node", "dist/index.js"]`, so it receives `SIGTERM` and stops cleanly.
+- **CT-8** (must) Keep a strict `.dockerignore` with at least `.git`, `node_modules`, build output, tests, `.env`, `.env.*`, and logs.
+- **CT-9** (should) Check the `Dockerfile` with Hadolint, and the image with Trivy, for high and critical vulnerabilities.
+
+<!-- requirements:end -->
 
 ## Prerequisites
 

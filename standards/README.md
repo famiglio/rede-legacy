@@ -43,7 +43,7 @@ These standards explain the conventions in Rede to people. The links after each 
 
 ## Tools
 
-- [Docker](./create-dockerfile.md): Build container images that are small, repeatable, and do not run as root. ([skill](../skills/create-dockerfile/SKILL.md))
+- [Containers](./containers.md): Build small container images that hold only what runs, pin their base, run as a normal user, and never hold a secret. ([skill](../skills/create-dockerfile/SKILL.md))
 - [Monorepos](./monorepos.md): Lay out a monorepo with pnpm workspaces and Turborepo, so every package has the same shape and the root holds only what all of them share. ([skill](../skills/bootstrap-monorepo/SKILL.md))
 - [Node.js projects](./node-projects.md): Start every Node.js project with pnpm, strict TypeScript, the spellbook configurations, and the same scripts, so anyone can move between projects. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [Python projects](./python-projects.md): Start every Python project with uv, a lock file, a pinned Python version, Ruff, strict mypy, and pytest, so it is checked from the first commit. ([skill](../skills/bootstrap-python-project/SKILL.md))
