@@ -92,5 +92,5 @@ The second run takes all the results from the cache.
 
 ## Related
 
-- [pnpm](./managing-dependencies-with-pnpm.md): Install JavaScript packages, and manage projects that contain several packages.
+- [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps.
 - [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing.

@@ -1,18 +1,10 @@
----
-name: secure-dependencies
-description: Protect a pnpm or uv project from malicious or vulnerable dependencies - frozen lock files, allowBuilds, release delays, audits, checked publishers, pinned git sources, fewer dependencies, no committed binaries, and provenance for releases. Use when adding or reviewing dependencies, changing pnpm-workspace.yaml, .npmrc, or pyproject.toml, or setting up CI for a package.
-license: MIT
-compatibility: Requires pnpm 10 or later, or uv 0.9 or later for Python.
-metadata:
-  author: famiglio
-  category: security
----
-
 # Secure Dependencies
+
+Read this to check a new dependency, or the supply chain of a project.
 
 Every dependency runs with your permissions. Install only what you checked, in the version you checked.
 
-## Procedure
+## Steps
 
 1. **Install from the lock file** in CI:
 
@@ -54,7 +46,7 @@ Every dependency runs with your permissions. Install only what you checked, in t
    | Audit                 | `uv audit --locked`, still experimental, or `uvx pip-audit` |
    | Review the tree       | `uv tree` shows what each package brings                    |
    - **Check who publishes a package** before you add it. A PyPI or npm package with the right name can come from another author than the project. Install from the official repository, pinned to a commit, when the official package is not on the registry.
-   - **With pnpm instead of uv** (see the `managing-python-dependencies-with-pnpm` skill), pin every Python package exactly: pnpm applies no release delay to them. Approve builds with `pkg:pypi/` keys in `allowBuilds`.
+   - **With pnpm instead of uv**, pin every Python package exactly: pnpm applies no release delay to them. Approve builds with `pkg:pypi/` keys in `allowBuilds`.
    - **Prefer wheels.** A package without a wheel runs its build code on install. `uv sync --locked --no-build` lists the packages that would build from source.
 
 ## Verification

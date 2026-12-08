@@ -13,7 +13,7 @@ These standards explain the conventions in Rede to people. The links after each 
 - [Branch protection](./branch-protection.md): Protect the default branch with a ruleset, so every change reaches it through a pull request with passing checks. ([skill](../skills/configure-branch-ruleset/SKILL.md))
 - [Architecture decision records](./write-adr.md): Record why you made an important technical choice. ([skill](../skills/write-adr/SKILL.md), [rule](../rules/architecture-decisions.md))
 - [Releases](./releases.md): Choose SemVer versions that show the risk of an update, write changelogs for users, and publish from CI with provenance. (skills: [prepare-release](../skills/prepare-release/SKILL.md), [publish-package](../skills/publish-package/SKILL.md))
-- [Dependency updates](./update-dependencies.md): Update dependencies in small, regular steps. ([skill](../skills/update-dependencies/SKILL.md))
+- [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps. (skills: [update-dependencies](../skills/update-dependencies/SKILL.md), [configure-renovate](../skills/configure-renovate/SKILL.md))
 
 ## Agents and documentation
 
@@ -42,7 +42,6 @@ These standards explain the conventions in Rede to people. The links after each 
 
 - [Input validation](./validate-input.md): Check data when it enters your system, so the rest of the code can trust it. ([skill](../skills/validate-input/SKILL.md), [rule](../rules/input-validation.md))
 - [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser. ([skill](../skills/manage-secrets/SKILL.md), [rule](../rules/secrets.md))
-- [Supply chain security](./secure-dependencies.md): Reduce the risk that comes from the packages you install. ([skill](../skills/secure-dependencies/SKILL.md), [rule](../rules/supply-chain.md))
 - [Continuous integration](./continuous-integration.md): Check every pull request with fast, repeatable GitHub Actions workflows that hold no more power than they need. (skills: [create-github-workflow](../skills/create-github-workflow/SKILL.md), [audit-github-actions](../skills/audit-github-actions/SKILL.md))
 
 ## Tools
@@ -53,9 +52,6 @@ These standards explain the conventions in Rede to people. The links after each 
 - [New Node.js projects](./bootstrap-node-project.md): Start every Node.js project with the same tools and checks. ([skill](../skills/bootstrap-node-project/SKILL.md))
 - [New Python projects](./bootstrap-python-project.md): Start every Python project with the same tools and checks. ([skill](../skills/bootstrap-python-project/SKILL.md))
 - [Playwright](./test-with-playwright.md): Test your application in a real browser, the way a person uses it. ([skill](../skills/test-with-playwright/SKILL.md))
-- [pnpm](./managing-dependencies-with-pnpm.md): Install JavaScript packages, and manage projects that contain several packages. ([skill](../skills/managing-dependencies-with-pnpm/SKILL.md))
-- [Python with pnpm](./managing-python-dependencies-with-pnpm.md): Install the Python tools of a Node.js repository with the same pnpm install. ([skill](../skills/managing-python-dependencies-with-pnpm/SKILL.md))
-- [Renovate](./configure-renovate.md): Get a pull request when one of your dependencies has an update. ([skill](../skills/configure-renovate/SKILL.md))
 - [Ruff](./configure-ruff.md): Find likely bugs in Python code, and format it the same way everywhere. ([skill](../skills/configure-ruff/SKILL.md))
 - [Turborepo](./configure-turborepo.md): Run scripts across a monorepo in the right order, and skip work that is already done. ([skill](../skills/configure-turborepo/SKILL.md))
 - [TypeScript](./configure-typescript.md): Use strict settings, and separate checking, building, and testing. ([skill](../skills/configure-typescript/SKILL.md))

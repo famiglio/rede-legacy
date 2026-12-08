@@ -45,7 +45,7 @@ A workflow can read the code and the secrets of the repository, so a mistake in 
 ## Adopt it
 
 - Name each workflow after what it does (see the [naming](./naming.md) standard), such as `check-code-quality.yml`.
-- Let Renovate update the pinned SHAs and their comments (see the [dependencies](./managing-dependencies-with-pnpm.md) standard).
+- Let Renovate update the pinned SHAs and their comments (see the [dependencies](./dependencies.md) standard).
 - Require the jobs by name in the branch ruleset (see the [branch protection](./branch-protection.md) standard).
 - Agents write workflows with the `create-github-workflow` skill and check them with the `audit-github-actions` skill. Run `actionlint` and `zizmor` when they are installed.
 

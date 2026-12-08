@@ -28,7 +28,7 @@ A monorepo keeps several packages in one repository, so a change that touches th
 
    Name each folder after its package without the scope: `packages/ui` holds `@acme/ui`. Avoid deep nesting, and a `shared` or `common` package that collects unrelated code.
 
-2. **List the folders in `pnpm-workspace.yaml`,** with one catalog for the versions every package shares (see the `managing-dependencies-with-pnpm` skill):
+2. **List the folders in `pnpm-workspace.yaml`,** with one catalog for the versions every package shares (see the `update-dependencies` skill):
 
    ```yaml
    packages:

@@ -107,4 +107,4 @@ The second command must not show `uid=0`.
 ## Related
 
 - [Secrets](./manage-secrets.md): Keep passwords, keys, and tokens out of Git, logs, and the browser.
-- [Supply chain security](./secure-dependencies.md): Reduce the risk that comes from the packages you install.
+- [Dependencies](./dependencies.md): Add few dependencies, install them from a lock file, and update them in small, reviewed, delayed steps.

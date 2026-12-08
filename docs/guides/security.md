@@ -14,7 +14,7 @@ The agent checks secrets in files, history, logs, and bundles; the lock files, i
 
 Check it: read the table of findings (risk, file, problem, fix), and approve the fixes one by one. Each fix is a commit.
 
-Read more: [secrets](../../standards/manage-secrets.md), [dependencies](../../standards/secure-dependencies.md), [GitHub Actions](../../standards/continuous-integration.md), [input validation](../../standards/validate-input.md).
+Read more: [secrets](../../standards/manage-secrets.md), [dependencies](../../standards/dependencies.md), [GitHub Actions](../../standards/continuous-integration.md), [input validation](../../standards/validate-input.md).
 
 ## Respond to a leaked secret
 
@@ -42,4 +42,4 @@ The agent reads the changelog of each update, looks for breaking changes and new
 
 Check it: read the table (package, from, to, risk, checks, advice), then merge the updates that you accept. The agent fixes the code for the ones that need it.
 
-Read more: [updating dependencies](../../standards/update-dependencies.md), [dependencies](../../standards/secure-dependencies.md).
+Read more: [updating dependencies](../../standards/dependencies.md), [dependencies](../../standards/dependencies.md).

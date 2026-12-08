@@ -1,23 +1,15 @@
----
-name: managing-dependencies-with-pnpm
-description: Manage Node.js dependencies with pnpm - workspaces, catalogs, workspace protocols, build-script approval with allowBuilds, hoisting, and frozen installs in CI. Use when editing package.json dependencies or pnpm-workspace.yaml, adding or removing packages, or fixing an install error.
-license: MIT
-compatibility: Requires pnpm 10 or later, pinned in packageManager. Tested with pnpm 12.
-metadata:
-  author: famiglio
-  category: tooling
----
-
 # Managing Dependencies with pnpm
+
+Read this to add, remove, or organize Node.js dependencies with pnpm.
 
 Install packages fast, and keep the versions of a project, or of every package of a monorepo, consistent.
 
-## Prerequisites
+## Before you start
 
 - `package.json` pins pnpm in `packageManager`, such as `"packageManager": "pnpm@12.26.0"`. Use that version: run `corepack enable`, or install it.
 - Read `pnpm-workspace.yaml` if it exists. It holds the settings, the workspace packages, and the catalog.
 
-## Procedure
+## Steps
 
 1. **Add a dependency to the package that uses it**, never to the root of a monorepo unless only the root uses it:
 
